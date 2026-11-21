@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/5e45f3a8-a108-4633-8d8a-c8d218bdbec3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> dbcc0256-3a11-4fcb-adce-65d2e66b7e80
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> dbcc0256-3a11-4fcb-adce-65d2e66b7e80
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ddf9e007-5d88-4355-8642-4aeb0d4aa7af
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ddf9e007-5d88-4355-8642-4aeb0d4aa7af>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 56e2fd0e-6c49-448c-9a79-5870c701cb14
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    dotColor: false
+    fadeSeconds: false
+    mapOpacity: false
+    routeColor: false
+    streetAlpha: false
+    streetColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - routeColor: !<Vec3> {x: 1.000000, y: 1.000000, z: 1.000000}
+      streetColor: !<Vec3> {x: 1.000000, y: 1.000000, z: 1.000000}
+      streetAlpha: 0.350000
+      dotColor: !<Vec3> {x: 1.000000, y: 0.950000, z: 0.100000}
+      mapOpacity: 0.550000
+      fadeSeconds: 1.200000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input vec3 routeColor = "{1,1,1}" {"hint":"Color of the bold route line (and the detour once it becomes the route)", "widget":"color"}'
+    - '// @input vec3 streetColor = "{1,1,1}" {"hint":"Color of thin side streets, the closed street, and the detour before redraw", "widget":"color"}'
+    - '// @input number streetAlpha = "0.35" {"hint":"Alpha of thin street lines (multiplied by mapOpacity)", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input vec3 dotColor = "{1,0.95,0.1}" {"hint":"Neon color of the position dot (core and halo)", "widget":"color"}'
+    - "// @input number mapOpacity = \"0.55\" {\"hint\":\"Overall map opacity applied to every visual's alpha\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.01}"
+    - '// @input number fadeSeconds = "1.2" {"hint":"Seconds for fadeOut() to reach zero opacity"}'

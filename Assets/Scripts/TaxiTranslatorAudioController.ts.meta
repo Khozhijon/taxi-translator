@@ -1,0 +1,107 @@
+- !<AssetImportMetadata/b2bfc381-61f6-48c7-bedd-f6a3e52da9f8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ba189eb1-20ea-4d3a-bda2-058ddd59846e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ba189eb1-20ea-4d3a-bda2-058ddd59846e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 862c50b1-f5de-485f-8891-7a1b52aee3df
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/862c50b1-f5de-485f-8891-7a1b52aee3df>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6c2f96db-72b6-4954-b924-30a3c0c6f75e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    AlertChime: false
+    ButtonClick: false
+    UIAppear: false
+    VO_Driver_Agree_EN: false
+    VO_Driver_Agree_TR: false
+    VO_Driver_Explain_EN: false
+    VO_Driver_Explain_TR: false
+    VO_Driver_Price_EN: false
+    VO_Driver_Price_TR: false
+    VO_Driver_WhereTo_EN: false
+    VO_Driver_WhereTo_TR: false
+    VO_InEar_SuspiciousTurn_EN: false
+    VO_Me_Hotel_TR: false
+    VO_Me_Polite_TR: false
+    VO_Me_WhyTurn_TR: false
+    sfxAudio: false
+    sfxVolume: false
+    voiceAudio: false
+    voiceVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - voiceAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      sfxAudio: !<reference.AudioComponent> 00000000-0000-0000-0000-000000000000
+      VO_Driver_WhereTo_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_WhereTo_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Me_Hotel_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Price_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Price_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Me_Polite_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Agree_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Agree_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_InEar_SuspiciousTurn_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Me_WhyTurn_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Explain_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Explain_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      AlertChime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      ButtonClick: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      UIAppear: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      voiceVolume: !<float> 1.000000
+      sfxVolume: 0.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"Audio Components"}'
+    - "// @input Component.AudioComponent voiceAudio {\"hint\":\"AudioComponent on child 'VoiceAudio' (runtime one is created if unwired)\"}"
+    - "// @input Component.AudioComponent sfxAudio {\"hint\":\"AudioComponent on child 'SfxAudio' (joins the 3-slot sfx pool)\"}"
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Voice Tracks"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_WhereTo_TR {"hint":"Driver asks where to (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_WhereTo_EN {"hint":"Driver asks where to (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_Me_Hotel_TR {"hint":"Me: hotel destination (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Price_TR {"hint":"Driver quotes price (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Price_EN {"hint":"Driver quotes price (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_Me_Polite_TR {"hint":"Me: polite meter request (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Agree_TR {"hint":"Driver agrees (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Agree_EN {"hint":"Driver agrees (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_InEar_SuspiciousTurn_EN {"hint":"In-ear warning about a suspicious turn (English)"}'
+    - '// @input Asset.AudioTrackAsset VO_Me_WhyTurn_TR {"hint":"Me: why this turn? (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Explain_TR {"hint":"Driver explains route (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Explain_EN {"hint":"Driver explains route (English in-ear)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"SFX Tracks"}'
+    - '// @input Asset.AudioTrackAsset AlertChime {"hint":"Wrong-turn alert chime"}'
+    - '// @input Asset.AudioTrackAsset ButtonClick {"hint":"UI button click"}'
+    - '// @input Asset.AudioTrackAsset UIAppear {"hint":"UI panel appear"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @input float voiceVolume = 1 {"hint":"Voice playback volume", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float sfxVolume = 0.6 {"hint":"SFX playback volume", "widget":"slider", "min":0, "max":1, "step":0.05}'

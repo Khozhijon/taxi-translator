@@ -1,0 +1,29 @@
+# BEGIN Lens Studio managed Agents-Docs block
+.mcp.json
+.cursor/mcp.json
+.vscode/mcp.json
+.codex/config.toml
+.claude/settings.local.json
+ls-live-instance.json
+ls-live-instance.json.tmp
+# END Lens Studio managed Agents-Docs block
+
+# --- Repo additions (Taxi Translator) ---
+# Lens Studio private signing key: never commit
+spk_debug_key.pem
+*.pem
+# Generated / local editor state (Lens Studio regenerates these)
+Cache/
+Workspaces/
+PluginsUserPreferences/
+*.esproj.*.lock
+.DS_Store
+# Agent scratch folders
+devpost/.claude/
+.claude/.cc-writes/
+
+# Added by Lens Studio (LEAF plugin)
+leaf_plugin_settings.json
+# Agent temp files
+tempAssetGen/
+.icon_tmp/

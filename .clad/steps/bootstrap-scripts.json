@@ -1,0 +1,53 @@
+{
+  "step": "bootstrap-scripts",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Reused all skeleton/bootstrap-ui roots by name; created only VoiceAudio + SfxAudio (AudioComponent) under TaxiTranslatorAudio per wiring_manifest.audio_components. Root order unchanged: TaxiTranslatorMain is last.",
+    "AudioComponent playback_mode (LowPower/LowLatency) is not an editor-side property (Support/editor.d.ts AudioComponent has none); the AudioController sets LowLatency on SfxAudio at runtime, Voice keeps the LowPower default. Not authored.",
+    "Wrote the documented @input defaults explicitly (Main 8 scalars, Audio voiceVolume 1/sfxVolume 0.6, Lizard 180/70/0.6) and SeatControls faceEye=true; explicit_defaults[] was empty.",
+    "6 script-component refs on Main wired via scene-graphql setProperty REFERENCE (plain-string UUID); all success/changed=true. Read-back via Editor API confirms all 23 refs non-null and point at the intended components/assets (getProperty returns opaque {} for refs).",
+    "Runtime (Headless Preview refresh): no errors; flow prints 'phase intro -> askDestination', voices VO_Driver_WhereTo_TR + _EN, then 'phase askDestination -> awaitSpeak1' unaided. Only W lines are engine/package noise (depth format, UIKit TextMeasurement deprecated capitilizationOverride).",
+    "UI-owned, not fixed here: UIKitHelpers logs 'icon ../Icons/<name>.png not found - text-only fallback' for every icon (hotel, subtitles, warning, euro, schedule, record_voice_over, menu_book, volume_up, check_circle). This is the dynamic requireAsset path the scripts step flagged. UI renders text-only.",
+    "Placement: no colliders authored (none in manifest); target_size_cm unchanged. Edit-time GetBoundingBox (includeChildren) returned real non-round extents matching target sizes. UI surfaces are built at runtime (empty edit-time roots), so their extents are taken from plan.spatial_layout and not measured.",
+    "Overlap (not fixed, authored by skeleton, apply budget spent): SteeringWheel AABB (x -41..-3, y -60..-20, z -157.6..-133.4, 20 deg tilt) penetrates Dashboard (rear face z=-143) by ~14.6 cm and touches LizardDriver (z min -134) by 0.6 cm. The 9 cm gap between the lizard and the dash cannot hold a 24 cm deep tilted wheel AABB. Candidate for bootstrap-refit/audit: reduce tilt or move the wheel.",
+    "Viewport escapes are judged against the initial head pose, assuming the default Specs band (±26.5 x, -47..+26 y at z=-110) scaled to z=-147 (±35.4 x, -63..+34 y). These are world-locked windshield panels the user can look toward. Not moved (ui-owned layout).",
+    "Magenta proxy meshes (missing material) are visible in the baseline capture; known issue owned by the detail pass."
+  ],
+  "retries": 0,
+  "applies_used": 2,
+  "wired_inputs": [
+    "TaxiTranslatorMain.windshieldUI -> WindshieldUI/TaxiTranslatorWindshieldUI (2714b142)",
+    "TaxiTranslatorMain.seatControlsUI -> SeatControls/TaxiTranslatorSeatControlsUI (a7a30604)",
+    "TaxiTranslatorMain.routeMapUI -> RouteMap/TaxiTranslatorRouteMapUI (31ebdf9a)",
+    "TaxiTranslatorMain.alertFrameUI -> RedEdgeFrame/TaxiTranslatorAlertFrameUI (955ba74a)",
+    "TaxiTranslatorMain.audio -> TaxiTranslatorAudio/TaxiTranslatorAudioController (afc355cd)",
+    "TaxiTranslatorMain.lizard -> LizardDriver/TaxiTranslatorLizardController (651fa04a)",
+    "TaxiTranslatorMain.{startDelaySeconds=1.5, readHoldSeconds=6, rideSeconds=24, alertDelaySeconds=2.5, pauseRideOnAlert=true, rideSpeed=1, fastVoice=false, debugColliders=false}",
+    "TaxiTranslatorAudioController.voiceAudio -> VoiceAudio.AudioComponent (a40304e1)",
+    "TaxiTranslatorAudioController.sfxAudio -> SfxAudio.AudioComponent (38609da7)",
+    "TaxiTranslatorAudioController.{VO_Driver_WhereTo_TR, VO_Driver_WhereTo_EN, VO_Me_Hotel_TR, VO_Driver_Price_TR, VO_Driver_Price_EN, VO_Me_Polite_TR, VO_Driver_Agree_TR, VO_Driver_Agree_EN, VO_InEar_SuspiciousTurn_EN, VO_Me_WhyTurn_TR, VO_Driver_Explain_TR, VO_Driver_Explain_EN, AlertChime, ButtonClick, UIAppear} -> Assets/GeneratedSFX/<Name>.wav (15/15 non-null)",
+    "TaxiTranslatorAudioController.{voiceVolume=1, sfxVolume=0.6}",
+    "TaxiTranslatorLizardController.{roadYawDeg=180, talkYawDeg=70, turnSeconds=0.6}",
+    "TaxiTranslatorSeatControlsUI.faceEye=true"
+  ],
+  "apply_errors": [],
+  "placement": {
+    "overlaps": [
+      "SteeringWheel x Dashboard: wheel z -157.6..-133.4 vs dash rear face z=-143 (~14.6 cm penetration, y -60..-34 shared)",
+      "SteeringWheel x LizardDriver: 0.6 cm z intersection (intended 'near hands' contact, inside 2 cm buffer)"
+    ],
+    "containment_violations": [],
+    "viewport_escapes": [
+      "ScamExplanationCard x 34..74 (> +35.4 at z=-147)",
+      "ClockHud x 60..78",
+      "ArrivalReminderCard x -20..40 (right edge 4.6 cm past)",
+      "RouteMap x -60..80 (windshield-wide by design)"
+    ]
+  },
+  "synckit_hygiene": null,
+  "project_saved": true,
+  "created_roots": ["VoiceAudio", "SfxAudio"],
+  "screenshot_paths": ["<project>/.clad/screens/bootstrap-scripts-baseline.jpg"],
+  "runtime_log_status": "clean"
+}

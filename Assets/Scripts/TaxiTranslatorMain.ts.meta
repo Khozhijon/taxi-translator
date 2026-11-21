@@ -1,0 +1,92 @@
+- !<AssetImportMetadata/4f39c864-1e3e-4d09-8603-11b2cd3e1338>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e3a137c1-63f0-476c-8552-b0e6fb88edac
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e3a137c1-63f0-476c-8552-b0e6fb88edac
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 525e922b-0bd5-431c-9348-b27b3dce98f6
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/525e922b-0bd5-431c-9348-b27b3dce98f6>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a722c547-a9a1-4b58-b9d4-04efc8299376
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    alertDelaySeconds: false
+    alertFrameUI: false
+    audio: false
+    debugColliders: false
+    fastVoice: false
+    lizard: false
+    pauseRideOnAlert: false
+    readHoldSeconds: false
+    rideSeconds: false
+    rideSpeed: false
+    routeMapUI: false
+    seatControlsUI: false
+    startDelaySeconds: false
+    windshieldUI: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - windshieldUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      seatControlsUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      routeMapUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      alertFrameUI: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      lizard: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      startDelaySeconds: 1.500000
+      readHoldSeconds: !<float> 6.000000
+      rideSeconds: !<float> 24.000000
+      alertDelaySeconds: 2.500000
+      pauseRideOnAlert: true
+      rideSpeed: !<float> 1.000000
+      fastVoice: false
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input AssignableType_1 windshieldUI {"hint":"TaxiTranslatorWindshieldUI on WindshieldUI"}'
+    - '// @input AssignableType_2 seatControlsUI {"hint":"TaxiTranslatorSeatControlsUI on SeatControls"}'
+    - '// @input AssignableType_3 routeMapUI {"hint":"TaxiTranslatorRouteMapUI on RouteMap"}'
+    - '// @input AssignableType_4 alertFrameUI {"hint":"TaxiTranslatorAlertFrameUI on RedEdgeFrame (Camera child)"}'
+    - '// @input AssignableType_5 audio {"hint":"TaxiTranslatorAudioController on TaxiTranslatorAudio"}'
+    - '// @input AssignableType_6 lizard {"hint":"TaxiTranslatorLizardController on LizardDriver (optional)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float startDelaySeconds = 1.5 {"hint":"Seconds before the driver asks where to", "widget":"slider", "min":0, "max":5, "step":0.1}'
+    - '// @input float readHoldSeconds = 6 {"hint":"How long the Read-it-myself phrase stays before the driver replies", "widget":"slider", "min":2, "max":15, "step":0.5}'
+    - '// @input float rideSeconds = 24 {"hint":"Total ride time at rideSpeed 1 (legs 8/9/7 of 24 s)", "widget":"slider", "min":10, "max":90, "step":1}'
+    - '// @input float alertDelaySeconds = 2.5 {"hint":"Off-route to red-frame delay", "widget":"slider", "min":1, "max":5, "step":0.1}'
+    - "// @input bool pauseRideOnAlert = true {\"hint\":\"Dot holds while the alert awaits It's fine / Speak\"}"
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Debug"}'
+    - '// @input float rideSpeed = 1 {"hint":"Ride speed multiplier (test hook, settable at runtime)", "widget":"slider", "min":0.25, "max":10, "step":0.25}'
+    - '// @input bool fastVoice {"hint":"Skip voice waits: 0.2 s instead of clip end (test hook)"}'
+    - '// @input bool debugColliders {"hint":"Wireframe every collider in the scene (takes effect on preview restart)"}'
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/0dd97470-a0d8-4250-b600-38dc192ccd8c>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ffb94085-d930-4cc6-8ca8-fb0bb86a27c5
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ffb94085-d930-4cc6-8ca8-fb0bb86a27c5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 170c6b53-be46-4119-b5f6-061ca90a91a2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/170c6b53-be46-4119-b5f6-061ca90a91a2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 437a03b4-7f27-4a0a-8dc6-a15ab672f26c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    frameColor: false
+    pulseHz: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - frameColor: !<Vec3> {x: 1.000000, y: 0.150000, z: 0.100000}
+      pulseHz: 1.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input vec3 frameColor = {1,0.15,0.1} {"hint":"Edge glow color (alpha is fixed per ring: glow ~0.35, core ~0.9)", "widget":"color"}'
+    - '// @input float pulseHz = 1.5 {"hint":"Pulse frequency in Hz (opacity pulses between ~0.35x and 1x)", "widget":"slider", "min":0.2, "max":5, "step":0.1}'

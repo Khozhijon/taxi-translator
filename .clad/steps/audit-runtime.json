@@ -1,0 +1,24 @@
+{
+  "step": "audit-runtime",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Re-run after the one-column windshield re-layout. Same isolation as before: PreviewPanelTool is not exposed, so no separate hidden preview. Read-only QueryRuntimeSceneTool queries, a log tail and one CapturePanelScreenshotTool frame of the default Headless Preview, with a LEAF run active. No refresh, recompile or interaction.",
+    "RESOLVED (prior soft issue placement-out-of-view / ScamExplanationCard): the card is now at (22.5,-3,-147), 37x17 -> x 4..41, y -11.5..5.5, inside the ui-measured default window x 2.8..41.7, y -33..16.9. It sits under WarningBanner (x 4..41, y 6..15.5) with a 0.5 cm gap and above SubtitlePanel (x 1..41, y -32.5..-12) with a 0.5 cm gap. All three are coplanar at z=-147 and can be visible together, but none overlap.",
+    "ClockHud: (33,13,-147), 18x8 from the CLK_W/CLK_H constants -> x 24..42, y 9..17. That is within the window except 0.3 cm past the right edge and 0.1 cm past the top (frame edge only, negligible). It overlaps WarningBanner in xy on the same plane, but they are mutually exclusive in the flow: driverAgrees() calls hideWarning/hideExplanation before startRide() calls showClock, and showWarning is only called at the price quote. Exempt from the coplanar rule. It does not overlap the subtitle row (y <= -12).",
+    "ArrivalReminderCard: (22.5,-3,-145), scale 0.65 of 60x26 -> 39x16.9 -> x 3..42, y -11.45..5.45. Within the window except 0.3 cm past the right edge (negligible). It sits 2 cm in front of the ScamExplanationCard plane at the same xy, but the explanation is hidden at driverAgrees, long before arrive(). arrive() hides the clock. It does not overlap the subtitle (0.55 cm gap).",
+    "Not behind the lizard: runtime part bounds in talk pose (LizardDriver yaw 70): Head max x -4.3, cap/eyes max x <= -2, Snout AABB max x 3.5 (ellipsoid silhouette smaller), HandR/ForearmR (x up to 16.9) are at y <= -32 at z~-100, which projects to y <= -45 at z=-147, below the window. The eye-view capture puts the snout's right edge at x~1 cm on the panel plane at the WarningBanner/ScamExplanationCard/ArrivalReminderCard height, about 2-3 cm left of their left edges (3-4 cm). The subtitle (left edge x~1) sits below the snout. The live frame shows 'Where are we going?' and its icon fully clear of the snout. Clock (x>=24) is far from the lizard. Warning, Explanation, Clock and Arrival were disabled in the live preview during this read, so their placement is computed from the authored positions and script sizes, not seen. Disabled panels' runtime bounds are 20 cm fallback cubes and were not used.",
+    "Scene on disk matches: Assets/Scene.scene mtime 00:55 (log 'Save Project' 00:55:37, 201608 bytes). Saved transforms equal the live edit scene for all six windshield surfaces, LizardDriver (-22,-105,-100 yaw 180) and SteeringWheel (-22,-44,-128 rot -18). 374 !<own> refs all resolve and the last block is complete.",
+    "ThemeManager: one instance, first root, _theme='System3'.",
+    "Debris: 0 ZZProbe_* / *Probe* in the edit scene (257 objects) and runtime (382 scanned).",
+    "New since last run (not build debris, but pre-publish note): LEAF test-harness roots 'LeafIndex' and 'LEAF Plugin Bridge' are now saved in Assets/Scene.scene (runtime also spawns LeafScenarioManager). They render nothing, but they ship LEAF scenario registration in the lens. Remove or disable them before publish. The orchestrator's LEAF setup owns them; none of the build steps created them.",
+    "Mesh sizing unchanged from the previous run (LizardDriver 60.9x121x64.5 vs 48x118x68, DriverSeat 54x112x72 exact, SteeringWheel 37x36x21 vs 38x38x12; all wrapper scales 1). SteeringWheel clears the Dashboard by 1.1 cm (contradicts the bootstrap-scripts overlap, still resolved).",
+    "Logs: since the 00:55:37 reset, only W lines appear: engine depth-format fallback, UIKit capitilizationOverride deprecation, SceneMaterialBatcher unbatched, HTTP auth (signed out). No E/F lines and no icon-not-found fallbacks. Both previews reach awaitSpeak1 unaided.",
+    "Unverified gap: on-interaction states (Warning/Explanation at quotePrice, Clock during ride, RedEdgeFrame alert, ArrivalReminderCard) were not visible in the live preview during this read, and this step cannot drive the flow. LEAF scenarios DC3/DC4/DC6 own the visual confirmation."
+  ],
+  "retries": 1,
+  "issues": [],
+  "runtime_log_status": "clean",
+  "scene_saved": true,
+  "debris_found": []
+}

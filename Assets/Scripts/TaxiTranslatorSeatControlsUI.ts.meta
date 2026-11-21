@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/3c76f427-f1fa-41b3-8274-45c84a46c3f5>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 56ded9d8-ac68-43ed-b11c-cb5a733fbd0f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 56ded9d8-ac68-43ed-b11c-cb5a733fbd0f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ae78dc32-9639-4c43-9d71-cb46f72e452a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ae78dc32-9639-4c43-9d71-cb46f72e452a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fe74f749-e13b-49ad-a145-144a3d8ea8ee
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    faceEye: false
+    iconSizeCm: false
+    labelTextSize: false
+    retriggerGuardSec: false
+    showGuardSec: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - faceEye: true
+      labelTextSize: !<float> 44.000000
+      iconSizeCm: 2.400000
+      retriggerGuardSec: 0.300000
+      showGuardSec: 0.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input bool faceEye = true {"hint":"Rotate each surface root so its face points at the rear-seat eye (world origin)."}'
+    - '// @input float labelTextSize = 44 {"hint":"Button label font size (UIKit ElementContent.textSize, not cm)."}'
+    - '// @input float iconSizeCm = 2.4 {"hint":"Leading icon size in cm."}'
+    - '// @input float retriggerGuardSec = 0.3 {"hint":"Ignore repeated triggers of the same button within this many seconds."}'
+    - "// @input float showGuardSec = 0.6 {\"hint\":\"Ignore every trigger for this many seconds after a group appears (stops one pinch's release from pressing the button that replaced the one it pressed).\", \"widget\":\"slider\", \"min\":0, \"max\":2, \"step\":0.05}"

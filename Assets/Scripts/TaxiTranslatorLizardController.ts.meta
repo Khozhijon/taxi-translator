@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/f7246fdd-4689-40a2-a3c1-2811cf77e156>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 456696b8-74eb-4cc4-8414-93e0d4f71534
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 456696b8-74eb-4cc4-8414-93e0d4f71534
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1b7581b3-ff99-4aaa-8f04-4f5bcf81097d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1b7581b3-ff99-4aaa-8f04-4f5bcf81097d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c78da11c-c234-48d2-9b17-9219817cb945
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    roadYawDeg: false
+    talkYawDeg: false
+    turnSeconds: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - roadYawDeg: !<float> 180.000000
+      talkYawDeg: !<float> 70.000000
+      turnSeconds: 0.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float roadYawDeg = 180 {"hint":"Local yaw (deg) when facing the road (-Z)", "widget":"slider", "min":0, "max":360, "step":1}'
+    - '// @input float talkYawDeg = 70 {"hint":"Local yaw (deg) when turned toward the rear passenger", "widget":"slider", "min":0, "max":180, "step":1}'
+    - '// @input float turnSeconds = 0.6 {"hint":"Seconds for a road/talk turn tween", "widget":"slider", "min":0.1, "max":2, "step":0.05}'

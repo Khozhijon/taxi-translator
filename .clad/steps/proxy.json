@@ -1,0 +1,5 @@
+{"step":"proxy","status":"ok","errors":[],"deviations":[],"retries":0,"proxies":[
+{"name":"LizardDriver","path":"<project>/Assets/GeneratedMeshes/LizardDriver.glb","status":"ok","primitive":"capsule","target_size_cm":{"x":48,"y":118,"z":68},"aabb_cm":[48,118,68],"grounded":true,"replaced_by_step":"mesh"},
+{"name":"CarSeat","path":"<project>/Assets/GeneratedMeshes/CarSeat.glb","status":"ok","primitive":"box","target_size_cm":{"x":54,"y":112,"z":72},"aabb_cm":[54,112,72],"grounded":true,"replaced_by_step":"mesh"},
+{"name":"SteeringWheel","path":"<project>/Assets/GeneratedMeshes/SteeringWheel.glb","status":"ok","primitive":"cylinder","target_size_cm":{"x":38,"y":38,"z":12},"aabb_cm":[38,38,12],"grounded":true,"replaced_by_step":"mesh"}
+]}

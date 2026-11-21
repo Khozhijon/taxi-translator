@@ -1,0 +1,104 @@
+{
+ "step": "sfx",
+ "status": "ok",
+ "errors": [],
+ "deviations": [
+  "plan-assets.json contains 12 voice entries, not 13 as stated in the payload",
+  "AlertChime (uiNotify preset) rendered 2.0 s natively; trimmed to 0.95 s with a 250 ms fade to meet the 'under 1 second' description",
+  "12 voice lines were rendered by the user outside the sandbox via tools/render-voice-lines.sh (macOS say Yelda/Samantha + afconvert); durations measured with afinfo."
+ ],
+ "retries": 2,
+ "rendered": [
+  {
+   "name": "AlertChime",
+   "path": "<project>/Assets/GeneratedSFX/AlertChime.wav",
+   "duration_s": 0.95,
+   "peak_db": -0.45
+  },
+  {
+   "name": "ButtonClick",
+   "path": "<project>/Assets/GeneratedSFX/ButtonClick.wav",
+   "duration_s": 0.08,
+   "peak_db": -0.45
+  },
+  {
+   "name": "UIAppear",
+   "path": "<project>/Assets/GeneratedSFX/UIAppear.wav",
+   "duration_s": 0.897,
+   "peak_db": -0.45
+  },
+  {
+   "name": "VO_Driver_WhereTo_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_WhereTo_TR.wav",
+   "duration_s": 1.32,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_WhereTo_EN",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_WhereTo_EN.wav",
+   "duration_s": 1.14,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Me_Hotel_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Me_Hotel_TR.wav",
+   "duration_s": 2.557,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_Price_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_Price_TR.wav",
+   "duration_s": 1.741,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_Price_EN",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_Price_EN.wav",
+   "duration_s": 2.35,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Me_Polite_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Me_Polite_TR.wav",
+   "duration_s": 6.697,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_Agree_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_Agree_TR.wav",
+   "duration_s": 1.683,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_Agree_EN",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_Agree_EN.wav",
+   "duration_s": 1.828,
+   "category": "voice"
+  },
+  {
+   "name": "VO_InEar_SuspiciousTurn_EN",
+   "path": "<project>/Assets/GeneratedSFX/VO_InEar_SuspiciousTurn_EN.wav",
+   "duration_s": 1.234,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Me_WhyTurn_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Me_WhyTurn_TR.wav",
+   "duration_s": 1.855,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_Explain_TR",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_Explain_TR.wav",
+   "duration_s": 7.089,
+   "category": "voice"
+  },
+  {
+   "name": "VO_Driver_Explain_EN",
+   "path": "<project>/Assets/GeneratedSFX/VO_Driver_Explain_EN.wav",
+   "duration_s": 5.088,
+   "category": "voice"
+  }
+ ],
+ "failed": []
+}

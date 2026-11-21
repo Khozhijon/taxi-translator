@@ -1,0 +1,1 @@
+{"path": "<project>/Assets/Scripts/TaxiTranslatorState.ts", "role": "Plain TS (non-component) single owner of experience phase, agreed-price record, alertResolved/routeRedrawn flags, phase listeners and phaseLog", "inputs": [], "exports": ["TaxiTranslatorState", "AgreedRecord", "PhaseListener"], "concerns": "none"}

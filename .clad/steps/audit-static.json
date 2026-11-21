@@ -1,0 +1,45 @@
+{
+  "step": "audit-static",
+  "status": "partial",
+  "errors": [],
+  "deviations": [
+    "requireAsset path-exists lint: all 15 literal requireAsset paths (TaxiTranslatorAudioController.ts -> Assets/GeneratedSFX/*.wav) resolve on disk. The lint regex cannot see icon loads because they go through a non-literal requireAsset (see issue 1).",
+    "Hard Rule 3: no Component.Text, createComponent('Text') or UIKit.lspkg import in Main or the controllers. All non-*UI.ts hits are in Assets/Scripts/UIKitHelpers.ts, which ui.json declares as the shared UI helper. Treated as part of the UI layer, not a violation.",
+    "Hard Rule 3 in *UI.ts: found 0 hand-rolled BackPlate, Button or label-stack matches and 0 carve-out annotations. AlertFrameUI only adjusts depth on UIKit Shape.renderMeshVisual. RouteMapUI setLocalPosition calls place plotted map segments (the header documents this procedural-data exception), not label stacks. Buttons are UIKit Button via UIKitHelpers.",
+    "2b theme-private writes: 0 hits. 2c BackPlate: 0 hits. 2d hand-made dismiss: 0 hits. No module creates a Frame or a close button.",
+    "Music check skipped: plan.music_included is false.",
+    "Three-way check: 3 meshes, 15 sfx and 9 icons are on disk with .meta files and referenced in scripts. Planned icon 'translate' is absent because the icon step failed; ui.json declares the replacement 'subtitles' (on disk and referenced). Not counted as a gap. The ui entry TaxiTranslatorUI is covered by the 4 ui_api modules, all present.",
+    "Exposure: every @input has at least one code read. No claimed-but-unwired exposure comments found. Interactive tier, so the buried-balance-table check does not apply. TaxiTranslatorAudioController.ts is 412 lines and its header states a size reason (accepted)."
+  ],
+  "retries": 0,
+  "issues": [
+    {
+      "category": "requireAsset-non-literal",
+      "severity": "hard",
+      "file": "Assets/Scripts/UIKitHelpers.ts",
+      "detail": "loadIcon(relativePath) calls requireAsset(relativePath) at UIKitHelpers.ts:280 with a runtime string. specs-runtime-patterns §3 says 'string literals only', so the asset dependency is not tracked or packaged at build time. All 9 icons load this way: SeatControlsUI:128-131, RouteMapUI:283, and WindshieldUI:589 via the template `../Icons/${iconName}.png` for subtitles, warning, euro and schedule. The lead understated this: the problem is not limited to euro/schedule/subtitles, because even the call sites that pass literals end in a non-literal requireAsset inside the helper. The try/catch means a miss drops the icon silently to text-only instead of failing the Lens. The target files do exist on disk. Fix: each call site does requireAsset(\"../Icons/<name>.png\") with a literal inside a lifecycle method and passes the Texture to makeIcon (or wraps it in a thunk). Remove the template path in WindshieldUI.icon().",
+      "responsible_step": "ui"
+    },
+    {
+      "category": "file-size",
+      "severity": "soft",
+      "file": "Assets/Scripts/TaxiTranslatorWindshieldUI.ts",
+      "detail": "685 lines (over 400, under the 700 hard cap) and the header gives no size reason. Suggested split: move the six surface builders (Subtitle, Phrase, Warning, ScamExplanation, Clock, ArrivalReminder) into per-surface builder modules, and move the fitEm/auto-shrink text-fit helpers out of the view façade.",
+      "responsible_step": "ui"
+    },
+    {
+      "category": "file-size",
+      "severity": "soft",
+      "file": "Assets/Scripts/TaxiTranslatorRouteMapUI.ts",
+      "detail": "549 lines (over 400) and the header gives no size reason. Suggested split: move the polyline/capsule segment geometry and drawing helpers out of the show/hide/fade/dot-position view state.",
+      "responsible_step": "ui"
+    },
+    {
+      "category": "exposure-knob-cap",
+      "severity": "soft",
+      "file": "Assets/Scripts/TaxiTranslatorMain.ts",
+      "detail": "On an interactive-tier build, Main exposes 8 tunable @inputs, above the cap of about 6: startDelaySeconds, readHoldSeconds, rideSeconds, alertDelaySeconds, pauseRideOnAlert, rideSpeed, fastVoice, debugColliders. debugColliders is a mandated toggle, and rideSpeed and fastVoice are declared test hooks. Fix: demote the lowest-value timings (for example startDelaySeconds and alertDelaySeconds) to in-code defaults, or record why the extra knobs are justified.",
+      "responsible_step": "scripts"
+    }
+  ]
+}

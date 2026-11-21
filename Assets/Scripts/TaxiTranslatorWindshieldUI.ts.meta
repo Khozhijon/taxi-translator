@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/de1da436-fd12-41de-9008-5e9fc1a2c286>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 279d1c00-82ab-499f-9548-b953639d2eb6
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 279d1c00-82ab-499f-9548-b953639d2eb6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 124c1cae-b839-4f9c-b44b-dc4e947f3723
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/124c1cae-b839-4f9c-b44b-dc4e947f3723>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 6b9c3304-1502-4547-a86b-f65916d5523a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    autoClock: false
+    subtitleMaxCm: false
+    subtitleMinCm: false
+    textColor: false
+    warningColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - textColor: !<Vec3> {x: 0.950000, y: 0.950000, z: 0.920000}
+      warningColor: !<Vec3> {x: 1.000000, y: 0.600000, z: 0.150000}
+      subtitleMaxCm: !<float> 5.000000
+      subtitleMinCm: 3.500000
+      autoClock: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input vec3 textColor = {0.95,0.95,0.92} {"hint":"Primary (light, additive-safe) text color", "widget":"color"}'
+    - "// @input vec3 warningColor = {1,0.6,0.15} {\"hint\":\"Warning accent color (banner border/title, 'Asked' line)\", \"widget\":\"color\"}"
+    - '// @input float subtitleMaxCm = 5 {"hint":"Subtitle text size upper bound (em, cm) - long lines auto-fit down toward subtitleMinCm", "widget":"slider", "min":2, "max":8, "step":0.1}'
+    - '// @input float subtitleMinCm = 3.5 {"hint":"Subtitle text size lower bound (em, cm)", "widget":"slider", "min":1.5, "max":6, "step":0.1}'
+    - '// @input bool autoClock = true {"hint":"When the clock is visible and setClockText has never been called, show device local time (HH:MM)"}'

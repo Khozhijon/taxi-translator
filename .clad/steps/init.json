@@ -1,0 +1,19 @@
+{
+  "step": "init",
+  "status": "ok",
+  "errors": [],
+  "deviations": [],
+  "retries": 0,
+  "project_ready": true,
+  "project_path": "<project>/PotWatch.esproj",
+  "sik_installed": true,
+  "uikit_installed": true,
+  "blockers": [],
+  "packages_installed": [],
+  "warnings": [
+    "isAuthorized=false: Lens Studio not signed in; SPECS Text-to-3D, AI image generation, Remote Service Gateway tokens, and publish unavailable until sign-in. Package installs unaffected.",
+    "Blender CLI not found: voxel/rigged-GLB backend unavailable; FAST3D MCP reachable; animated content can be code-authored via /mesh-builder-scripting."
+  ],
+  "readiness_line": "projectPath=<project>/PotWatch.esproj, isAuthorized=false, targetPlatform=Spectacles, installedPackages=4, deviceTracking=World, sikInstalled=true, uikitInstalled=true, sikPrefab=true",
+  "environment": {"fast3d_mcp": "OK", "specs_text_to_3d": "Unreachable", "blender": "missing", "node": "v22.23.3"}
+}

@@ -1,0 +1,501 @@
+{
+ "step": "scripts",
+ "status": "ok",
+ "errors": [],
+ "deviations": [
+  "Fix-mode reconcile: .clad/steps/ui.json landed. All four UI modules match the ui_api contract exactly (Windshield 17 methods + onPanelShown: PublicApi<string>; SeatControls 5 methods + 5 PublicApi<void> events; RouteMap 8 methods; AlertFrame show/hide/isShowing). No call sites changed.",
+  "Fix: TaxiTranslatorAudioController no longer reads AudioTrackAsset.duration (not in the Lens API). Its fallback timers use only TRACK_DURATIONS in SceneContracts, which holds the measured values from sfx.json, with 2 s for unknown names. RecompileTypeScriptTool returned 'succeeded' with 0 errors, recorded here as recompile_status 'ok' to match the protocol's ok|failed|skipped enum.",
+  "Voice set is 12 VO + 3 SFX = 15 AudioTrackAsset @inputs (plan said 14+3); every track also has a requireAsset('../GeneratedSFX/<Name>.wav') fallback so unwired slots still play.",
+  "Voice waits: AudioController fires onDone once per generation from setOnFinish OR a fallback deadline (measured duration + 0.4 s; 0.2 s when fastVoice), so the flow never stalls in preview.",
+  "Added Scheduler interface (SceneContracts) implemented by FrameScheduler inside Main so restart()/skip*() cancel every pending step; not a separate file.",
+  "Play-it-aloud shows the reply's English meaning as the subtitle while VO_Me_* plays (Read-it-myself shows the PhrasePanel); not specified in flow.",
+  "restart() clears voiceLog/lastVoice and phaseLog in place (same array instances) then re-enters intro.",
+  "TaxiTranslatorAudioController.ts is 434 lines; header carries a size reason (declarative 15-track inputs + fallbacks).",
+  "LizardController overwrites LizardDriver's authored yaw with roadYawDeg (180) at init; yaw-only tween + bob, no animation clips (animation_available false for all meshes).",
+  "mesh.json cross-check: all three meshes are backend:primitive placeholders with aabb_cm exactly equal to target_size_cm (48x118x68, 54x112x72, 38x38x12), grounded:true, no drift. No script instantiates or scales meshes (bootstrap/skeleton places them), so no sizing edits were needed.",
+  "verify-scripts (with --icon for all 9 imported icons): 0 errors in scripts-owned files; lifecycle_gate passed. In ui-owned files, it reports 3 orphan-icon errors (euro, schedule, subtitles) and 2 file-size warnings (TaxiTranslatorWindshieldUI.ts 686 lines, TaxiTranslatorRouteMapUI.ts 550 lines). The icons are not unreferenced: WindshieldUI.icon() loads them through UIKitHelpers.loadIcon(`../Icons/${name}.png`), which calls requireAsset with a non-literal path. Risk for ui to resolve: requireAsset expects string literals, and a dynamic path may fail silently or not package the icon. Not edited (ui-owned).",
+  "No runtime run (RunAndCollectLogsTool) in this step: scripts are not attached yet and bootstrap-ui is writing the scene concurrently. Runtime verification belongs to bootstrap-scripts."
+ ],
+ "retries": 1,
+ "scripts": [
+  {
+   "path": "Assets/Scripts/TaxiTranslatorMain.ts",
+   "role": "entry",
+   "inputs": [
+    {
+     "name": "windshieldUI",
+     "type": "TaxiTranslatorWindshieldUI"
+    },
+    {
+     "name": "seatControlsUI",
+     "type": "TaxiTranslatorSeatControlsUI"
+    },
+    {
+     "name": "routeMapUI",
+     "type": "TaxiTranslatorRouteMapUI"
+    },
+    {
+     "name": "alertFrameUI",
+     "type": "TaxiTranslatorAlertFrameUI"
+    },
+    {
+     "name": "audio",
+     "type": "TaxiTranslatorAudioController"
+    },
+    {
+     "name": "lizard",
+     "type": "TaxiTranslatorLizardController"
+    },
+    {
+     "name": "startDelaySeconds",
+     "type": "number"
+    },
+    {
+     "name": "readHoldSeconds",
+     "type": "number"
+    },
+    {
+     "name": "rideSeconds",
+     "type": "number"
+    },
+    {
+     "name": "alertDelaySeconds",
+     "type": "number"
+    },
+    {
+     "name": "pauseRideOnAlert",
+     "type": "boolean"
+    },
+    {
+     "name": "rideSpeed",
+     "type": "number"
+    },
+    {
+     "name": "fastVoice",
+     "type": "boolean"
+    },
+    {
+     "name": "debugColliders",
+     "type": "boolean"
+    }
+   ]
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorState.ts",
+   "role": "state (plain TS)",
+   "inputs": []
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorDialogue.ts",
+   "role": "dialogue data (plain TS)",
+   "inputs": []
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorRouteData.ts",
+   "role": "route geometry + ride timing (plain TS)",
+   "inputs": []
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorConversationController.ts",
+   "role": "conversation controller (plain TS, built by Main)",
+   "inputs": []
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorRideController.ts",
+   "role": "ride controller (plain TS, ticked by Main)",
+   "inputs": []
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorAudioController.ts",
+   "role": "audio component on TaxiTranslatorAudio",
+   "inputs": [
+    {
+     "name": "voiceAudio",
+     "type": "AudioComponent"
+    },
+    {
+     "name": "sfxAudio",
+     "type": "AudioComponent"
+    },
+    {
+     "name": "VO_Driver_WhereTo_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_WhereTo_EN",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Me_Hotel_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_Price_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_Price_EN",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Me_Polite_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_Agree_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_Agree_EN",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_InEar_SuspiciousTurn_EN",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Me_WhyTurn_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_Explain_TR",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "VO_Driver_Explain_EN",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "AlertChime",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "ButtonClick",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "UIAppear",
+     "type": "AudioTrackAsset"
+    },
+    {
+     "name": "voiceVolume",
+     "type": "number"
+    },
+    {
+     "name": "sfxVolume",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorLizardController.ts",
+   "role": "lizard yaw/bob component on LizardDriver",
+   "inputs": [
+    {
+     "name": "roadYawDeg",
+     "type": "number"
+    },
+    {
+     "name": "talkYawDeg",
+     "type": "number"
+    },
+    {
+     "name": "turnSeconds",
+     "type": "number"
+    }
+   ]
+  },
+  {
+   "path": "Assets/Scripts/TaxiTranslatorSceneContracts.ts",
+   "role": "constants/types (plain TS)",
+   "inputs": []
+  }
+ ],
+ "recompile_status": "ok",
+ "lifecycle_gate": "passed",
+ "fanout": {
+  "files_total": 9,
+  "files_delegated": 5,
+  "spawn_messages": 1,
+  "inline_files": [
+   "TaxiTranslatorMain.ts",
+   "TaxiTranslatorSceneContracts.ts",
+   "TaxiTranslatorDialogue.ts",
+   "TaxiTranslatorRouteData.ts"
+  ]
+ },
+ "animation_gated": [
+  "LizardDriver",
+  "CarSeat",
+  "SteeringWheel"
+ ],
+ "aabb_applied": true,
+ "test_hooks": {
+  "object": "TaxiTranslatorMain",
+  "component": "TaxiTranslatorMain",
+  "readonly": [
+   "state",
+   "phaseLog",
+   "lastVoice",
+   "voiceLog"
+  ],
+  "settable": [
+   "rideSpeed",
+   "fastVoice"
+  ],
+  "methods": [
+   "getRideProgress()",
+   "isAlertActive()",
+   "skipToRide()",
+   "skipToWrongTurn()",
+   "skipToArrival()",
+   "restart()"
+  ]
+ },
+ "wiring_manifest": {
+  "attach": [
+   {
+    "script": "Assets/Scripts/TaxiTranslatorMain.ts",
+    "component": "TaxiTranslatorMain",
+    "object": "TaxiTranslatorMain",
+    "create_child": {
+     "parent": "scene root",
+     "position_cm": [
+      0,
+      0,
+      0
+     ],
+     "hierarchy": "LAST root (after StandIn_CarInterior, RouteMap, WindshieldUI, SeatControls)"
+    }
+   },
+   {
+    "script": "Assets/Scripts/TaxiTranslatorAudioController.ts",
+    "component": "TaxiTranslatorAudioController",
+    "object": "TaxiTranslatorAudio",
+    "create_child": {
+     "parent": "TaxiTranslatorMain",
+     "position_cm": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "script": "Assets/Scripts/TaxiTranslatorLizardController.ts",
+    "component": "TaxiTranslatorLizardController",
+    "object": "LizardDriver",
+    "note": "existing placed mesh root (rotation y=180)"
+   }
+  ],
+  "audio_components": [
+   {
+    "object": "VoiceAudio",
+    "create_child": {
+     "parent": "TaxiTranslatorAudio"
+    },
+    "track": null,
+    "playback_mode": "LowPower",
+    "note": "track assigned at runtime per line"
+   },
+   {
+    "object": "SfxAudio",
+    "create_child": {
+     "parent": "TaxiTranslatorAudio"
+    },
+    "track": null,
+    "playback_mode": "LowLatency",
+    "note": "track assigned at runtime; script adds 2 more pool slots at runtime"
+   }
+  ],
+  "wires": [
+   {
+    "script": "TaxiTranslatorMain",
+    "input": "windshieldUI",
+    "target": {
+     "object": "WindshieldUI",
+     "component": "TaxiTranslatorWindshieldUI"
+    }
+   },
+   {
+    "script": "TaxiTranslatorMain",
+    "input": "seatControlsUI",
+    "target": {
+     "object": "SeatControls",
+     "component": "TaxiTranslatorSeatControlsUI"
+    }
+   },
+   {
+    "script": "TaxiTranslatorMain",
+    "input": "routeMapUI",
+    "target": {
+     "object": "RouteMap",
+     "component": "TaxiTranslatorRouteMapUI"
+    }
+   },
+   {
+    "script": "TaxiTranslatorMain",
+    "input": "alertFrameUI",
+    "target": {
+     "object": "RedEdgeFrame",
+     "component": "TaxiTranslatorAlertFrameUI"
+    }
+   },
+   {
+    "script": "TaxiTranslatorMain",
+    "input": "audio",
+    "target": {
+     "object": "TaxiTranslatorAudio",
+     "component": "TaxiTranslatorAudioController"
+    }
+   },
+   {
+    "script": "TaxiTranslatorMain",
+    "input": "lizard",
+    "target": {
+     "object": "LizardDriver",
+     "component": "TaxiTranslatorLizardController"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "voiceAudio",
+    "target": {
+     "object": "VoiceAudio",
+     "component": "AudioComponent"
+    }
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "sfxAudio",
+    "target": {
+     "object": "SfxAudio",
+     "component": "AudioComponent"
+    }
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_WhereTo_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_WhereTo_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_WhereTo_EN",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_WhereTo_EN.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Me_Hotel_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Me_Hotel_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_Price_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_Price_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_Price_EN",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_Price_EN.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Me_Polite_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Me_Polite_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_Agree_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_Agree_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_Agree_EN",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_Agree_EN.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_InEar_SuspiciousTurn_EN",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_InEar_SuspiciousTurn_EN.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Me_WhyTurn_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Me_WhyTurn_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_Explain_TR",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_Explain_TR.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "VO_Driver_Explain_EN",
+    "target": {
+     "asset": "Assets/GeneratedSFX/VO_Driver_Explain_EN.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "AlertChime",
+    "target": {
+     "asset": "Assets/GeneratedSFX/AlertChime.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "ButtonClick",
+    "target": {
+     "asset": "Assets/GeneratedSFX/ButtonClick.wav"
+    },
+    "optional": true
+   },
+   {
+    "script": "TaxiTranslatorAudioController",
+    "input": "UIAppear",
+    "target": {
+     "asset": "Assets/GeneratedSFX/UIAppear.wav"
+    },
+    "optional": true
+   }
+  ],
+  "explicit_defaults": [],
+  "explicit_defaults_note": "all @input defaults are numeric/boolean literals (no imported constants); Inspector should show startDelaySeconds 1.5, readHoldSeconds 6, rideSeconds 24, alertDelaySeconds 2.5, pauseRideOnAlert true, rideSpeed 1, fastVoice false, debugColliders false, voiceVolume 1, sfxVolume 0.6, roadYawDeg 180, talkYawDeg 70, turnSeconds 0.6"
+ }
+}

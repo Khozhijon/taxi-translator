@@ -1,0 +1,65 @@
+{
+  "step": "plan-assets",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Signed out (is_authorized=unknown): AI-generated models, generated images and RSG tokens are unavailable until sign-in; /build-mesh must use the offline mesh backend, and the route map is drawn procedurally (no generated image).",
+    "No BackgroundMusic: conversational utility where voice lines and in-ear translations must stay intelligible; say 'add music' to include a bed.",
+    "Car interior is split: CarSeat mesh (instanced twice, driver + passenger) and SteeringWheel mesh; dashboard, windshield frame, A-pillars and floor are light-colored primitives authored in the scene (allowed by brief, more reliable than one enclosing-shell mesh).",
+    "Voice lines are typed 'sfx' with category 'voice' and carry exact text + voice; they are rendered offline with macOS `say` (Turkish voice 'Yelda' verified installed, English voice 'Samantha') and `afconvert` to WAV, not by the SFX generator. Turkish TTS text uses 'avro' for euro; on-screen text uses the euro sign.",
+    "Phonetic Turkish (English-style) strings for 'Read it myself' are UI labels, not audio; flagged for check by a Turkish speaker per brief."
+  ],
+  "retries": 0,
+  "tier": "interactive",
+  "theme": {
+    "style": "stylized realistic, clean PBR, soft rounded forms",
+    "palette": "light beige and tan, soft cream, light grey, lizard green, warm taxi yellow accents; avoid near-black surfaces (additive display)",
+    "mood": "lighthearted, everyday, calm"
+  },
+  "assets": [
+    { "type": "mesh", "name": "LizardDriver", "description": "full-body green lizard taxi driver in a sitting pose, knees bent forward, both hands raised forward at chest height as if gripping a steering wheel; long tail curled to one side; light cream short-sleeve shirt, small flat cap in warm yellow; round friendly eyes; idle blink, breathing and slight head turn", "animate": "auto", "rest": "upright", "target_size_cm": { "x": 48, "y": 118, "z": 68 } },
+    { "type": "mesh", "name": "CarSeat", "description": "single front car seat standing upright: padded light beige fabric backrest with a separate rectangular headrest on two short posts, cushioned seat base, tan stitched side bolsters, light grey plastic trim along the lower edge", "animate": "no", "rest": "upright", "target_size_cm": { "x": 54, "y": 112, "z": 72 } },
+    { "type": "mesh", "name": "SteeringWheel", "description": "round car steering wheel standing on its rim edge, light grey padded rim, three slim spokes meeting a rounded center hub with a small yellow taxi badge, short stub of steering column at the back", "animate": "no", "rest": "upright", "target_size_cm": { "x": 38, "y": 38, "z": 12 } },
+
+    { "type": "sfx", "name": "AlertChime", "description": "short two-tone soft alert chime, attention-getting but not harsh, under 1 second" },
+    { "type": "sfx", "name": "ButtonClick", "description": "short soft crisp UI click for button press" },
+    { "type": "sfx", "name": "UIAppear", "description": "very short gentle airy whoosh for panels and subtitles appearing" },
+
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_WhereTo_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Nereye gidiyoruz?", "description": "Lizard driver line 1 (Turkish), step 1" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_WhereTo_EN", "voice": "Samantha", "lang": "en_US", "text": "Where are we going?", "description": "In-ear English translation of line 1" },
+    { "type": "sfx", "category": "voice", "name": "VO_Me_Hotel_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Çırağan Sarayı oteline, lütfen.", "description": "My reply 1 for 'Play it aloud'; subtitle EN: 'To the Çırağan Palace hotel, please.'; phonetic: 'Chee-rah-AHN Sah-rah-YUH oh-teh-leen-EH, LEWT-fen.'" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_Price_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Tamam. Üç yüz avro.", "description": "Lizard driver line 2 (Turkish), step 3; subtitle EN: 'OK. That's €300.'" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_Price_EN", "voice": "Samantha", "lang": "en_US", "text": "OK. That's three hundred euros.", "description": "In-ear English translation of line 2" },
+    { "type": "sfx", "category": "voice", "name": "VO_Me_Polite_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Anladım, beni kandırmaya çalıştınız. Sorun değil. Lütfen normal fiyat, otuz avro.", "description": "My reply 2 for 'Play it aloud'; subtitle EN: 'I see, you tried to catch me. No problem. Please, the normal price, €30.'; phonetic: 'Ahn-lah-DUHM, beh-NEE kahn-duhr-mah-YAH chah-luhsh-tuh-NUHZ. Soh-ROON deh-EEL. LEWT-fen nor-MAHL fee-YAHT, oh-TOOZ AHV-roh.'" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_Agree_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Tamam, otuz avro.", "description": "Lizard driver line 3 (Turkish), step 5; subtitle EN: 'OK, €30.'" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_Agree_EN", "voice": "Samantha", "lang": "en_US", "text": "OK, thirty euros.", "description": "In-ear English translation of line 3" },
+    { "type": "sfx", "category": "voice", "name": "VO_InEar_SuspiciousTurn_EN", "voice": "Samantha", "lang": "en_US", "text": "Suspicious turn.", "description": "In-ear alert voice, plays with the red edge frame, step 7" },
+    { "type": "sfx", "category": "voice", "name": "VO_Me_WhyTurn_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Neden buradan döndünüz?", "description": "My reply 3 for 'Play it aloud' after wrong turn; subtitle EN: 'Why did you turn here?'; phonetic: 'NEH-den boo-rah-DAHN dun-dew-NEWZ?'" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_Explain_TR", "voice": "Yelda", "lang": "tr_TR", "text": "Kusura bakmayın, öbür sokakta küçük bir etkinlik var, yol kapalı, o yüzden buradan döndüm.", "description": "Lizard driver line 4 (Turkish), step 7 Speak branch" },
+    { "type": "sfx", "category": "voice", "name": "VO_Driver_Explain_EN", "voice": "Samantha", "lang": "en_US", "text": "Sorry, there's a small event on the other street, it's closed, so I turned here.", "description": "In-ear English translation of line 4" },
+
+    { "type": "icon", "name": "record_voice_over", "description": "Speak button icon" },
+    { "type": "icon", "name": "menu_book", "description": "Read it myself button icon" },
+    { "type": "icon", "name": "volume_up", "description": "Play it aloud button icon" },
+    { "type": "icon", "name": "check_circle", "description": "It's fine (dismiss alert) button icon" },
+    { "type": "icon", "name": "warning", "description": "scam WARNING banner icon" },
+    { "type": "icon", "name": "euro", "description": "fair price in explanation card and arrival reminder" },
+    { "type": "icon", "name": "hotel", "description": "destination marker on the route map" },
+    { "type": "icon", "name": "schedule", "description": "ride clock" },
+    { "type": "icon", "name": "translate", "description": "subtitle panel translation marker" },
+
+    { "type": "ui", "name": "TaxiTranslatorUI", "description": "Windshield overlay (subtitles, warning, explanation, phonetic phrase, map, clock, arrival reminder), seat-back control buttons, and a view-locked red edge alert frame. All surfaces light-on-transparent, no dark backplates (additive display).", "elements": [
+      { "element": "hud-panel", "name": "subtitlePanel", "description": "Bottom of windshield; bold large light English subtitle of the driver's line (~5 cm letter height), translate icon; starts hidden", "labels": ["Sorry, there's a small event on the other street, it's closed, so I turned here.", "OK. That's €300.", "Where are we going?"], "container": "none" },
+      { "element": "hud-panel", "name": "warningBanner", "description": "On windshield above subtitles; warm amber/red bold WARNING with warning icon; starts hidden", "labels": ["WARNING", "This driver may be trying to cheat you."], "container": "frame" },
+      { "element": "hud-panel", "name": "scamExplanationCard", "description": "Right of the WARNING; why it's a scam with the average fare and euro icon; starts hidden", "labels": ["This trick is very common with taxi drivers in this area, especially with foreigners.", "Average fare on other taxi apps: about €30", "Asked: €300 (10x more)"], "container": "frame" },
+      { "element": "hud-panel", "name": "phrasePanel", "description": "Read-it-myself view: big bold English-style phonetic Turkish to say aloud plus small English meaning; starts hidden", "labels": ["Ahn-lah-DUHM, beh-NEE kahn-duhr-mah-YAH chah-luhsh-tuh-NUHZ. Soh-ROON deh-EEL. LEWT-fen nor-MAHL fee-YAHT, oh-TOOZ AHV-roh.", "I see, you tried to catch me. No problem. Please, the normal price, €30."], "container": "none" },
+      { "element": "button", "name": "speakButton", "description": "Large capsule on back of driver's seat (~14x7 cm) with record_voice_over icon, highlights on hover; starts hidden", "labels": ["Speak"], "container": "frame" },
+      { "element": "button-row", "name": "replyChoiceRow", "description": "Two big buttons replacing Speak in the same place: Read it myself (menu_book) and Play it aloud (volume_up); starts hidden", "labels": ["Read it myself", "Play it aloud"], "container": "frame" },
+      { "element": "button-row", "name": "wrongTurnActions", "description": "Seat-back buttons shown during the wrong-turn alert: It's fine (check_circle) and Speak (record_voice_over); starts hidden", "labels": ["It's fine", "Speak"], "container": "frame" },
+      { "element": "map-panel", "name": "routeMap", "description": "Covers whole windshield (~140x70 cm), semi-transparent: bold white route polyline, thin semi-transparent white side streets, glowing neon-yellow position dot that animates along the route, small hotel icon at destination, detour street that becomes the route after the explanation; procedurally drawn; starts hidden", "labels": ["Çırağan Palace Kempinski"], "container": "none" },
+      { "element": "hud-panel", "name": "clockHud", "description": "Top-right corner of windshield, light text with schedule icon; shows during ride; starts hidden", "labels": ["23:59"], "container": "none" },
+      { "element": "overlay", "name": "redEdgeFrame", "description": "View-locked red glow along all four edges of the view (top/left/right/bottom), pulsing; centre fully clear; starts hidden", "labels": [], "container": "none" },
+      { "element": "dialog", "name": "arrivalReminderCard", "description": "On windshield after arrival: agreed price and the driver's own words as text, euro icon; starts hidden", "labels": ["You've arrived: Çırağan Palace Kempinski", "Agreed price: €30", "Driver said: \"Tamam, otuz avro.\" (\"OK, €30.\")"], "container": "frame" }
+    ]}
+  ]
+}
