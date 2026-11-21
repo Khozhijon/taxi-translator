@@ -50,7 +50,7 @@ No audio is recorded and nothing is saved after the ride in the design.
 ## How it was built
 
 1. **Plan:** the Devpost Learn skill pack's `plan-lens` skill interviewed me about the idea. The answers became the approved design, `devpost/design-brief.md`.
-2. **Build:** an AI coding agent (Claude Code) read the brief and built the Lens through Snap's CLAD plugin (`ls-clad`) and the Lens Studio MCP, in Lens Studio 5.25. It used Spectacles Interaction Kit and UI Kit for every interaction.
+2. **Build:** I directed an AI pair-programmer (Claude Code), which read the brief and built the Lens through Snap's CLAD plugin (`ls-clad`) and the Lens Studio MCP, in Lens Studio 5.25. It used Spectacles Interaction Kit and UI Kit for every interaction.
 3. **Tests:** LEAF scenarios were written for each done criterion in the brief (see Test results below).
 4. **Records:** each CLAD build step wrote a record to `.clad/steps/` (plan, assets, meshes, icons, sound effects, scripts, UI, static and runtime audits).
 5. **Voice lines:** rendered with macOS text-to-speech by `tools/render-voice-lines.sh`.
@@ -98,7 +98,7 @@ tools/
 
 ## Credits and disclosure
 
-- Built with help from Claude Code (Anthropic), using Snap's CLAD plugin (`ls-clad`) and the Lens Studio MCP, from a design planned with the Devpost Learn `plan-lens` skill.
+- Lead developer: Khozhijon. I led the project from idea to submission and directed an AI pair-programmer (Claude Code) that helped write the code, which I reviewed and tested. Built with Snap's CLAD plugin (`ls-clad`) and the Lens Studio MCP, from a design planned with the Devpost Learn `plan-lens` skill.
 - Started from the Lens Studio SPECS Base Template. Spectacles Interaction Kit and UI Kit packages are from Snap.
 - Icons come from Lens Studio's icon library.
 - Voices are macOS text-to-speech (Yelda for Turkish, Samantha for English). The chime and click sounds were generated during the build.
