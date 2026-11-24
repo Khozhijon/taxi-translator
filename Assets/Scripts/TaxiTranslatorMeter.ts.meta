@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/66e3455e-389b-4704-961e-14fb25abba78>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c5d76527-1be7-4a5c-abcb-54a64dc1d53e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c5d76527-1be7-4a5c-abcb-54a64dc1d53e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 3029e8ad-3bba-4e94-847a-572deb4e8a0b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/3029e8ad-3bba-4e94-847a-572deb4e8a0b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 50b23318-5cd7-4d5b-bfc1-9ce02d031567
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    main: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - main: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 main {"hint":"TaxiTranslatorMain (meter on/off + ride progress)"}'

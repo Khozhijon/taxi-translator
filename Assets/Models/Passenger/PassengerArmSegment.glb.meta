@@ -1,0 +1,128 @@
+- !<AssetImportMetadata/c6f81cfd-5b01-4959-83e0-8c443fe16079>
+  ImportedAssetIds:
+    .hidden/Sleeve: !<reference> 7a1363a4-73fc-4d3e-8a9f-95a569c17c51
+    26ba073d67b9d0dd: !<reference> 85cf4f34-e4d0-4333-b500-cc3b3a533880
+    276f65dfa67e2331: !<reference> 8cd0e0ac-e558-4dc8-b31c-cce4d5caed0a
+    5dea691a3fb00c6c: !<reference> 4dcc78b1-26f0-4948-9843-2e3452568911
+    88ab437fd121cc69: !<reference> 33646178-f5ce-492c-b3a5-062c0f89cb19
+    8c2c6f3cf8d060fd: !<reference> 28335289-1a00-468a-8742-e943ac6859cd
+    Materials/Sleeve: !<reference> 3074e625-9a68-41da-8cb4-e0c34ba81034
+    Materials/Sleeve|Sleeve|GraphPassInfo: !<reference> 365d6c64-af77-41b5-9a79-6600b6c692f6
+    Meshes/Sleeve: !<reference> a4c30c0f-5776-4398-9cde-7f8d33b0eb12
+    Scene: !<reference> fbf7cbf9-7aa9-488a-920c-eb11de082efd
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> fbf7cbf9-7aa9-488a-920c-eb11de082efd
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 9f31ac36-abd5-4471-8ac8-b13bc5d70e49
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/28335289-1a00-468a-78bd-16bc5397a632>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 4dcc78b1-26f0-4948-67bc-d1cbada976ee
+  Components:
+    []
+- !<SceneObject/33646178-f5ce-492c-4c5a-f9d3f07634e6>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 28335289-1a00-468a-78bd-16bc5397a632
+  Components:
+    []
+- !<SceneObject/4dcc78b1-26f0-4948-67bc-d1cbada976ee>
+  PrefabRemaps:
+    []
+  Name: Sleeve
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8cd0e0ac-e558-4dc8-4ce3-331b2a3512f5
+- !<SceneObject/85cf4f34-e4d0-4333-4aff-33c4c5acc77f>
+  PrefabRemaps:
+    []
+  Name: PassengerArmSegment
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 33646178-f5ce-492c-4c5a-f9d3f07634e6
+  Components:
+    []
+- !<RenderMeshVisual/8cd0e0ac-e558-4dc8-4ce3-331b2a3512f5>
+  PrefabRemaps:
+    []
+  Name: Sleeve
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3074e625-9a68-41da-8cb4-e0c34ba81034
+  Mesh: !<reference> a4c30c0f-5776-4398-9cde-7f8d33b0eb12
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/9f31ac36-abd5-4471-8ac8-b13bc5d70e49>
+  Prototype: !<ObjectOwner/dbee14db-7384-4dc7-80a0-b1ef2ec6bcf4>
+    PackagePath: ""
+    objects:
+      - !<own> 85cf4f34-e4d0-4333-4aff-33c4c5acc77f

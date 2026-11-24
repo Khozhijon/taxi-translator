@@ -27,6 +27,7 @@ import {Button} from "UIKit.lspkg/Scripts/Components/Button/Button"
 import {ElementContent, TextAlignment} from "UIKit.lspkg/Scripts/Components/Content/ElementContent"
 import {addContentToElement} from "UIKit.lspkg/Scripts/Components/Content/ElementContentFactory"
 import {RoundedRectangle} from "UIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangle"
+import {RoundedRectBlendMode} from "UIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangleTypes"
 import {CanvasController} from "UIKit.lspkg/Scripts/Utility/CanvasController"
 import {createChildSceneObjectWithParentLayer} from "UIKit.lspkg/Scripts/Utility/SceneUtilities"
 import {IMAGE_MATERIAL_ASSET} from "UIKit.lspkg/Scripts/Utility/Assets"
@@ -232,6 +233,7 @@ export function makeText(parent: SceneObject, name: string, cfg: TextCfg): Text 
   const so = findChild(parent, name) ?? child(parent, name)
   let t = so.getComponent("Component.Text") as Text | null
   if (!t) t = so.createComponent("Component.Text") as Text
+  applyUiFont(t)
   t.text = cfg.text
   t.size = emCmToTextSize(cfg.emCm)
   if (cfg.weight !== undefined) t.weight = cfg.weight
@@ -381,4 +383,129 @@ export {
   TextAlignment,
   RoundedRectangle,
   CanvasController
+}
+
+// ─── Font (Montserrat ExtraBold, SIL OFL 1.1, Assets/Fonts/Montserrat-ExtraBold.ttf) ────────────────────────
+
+let UI_FONT: Font | null | undefined = undefined
+
+/** The Lens-wide UI font, resolved once at lifecycle time; null keeps the system font. */
+export function uiFont(): Font | null {
+  if (UI_FONT === undefined) {
+    try {
+      UI_FONT = requireAsset("../Fonts/Montserrat-ExtraBold.ttf") as Font
+    } catch (e) {
+      print(`[UIKitHelpers] Montserrat font not found - system font fallback (${e})`)
+      UI_FONT = null
+    }
+  }
+  return UI_FONT
+}
+
+export function applyUiFont(t: Text | null): void {
+  const f = uiFont()
+  if (t && f) t.font = f
+}
+
+// ─── Frosted cards and liquid-glass layers ─────────────────────────────────
+
+export type CardStyle = "frostedYellow" | "alarm" | "paid"
+
+/**
+ * Style a card's RoundedRectangle as a semi-transparent frosted-yellow glass pane:
+ * alpha-blended (Normal) gradient fill and a light top-edge highlight border.
+ * "alarm" is warmer/stronger with a crimson border so WARNING reads as an alert.
+ */
+export function styleCard(rr: RoundedRectangle, style: CardStyle): void {
+  rr.blendMode = RoundedRectBlendMode.Normal
+  rr.gradient = true
+  if (style === "paid") {
+    // Frosted green glass with a deep-green border: the "Paid" confirmation at the end.
+    rr.setBackgroundGradient({
+      enabled: true,
+      type: "Linear",
+      start: new vec2(0, 1),
+      end: new vec2(0, -1),
+      stop0: {color: new vec4(0.78, 1.0, 0.82, 0.88), percent: 0, enabled: true},
+      stop1: {color: new vec4(0.45, 0.88, 0.58, 0.82), percent: 1, enabled: true}
+    })
+    rr.border = true
+    rr.borderSize = 0.45
+    rr.borderColor = new vec4(0.0, 0.42, 0.2, 1)
+    return
+  }
+  if (style === "alarm") {
+    rr.setBackgroundGradient({
+      enabled: true,
+      type: "Linear",
+      start: new vec2(0, 1),
+      end: new vec2(0, -1),
+      stop0: {color: new vec4(1.0, 0.9, 0.32, 0.9), percent: 0, enabled: true},
+      stop1: {color: new vec4(1.0, 0.7, 0.16, 0.84), percent: 1, enabled: true}
+    })
+    rr.border = true
+    rr.borderSize = 0.45
+    rr.borderColor = new vec4(0.78, 0.06, 0.05, 1)
+  } else {
+    rr.setBackgroundGradient({
+      enabled: true,
+      type: "Linear",
+      start: new vec2(-1, 1),
+      end: new vec2(1, -1),
+      stop0: {color: new vec4(1.0, 0.95, 0.55, 0.78), percent: 0, enabled: true},
+      stop1: {color: new vec4(1.0, 0.84, 0.3, 0.62), percent: 1, enabled: true}
+    })
+    rr.border = true
+    rr.borderSize = 0.3
+    rr.borderColor = new vec4(1, 1, 0.92, 0.85)
+  }
+}
+
+/**
+ * Liquid-glass layers for a capsule button, created on `host` BEFORE the button content
+ * so they paint under the icon and label (Canvas hierarchy order): a translucent body with
+ * a bright top rim, and a soft specular sheen across the upper part of the pill.
+ */
+export function addGlassLayers(host: SceneObject, w: number, h: number): void {
+  if (findChild(host, "GlassBody")) return
+  const bodySo = child(host, "GlassBody", new vec3(0, 0, -0.05))
+  const body = bodySo.createComponent(RoundedRectangle.getTypeName()) as RoundedRectangle
+  body.size = new vec2(w, h)
+  body.cornerRadius = h / 2
+  body.blendMode = RoundedRectBlendMode.Normal
+  body.gradient = true
+  body.setBackgroundGradient({
+    enabled: true,
+    type: "Linear",
+    start: new vec2(0, 1),
+    end: new vec2(0, -1),
+    stop0: {color: new vec4(0.98, 0.99, 1.0, 0.42), percent: 0, enabled: true},
+    stop1: {color: new vec4(0.62, 0.74, 0.92, 0.2), percent: 1, enabled: true}
+  })
+  body.border = true
+  body.borderSize = 0.22
+  body.borderType = "Gradient"
+  body.setBorderGradient({
+    enabled: true,
+    type: "Linear",
+    start: new vec2(0, 1),
+    end: new vec2(0, -1),
+    stop0: {color: new vec4(1, 1, 1, 0.95), percent: 0, enabled: true},
+    stop1: {color: new vec4(1, 1, 1, 0.18), percent: 1, enabled: true}
+  })
+
+  const sheenSo = child(host, "GlassSheen", new vec3(0, h * 0.2, -0.02))
+  const sheen = sheenSo.createComponent(RoundedRectangle.getTypeName()) as RoundedRectangle
+  sheen.size = new vec2(w - h * 0.5, h * 0.42)
+  sheen.cornerRadius = h * 0.21
+  sheen.blendMode = RoundedRectBlendMode.Normal
+  sheen.gradient = true
+  sheen.setBackgroundGradient({
+    enabled: true,
+    type: "Linear",
+    start: new vec2(0, 1),
+    end: new vec2(0, -1),
+    stop0: {color: new vec4(1, 1, 1, 0.5), percent: 0, enabled: true},
+    stop1: {color: new vec4(1, 1, 1, 0.0), percent: 1, enabled: true}
+  })
 }

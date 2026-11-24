@@ -11,7 +11,7 @@
  * Must not: create text components, import UI kits, or be called before Main's OnStart
  *           (every dep is a sibling ScriptComponent / UI module).
  */
-import { Phase, Scheduler } from "./TaxiTranslatorSceneContracts";
+import { Phase, Scheduler, METER_TIP_DELAY_SECONDS } from "./TaxiTranslatorSceneContracts";
 import {
     HOTEL_LABEL,
     ARRIVAL_TITLE,
@@ -53,6 +53,10 @@ export interface RideDeps {
     alertFrame: TaxiTranslatorAlertFrameUI;
     scheduler: Scheduler;
     settings: () => RideSettings;
+    /** Called once when the taxi stops at the hotel (Main starts the arrival ending). */
+    onArrived?: () => void;
+    /** Called once, METER_TIP_DELAY_SECONDS of ride time after the start (meter-off scene). */
+    onMeterCheck?: () => void;
 }
 
 /** Phases in which the ride keeps moving only when pauseRideOnAlert is off. */
@@ -61,6 +65,7 @@ const ALERT_PHASES: Phase[] = [
     "chooseReply3",
     "reply3Reading",
     "reply3Playing",
+    "driverRespects", // only reached here if "Read it myself" is first used at the wrong turn
     "driverExplains",
 ];
 
@@ -116,6 +121,18 @@ export class TaxiTranslatorRideController {
                 this.progress = next;
                 this.moveDot(this.progress);
             }
+        }
+
+        // Meter-off scene: once, early in the ride (its phases pause the dot until it is done).
+        if (
+            phase === "riding" &&
+            !state.meterSceneDone &&
+            this.progress * Math.max(s.rideSeconds, 1) >= METER_TIP_DELAY_SECONDS
+        ) {
+            state.meterSceneDone = true;
+            const cb = this.deps.onMeterCheck;
+            if (cb) this.safe("tick.onMeterCheck", cb);
+            return;
         }
 
         this.evaluate();
@@ -228,6 +245,8 @@ export class TaxiTranslatorRideController {
                 arrivalDriverLine(a.driverWordsTr, a.driverWordsEn)
             )
         );
+        const cb = this.deps.onArrived;
+        if (cb) this.safe("arrive.onArrived", cb);
     }
 
     private cancelAlertTimer(): void {
@@ -245,7 +264,7 @@ export class TaxiTranslatorRideController {
 
     private updateClock(): void {
         if (!this.rideStarted) return;
-        if (this.deps.state.phase === "arrived") return;
+        if (this.arrived) return;
         const now = new Date();
         const text = this.pad2(now.getHours()) + ":" + this.pad2(now.getMinutes());
         if (text === this.lastClockText) return;

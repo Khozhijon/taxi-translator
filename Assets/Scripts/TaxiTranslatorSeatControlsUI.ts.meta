@@ -32,6 +32,7 @@
     faceEye: false
     iconSizeCm: false
     labelTextSize: false
+    pokeHand: false
     retriggerGuardSec: false
     showGuardSec: false
   ScriptTypesHidden:
@@ -46,14 +47,16 @@
     - faceEye: true
       labelTextSize: !<float> 44.000000
       iconSizeCm: 2.400000
+      pokeHand: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
       retriggerGuardSec: 0.300000
       showGuardSec: 0.600000
   ScriptTypes:
     -
       {}
   InputLines:
-    - '// @input bool faceEye = true {"hint":"Rotate each surface root so its face points at the rear-seat eye (world origin)."}'
+    - "// @input bool faceEye = true {\"hint\":\"Rotate each surface root so its face points at the seated eye (this object's own position).\"}"
     - '// @input float labelTextSize = 44 {"hint":"Button label font size (UIKit ElementContent.textSize, not cm)."}'
     - '// @input float iconSizeCm = 2.4 {"hint":"Leading icon size in cm."}'
+    - "// @input AssignableType_1 pokeHand {\"hint\":\"Optional: the passenger's cartoon hand that reaches in and presses each button.\"}"
     - '// @input float retriggerGuardSec = 0.3 {"hint":"Ignore repeated triggers of the same button within this many seconds."}'
     - "// @input float showGuardSec = 0.6 {\"hint\":\"Ignore every trigger for this many seconds after a group appears (stops one pinch's release from pressing the button that replaced the one it pressed).\", \"widget\":\"slider\", \"min\":0, \"max\":2, \"step\":0.05}"

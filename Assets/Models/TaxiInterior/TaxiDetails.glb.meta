@@ -1,0 +1,1030 @@
+- !<AssetImportMetadata/22568205-0bab-4604-b8e3-c134897e8cdc>
+  ImportedAssetIds:
+    .hidden/CardFace: !<reference> 5551cab5-17d2-4c75-93d0-dbdcf4a075c7
+    08e0458ed899af11: !<reference> c6fbdc0d-8f0f-422c-b7ce-293eaa60dbca
+    097334b4b070ee4c: !<reference> 70623e93-c519-478f-b50d-642d5321186d
+    0cb765d09288746f: !<reference> 56d96921-0e33-49d3-85a3-0bc80de04955
+    0d2bfa70782f4919: !<reference> a72eb2a8-4533-42c5-a33f-321a8a91b46a
+    124087d02ecd3bb2: !<reference> 3ba65236-6b11-411b-91cc-1597cd431d49
+    22aeff7a01252bdb: !<reference> c2ee80f9-b9be-41e8-a09d-69006f46994a
+    26ba073d67b9d0dd: !<reference> 3cee4c3a-0616-4b85-acc1-510d47b2e19a
+    32d3623d9d026143: !<reference> aeb7fc36-6914-4e4a-9458-70dd1f59624a
+    37e1a97744667ec0: !<reference> cc7ef3ff-60b4-44b2-9a69-37b9a4ba3ce9
+    38f5933ec81b95ff: !<reference> 14c104d6-4de7-4cb0-b0bb-70f6018ddef5
+    3ae6571c81a45558: !<reference> d4da3e02-7aeb-4b0d-861e-39e36ba24a61
+    3c68a9a7bc4eac25: !<reference> d0d4fa3a-e70c-48d2-b472-c1c358d2b672
+    3cd27cef6aad4c85: !<reference> 47fc6470-68a6-4641-8f27-7f9af5a7cb15
+    3f08a260234aad9c: !<reference> 030d5c0a-4e25-4a95-b61e-d99497f83696
+    3f1611ed5f9ff2ee: !<reference> 73666b4e-c565-43a8-b4be-6a53052dbd19
+    404799a5c44e81f1: !<reference> cdaee579-707b-4e59-ba0b-d50328e31fba
+    52116a9ea4f4eb5e: !<reference> fd929d13-6987-4796-9a70-97f4d36f0ed5
+    57c89caca36d199e: !<reference> 6f412f0f-c68b-46f7-810f-c7ae39d3bcb6
+    5d4a8f9e4fb241e5: !<reference> abc0c5f9-ef33-4f5f-a044-b18ae11b1926
+    5f0f8f2c9fbd144b: !<reference> 5b0fd804-bf8f-45c4-8568-26c7a434c36a
+    632b77b671100e6e: !<reference> 680ae21c-efe1-4a19-8de6-301529971ec4
+    709159721272ad37: !<reference> 2d86d115-a58f-437f-83ac-b63535beb49c
+    734c8ecf342b82cc: !<reference> 04653508-f617-4e92-828c-9e96387931de
+    74ebe02734880fbb: !<reference> 8d72e9ee-a1cd-4af2-a58a-ea4b3cc3c57a
+    75798ba246dbd12d: !<reference> 7ebe0ce0-c7cd-4c29-b8b8-5a0fa509432f
+    78ab7ce9822eed08: !<reference> 0ad1815e-e5dd-4cf1-904f-fb7dbddca467
+    7d643754ab948d2a: !<reference> 895d2f5c-4433-4102-b74d-5b3685d4ea86
+    7d679d9c4215f6cc: !<reference> 9ba1724e-6d94-4e59-b937-43ecfa389b43
+    8234ee1e91165f4d: !<reference> 67e1d798-76dd-4621-85ac-a98abed35fa8
+    86b5ad0c453bc721: !<reference> 8d4d83ae-7c95-4212-88d4-5aa8a3d7c1cb
+    88ab437fd121cc69: !<reference> bf064834-7f32-44d2-93da-e598b4b61d35
+    8967bc3c6d97dce8: !<reference> 4f94e834-0e25-454e-a845-798d46875294
+    8a9fcbffc9c8953e: !<reference> ef38cbb3-dea4-4de9-989f-2df17d3445e9
+    8c2c6f3cf8d060fd: !<reference> 70c53d42-581c-463f-9080-6a2eabcf4c2d
+    90cac530eb76f3dc: !<reference> 7f22d8cb-03ea-4a72-af0d-3cb9c1f88fb0
+    951587bc6ad07467: !<reference> 5a5ee1a0-eddf-4812-b796-e917430b3ace
+    9f9710a1c3961ffe: !<reference> 65e3f19e-097c-4585-918a-24c43ec0bc1f
+    Materials/CardFace: !<reference> 1faddc7d-af5d-4df7-941e-1bc6823074ac
+    Materials/CardFace|CardFace|GraphPassInfo: !<reference> 94119e7b-407b-49aa-9fff-68c50712a0e2
+    Materials/CardHeader: !<reference> 4c87320f-350a-4bfa-8f63-d8f8d5b79130
+    Materials/CardHeader|CardHeader|GraphPassInfo: !<reference> ef5f559c-549d-46d8-aaa3-3aff603ba193
+    Materials/CardHolder: !<reference> d4cef759-31d1-4a0d-9129-388d65a7d7e8
+    Materials/CardHolder|CardHolder|GraphPassInfo: !<reference> f2862986-32eb-47a2-a63d-d9684ee7083b
+    Materials/CardLines: !<reference> bb75b065-2916-47ef-97e2-3763999ac953
+    Materials/CardLines|CardLines|GraphPassInfo: !<reference> dab60246-3d66-4d1a-ae66-c8f3a3300638
+    Materials/CardPhoto: !<reference> 456d2760-1c75-403d-b30e-b4614b34b9b9
+    Materials/CardPhoto|CardPhoto|GraphPassInfo: !<reference> 7fb52f64-6a82-428b-9c22-f773b1d71f22
+    Materials/CheckBlack: !<reference> 8acea23f-c54a-49e3-a24f-474c1a4a2116
+    Materials/CheckBlack|CheckBlack|GraphPassInfo: !<reference> c2e38cfb-e87f-4dac-839e-5c28b340afde
+    Materials/CheckYellow: !<reference> 8115ced9-51af-4cf4-a3a4-96ee708d8d1a
+    Materials/CheckYellow|CheckYellow|GraphPassInfo: !<reference> d4e25697-6a7e-49ce-8c8c-1fec90c05cfb
+    Materials/Cord: !<reference> 443513e4-7361-4658-982d-192e103fc9b2
+    Materials/Cord|Cord|GraphPassInfo: !<reference> 1ebf8503-0a63-498f-a8b6-5b9c74a6480e
+    Materials/MeterBody: !<reference> 445c6ebf-ce40-4bdf-bbff-7908d83cc4ad
+    Materials/MeterBody|MeterBody|GraphPassInfo: !<reference> 295211d3-65e6-4990-b49d-8cb13a7651d8
+    Materials/MeterLED: !<reference> 7767ddb8-936e-4565-a2e7-a0ee6b43ea61
+    Materials/MeterLED|MeterLED|GraphPassInfo: !<reference> 53e36ef4-992f-4f03-a0d7-bf6a9d96bde7
+    Materials/MirrorBody: !<reference> b021ffb7-bf23-4240-9e2f-c85c001dc519
+    Materials/MirrorBody|MirrorBody|GraphPassInfo: !<reference> 5cdc7dcb-74da-4c7a-b6a8-aabc7fb1cd44
+    Materials/MirrorGlass: !<reference> 0c63af64-dac4-4b48-a071-d93a18d78440
+    Materials/MirrorGlass|MirrorGlass|GraphPassInfo: !<reference> d31e07bd-b5f4-4d79-b6cc-9c5c47206515
+    Materials/MountArm: !<reference> c820c182-321f-491b-a27b-743a10d3b7de
+    Materials/MountArm|MountArm|GraphPassInfo: !<reference> 7f900e75-73a5-4aa5-8a4f-f8c7a509c8d5
+    Materials/NavRoad: !<reference> 794207d2-7b65-4796-b755-b6baf0df5687
+    Materials/NavRoad|NavRoad|GraphPassInfo: !<reference> 94baa0d9-bce9-450d-ac5f-734db76ad5ee
+    Materials/NavRoute: !<reference> 05e52a25-38f4-4655-a144-91696d2f916f
+    Materials/NavRoute|NavRoute|GraphPassInfo: !<reference> 02a5d67b-f090-4272-a508-c4981ae02353
+    Materials/NazarBlack: !<reference> 79464905-eb47-4cba-96a0-0f7ab4d6d3ab
+    Materials/NazarBlack|NazarBlack|GraphPassInfo: !<reference> 4bbf787b-1590-4343-8ca3-22dc93a9b839
+    Materials/NazarBlue: !<reference> 9286d5f5-5f7d-4253-bae3-3dfc992eaba5
+    Materials/NazarBlue|NazarBlue|GraphPassInfo: !<reference> 8f95c77e-0c81-4a90-a781-e9c7bf189649
+    Materials/NazarLight: !<reference> 7c60c6f0-856f-4cdb-acc9-067b46280c86
+    Materials/NazarLight|NazarLight|GraphPassInfo: !<reference> bbd0f78f-7524-4281-891f-77dbc268bcd0
+    Materials/NazarWhite: !<reference> e84e8f8c-f45a-41d8-ae63-3c941abd5135
+    Materials/NazarWhite|NazarWhite|GraphPassInfo: !<reference> 18ac1105-284b-4aec-8661-b285b8dc52c2
+    Materials/PhoneBody: !<reference> 40cdfdbd-ae60-4980-907c-b5d5b76c8d57
+    Materials/PhoneBody|PhoneBody|GraphPassInfo: !<reference> 2abe8b5f-8978-4418-bd06-e64b4314e4b5
+    Materials/PhoneScreen: !<reference> f4030422-0a7e-4c40-8b6f-472a29079c93
+    Materials/PhoneScreen|PhoneScreen|GraphPassInfo: !<reference> a2db9729-0f59-475d-b699-1748b091132f
+    Materials/TaxiLight: !<reference> 3c0fb91c-e7d4-4e42-80a8-acb1ccc18b32
+    Materials/TaxiLight|TaxiLight|GraphPassInfo: !<reference> 7d3ef560-fd3a-4806-a3cf-36bb20dd4d05
+    Materials/Visor: !<reference> aea42bcf-8198-42d6-ac08-34c89fd642ff
+    Materials/Visor|Visor|GraphPassInfo: !<reference> 73af436e-7320-4a8d-9ddd-e81bc58f6bd1
+    Meshes/CardFace: !<reference> d6f8b563-eb40-42d1-8185-9e5776b905c8
+    Meshes/CardHeader: !<reference> c6805666-0448-4056-87be-c53174df1d18
+    Meshes/CardHolder: !<reference> d626c04c-109b-4702-b680-00ac5d8b1272
+    Meshes/CardLines: !<reference> a4deae08-75b4-43c8-b0f1-6e0e899df4b2
+    Meshes/CardPhoto: !<reference> 8b9c424d-4ab4-4b2b-94a8-6e1d7f85c2ad
+    Meshes/CheckBlack: !<reference> 8c737e27-b0a6-451c-b8c5-352c43be31a6
+    Meshes/CheckYellow: !<reference> a92bfe57-4c87-46e1-883e-eb3595f56838
+    Meshes/Cord: !<reference> 719e6028-9a85-4499-859e-f9c4391a551e
+    Meshes/MeterBody: !<reference> 9793f9a4-d803-4d38-9a92-3c4e93fde3a2
+    Meshes/MeterLED: !<reference> 048906fe-8053-4188-973a-88dc9fc3ac0f
+    Meshes/MirrorBody: !<reference> 71e209a5-c7d4-48b7-a32a-24d6748906c2
+    Meshes/MirrorGlass: !<reference> 7c7115f4-d60d-4f29-8ddf-398feed71fc9
+    Meshes/MountArm: !<reference> 7add9fbe-4a10-448e-a886-50bbaca385f0
+    Meshes/NavRoad: !<reference> 81ddf979-8690-4cc8-bcf4-4003dbcd9ceb
+    Meshes/NavRoute: !<reference> a6f3c03c-a622-42d0-b7e5-14996a5532e0
+    Meshes/NazarBlack: !<reference> b0a2740a-6238-40c9-a747-936afc3f7707
+    Meshes/NazarBlue: !<reference> 0374585a-2a15-4166-a0d6-b3405dcdd2a2
+    Meshes/NazarLight: !<reference> e269e835-9c85-4894-9409-fe36d5fb291f
+    Meshes/NazarWhite: !<reference> 111c8b5b-f2d9-4898-a072-c3940388abdb
+    Meshes/PhoneBody: !<reference> f76bf4db-037c-4549-bda7-da7a5f9f0861
+    Meshes/PhoneScreen: !<reference> 7bcdd550-8651-406d-ab88-0e13c40cb13c
+    Meshes/TaxiLight: !<reference> 248abc1c-b9fa-425c-af18-088a8146c181
+    Meshes/Visor: !<reference> c2c3fca8-0a7e-4c11-989d-18fc37ce5e67
+    Scene: !<reference> 1ee6b7cc-d6ad-43a8-b11d-c17d6ddcc16a
+    a080551b65ef301e: !<reference> 878073af-ed08-4738-9f87-676e74df849e
+    a458d423e2b05e4c: !<reference> f435b336-9bbf-486e-ac4d-c773e7ae19e4
+    a5f16b575213eb31: !<reference> 0235a1b6-aaae-498a-b90e-46423c153ddc
+    ba7d2149a4a46dab: !<reference> 620bc7ee-1907-46b4-a1c2-e3eb814d7b6b
+    ce99fb497ad1acf8: !<reference> 227e6070-efd9-4a8a-8cef-fc11c24e0ec0
+    d3c1f9ccc772f437: !<reference> 000aae31-bd1d-48d0-9f9f-9a4b5d1f5c49
+    e208a73095e11ede: !<reference> 2623ce42-899f-4832-8827-5ffae30728e2
+    e3a75d27f59db44e: !<reference> 5fc9eecf-91be-467c-aaa0-ae9db0450be2
+    e883dbc52abb9dfe: !<reference> 0faa710b-4926-4d39-af9d-a3809d79c4e5
+    eb74df2bc4175e92: !<reference> 113ae28e-56f0-43fc-886d-45068d2a9cd2
+    f36668ce9420d0d7: !<reference> ef661b1e-361d-4653-a884-7309ce6865c3
+    fc357a45a05adc91: !<reference> 86eb58b9-5eec-4e43-a906-ac10d6d153e9
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 1ee6b7cc-d6ad-43a8-b11d-c17d6ddcc16a
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> a2b98121-f9a4-47ef-b415-2dfbbe093a8d
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/000aae31-bd1d-48d0-6060-65b4a2e0a3b6>
+  PrefabRemaps:
+    []
+  Name: TaxiLight
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3c0fb91c-e7d4-4e42-80a8-acb1ccc18b32
+  Mesh: !<reference> 248abc1c-b9fa-425c-af18-088a8146c181
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/0235a1b6-aaae-498a-46f1-b9bdc3eac223>
+  PrefabRemaps:
+    []
+  Name: CardLines
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0faa710b-4926-4d39-5062-5c7f62863b1a
+- !<SceneObject/030d5c0a-4e25-4a95-49e1-266b6807c969>
+  PrefabRemaps:
+    []
+  Name: MeterLED
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 47fc6470-68a6-4641-70d8-80650a5834ea
+- !<SceneObject/04653508-f617-4e92-7d73-6169c786ce21>
+  PrefabRemaps:
+    []
+  Name: CardPhoto
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 620bc7ee-1907-46b4-5e3d-1c147eb28494
+- !<RenderMeshVisual/0ad1815e-e5dd-4cf1-6fb0-048242235b98>
+  PrefabRemaps:
+    []
+  Name: MirrorBody
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b021ffb7-bf23-4240-9e2f-c85c001dc519
+  Mesh: !<reference> 71e209a5-c7d4-48b7-a32a-24d6748906c2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/0faa710b-4926-4d39-5062-5c7f62863b1a>
+  PrefabRemaps:
+    []
+  Name: CardLines
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bb75b065-2916-47ef-97e2-3763999ac953
+  Mesh: !<reference> a4deae08-75b4-43c8-b0f1-6e0e899df4b2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/113ae28e-56f0-43fc-7792-baf972d5632d>
+  PrefabRemaps:
+    []
+  Name: NazarWhite
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cdaee579-707b-4e59-45f4-2afcd71ce045
+- !<RenderMeshVisual/14c104d6-4de7-4cb0-4f44-8f09fe72210a>
+  PrefabRemaps:
+    []
+  Name: NazarBlack
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 79464905-eb47-4cba-96a0-0f7ab4d6d3ab
+  Mesh: !<reference> b0a2740a-6238-40c9-a747-936afc3f7707
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/227e6070-efd9-4a8a-7310-03ee3db1f13f>
+  PrefabRemaps:
+    []
+  Name: NazarLight
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7c60c6f0-856f-4cdb-acc9-067b46280c86
+  Mesh: !<reference> e269e835-9c85-4894-9409-fe36d5fb291f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2623ce42-899f-4832-77d8-a0051cf8d71d>
+  PrefabRemaps:
+    []
+  Name: CardFace
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 70623e93-c519-478f-4af2-9bd2acdee792
+- !<SceneObject/2d86d115-a58f-437f-7c53-49caca414b63>
+  PrefabRemaps:
+    []
+  Name: MountArm
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7ebe0ce0-c7cd-4c29-4747-a5f05af6bcd0
+- !<SceneObject/3ba65236-6b11-411b-6e33-ea6832bce2b6>
+  PrefabRemaps:
+    []
+  Name: TaxiLight
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 000aae31-bd1d-48d0-6060-65b4a2e0a3b6
+- !<SceneObject/3cee4c3a-0616-4b85-533e-aef2b84d1e65>
+  PrefabRemaps:
+    []
+  Name: Taxidetails
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bf064834-7f32-44d2-6c25-1a674b49e2ca
+  Components:
+    []
+- !<RenderMeshVisual/47fc6470-68a6-4641-70d8-80650a5834ea>
+  PrefabRemaps:
+    []
+  Name: MeterLED
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7767ddb8-936e-4565-a2e7-a0ee6b43ea61
+  Mesh: !<reference> 048906fe-8053-4188-973a-88dc9fc3ac0f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/4f94e834-0e25-454e-57ba-8672b978ad6b>
+  PrefabRemaps:
+    []
+  Name: CardHeader
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4c87320f-350a-4bfa-8f63-d8f8d5b79130
+  Mesh: !<reference> c6805666-0448-4056-87be-c53174df1d18
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/56d96921-0e33-49d3-7a5c-f437f21fb6aa>
+  PrefabRemaps:
+    []
+  Name: PhoneScreen
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f4030422-0a7e-4c40-8b6f-472a29079c93
+  Mesh: !<reference> 7bcdd550-8651-406d-ab88-0e13c40cb13c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/5a5ee1a0-eddf-4812-4869-16e8bcf4c531>
+  PrefabRemaps:
+    []
+  Name: MirrorGlass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0c63af64-dac4-4b48-a071-d93a18d78440
+  Mesh: !<reference> 7c7115f4-d60d-4f29-8ddf-398feed71fc9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5b0fd804-bf8f-45c4-7a97-d9385bcb3c95>
+  PrefabRemaps:
+    []
+  Name: CheckBlack
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9ba1724e-6d94-4e59-46c8-bc1305c764bc
+- !<RenderMeshVisual/5fc9eecf-91be-467c-555f-51624fbaf41d>
+  PrefabRemaps:
+    []
+  Name: Cord
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 443513e4-7361-4658-982d-192e103fc9b2
+  Mesh: !<reference> 719e6028-9a85-4499-859e-f9c4391a551e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/620bc7ee-1907-46b4-5e3d-1c147eb28494>
+  PrefabRemaps:
+    []
+  Name: CardPhoto
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 456d2760-1c75-403d-b30e-b4614b34b9b9
+  Mesh: !<reference> 8b9c424d-4ab4-4b2b-94a8-6e1d7f85c2ad
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/65e3f19e-097c-4585-6e75-db3bc13f43e0>
+  PrefabRemaps:
+    []
+  Name: MeterBody
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 445c6ebf-ce40-4bdf-bbff-7908d83cc4ad
+  Mesh: !<reference> 9793f9a4-d803-4d38-9a92-3c4e93fde3a2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/67e1d798-76dd-4621-7a53-5675412ca057>
+  PrefabRemaps:
+    []
+  Name: CheckYellow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c6fbdc0d-8f0f-422c-4831-d6c1559f2435
+- !<SceneObject/680ae21c-efe1-4a19-7219-cfead668e13b>
+  PrefabRemaps:
+    []
+  Name: Visor
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> abc0c5f9-ef33-4f5f-5fbb-4e751ee4e6d9
+- !<SceneObject/6f412f0f-c68b-46f7-7ef0-3851c62c4349>
+  PrefabRemaps:
+    []
+  Name: NazarBlack
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 14c104d6-4de7-4cb0-4f44-8f09fe72210a
+- !<RenderMeshVisual/70623e93-c519-478f-4af2-9bd2acdee792>
+  PrefabRemaps:
+    []
+  Name: CardFace
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1faddc7d-af5d-4df7-941e-1bc6823074ac
+  Mesh: !<reference> d6f8b563-eb40-42d1-8185-9e5776b905c8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/70c53d42-581c-463f-6f7f-95d15430b3d2>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a72eb2a8-4533-42c5-5cc0-cde5756e4b95
+    - !<own> 030d5c0a-4e25-4a95-49e1-266b6807c969
+    - !<own> 3ba65236-6b11-411b-6e33-ea6832bce2b6
+    - !<own> 5b0fd804-bf8f-45c4-7a97-d9385bcb3c95
+    - !<own> 2d86d115-a58f-437f-7c53-49caca414b63
+    - !<own> cc7ef3ff-60b4-44b2-6596-c8465b45c316
+    - !<own> 7f22d8cb-03ea-4a72-50f2-c3463e07704f
+    - !<own> d0d4fa3a-e70c-48d2-4b8d-3e3ca72d498d
+    - !<own> c2ee80f9-b9be-41e8-5f62-96ff90b966b5
+    - !<own> ef661b1e-361d-4653-577b-8cf631979a3c
+    - !<own> 8d72e9ee-a1cd-4af2-5a75-15b4c33c3a85
+    - !<own> 878073af-ed08-4738-6078-98918b207b61
+    - !<own> fd929d13-6987-4796-658f-680b2c90f12a
+    - !<own> 113ae28e-56f0-43fc-7792-baf972d5632d
+    - !<own> 8d4d83ae-7c95-4212-772b-a5575c283e34
+    - !<own> 6f412f0f-c68b-46f7-7ef0-3851c62c4349
+    - !<own> 680ae21c-efe1-4a19-7219-cfead668e13b
+    - !<own> 67e1d798-76dd-4621-7a53-5675412ca057
+    - !<own> ef38cbb3-dea4-4de9-6760-d20e82cbba16
+    - !<own> 2623ce42-899f-4832-77d8-a0051cf8d71d
+    - !<own> 895d2f5c-4433-4102-48b2-a4c97a2b1579
+    - !<own> 04653508-f617-4e92-7d73-6169c786ce21
+    - !<own> 0235a1b6-aaae-498a-46f1-b9bdc3eac223
+  Components:
+    []
+- !<RenderMeshVisual/73666b4e-c565-43a8-4b41-95acfad242e6>
+  PrefabRemaps:
+    []
+  Name: PhoneBody
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 40cdfdbd-ae60-4980-907c-b5d5b76c8d57
+  Mesh: !<reference> f76bf4db-037c-4549-bda7-da7a5f9f0861
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/7ebe0ce0-c7cd-4c29-4747-a5f05af6bcd0>
+  PrefabRemaps:
+    []
+  Name: MountArm
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c820c182-321f-491b-a27b-743a10d3b7de
+  Mesh: !<reference> 7add9fbe-4a10-448e-a886-50bbaca385f0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7f22d8cb-03ea-4a72-50f2-c3463e07704f>
+  PrefabRemaps:
+    []
+  Name: PhoneScreen
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 56d96921-0e33-49d3-7a5c-f437f21fb6aa
+- !<RenderMeshVisual/86eb58b9-5eec-4e43-56f9-53ef292eac16>
+  PrefabRemaps:
+    []
+  Name: NazarBlue
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9286d5f5-5f7d-4253-bae3-3dfc992eaba5
+  Mesh: !<reference> 0374585a-2a15-4166-a0d6-b3405dcdd2a2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/878073af-ed08-4738-6078-98918b207b61>
+  PrefabRemaps:
+    []
+  Name: Cord
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5fc9eecf-91be-467c-555f-51624fbaf41d
+- !<SceneObject/895d2f5c-4433-4102-48b2-a4c97a2b1579>
+  PrefabRemaps:
+    []
+  Name: CardHeader
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4f94e834-0e25-454e-57ba-8672b978ad6b
+- !<SceneObject/8d4d83ae-7c95-4212-772b-a5575c283e34>
+  PrefabRemaps:
+    []
+  Name: NazarLight
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 227e6070-efd9-4a8a-7310-03ee3db1f13f
+- !<SceneObject/8d72e9ee-a1cd-4af2-5a75-15b4c33c3a85>
+  PrefabRemaps:
+    []
+  Name: MirrorGlass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5a5ee1a0-eddf-4812-4869-16e8bcf4c531
+- !<RenderMeshVisual/9ba1724e-6d94-4e59-46c8-bc1305c764bc>
+  PrefabRemaps:
+    []
+  Name: CheckBlack
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8acea23f-c54a-49e3-a24f-474c1a4a2116
+  Mesh: !<reference> 8c737e27-b0a6-451c-b8c5-352c43be31a6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/a2b98121-f9a4-47ef-b415-2dfbbe093a8d>
+  Prototype: !<ObjectOwner/f63609fa-abf8-4106-9af3-dbe489515dca>
+    PackagePath: ""
+    objects:
+      - !<own> 3cee4c3a-0616-4b85-533e-aef2b84d1e65
+- !<SceneObject/a72eb2a8-4533-42c5-5cc0-cde5756e4b95>
+  PrefabRemaps:
+    []
+  Name: MeterBody
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 65e3f19e-097c-4585-6e75-db3bc13f43e0
+- !<RenderMeshVisual/abc0c5f9-ef33-4f5f-5fbb-4e751ee4e6d9>
+  PrefabRemaps:
+    []
+  Name: Visor
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aea42bcf-8198-42d6-ac08-34c89fd642ff
+  Mesh: !<reference> c2c3fca8-0a7e-4c11-989d-18fc37ce5e67
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/aeb7fc36-6914-4e4a-6ba7-8f22e0a69db5>
+  PrefabRemaps:
+    []
+  Name: NavRoute
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 05e52a25-38f4-4655-a144-91696d2f916f
+  Mesh: !<reference> a6f3c03c-a622-42d0-b7e5-14996a5532e0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bf064834-7f32-44d2-6c25-1a674b49e2ca>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 70c53d42-581c-463f-6f7f-95d15430b3d2
+  Components:
+    []
+- !<SceneObject/c2ee80f9-b9be-41e8-5f62-96ff90b966b5>
+  PrefabRemaps:
+    []
+  Name: NavRoute
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> aeb7fc36-6914-4e4a-6ba7-8f22e0a69db5
+- !<RenderMeshVisual/c6fbdc0d-8f0f-422c-4831-d6c1559f2435>
+  PrefabRemaps:
+    []
+  Name: CheckYellow
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8115ced9-51af-4cf4-a3a4-96ee708d8d1a
+  Mesh: !<reference> a92bfe57-4c87-46e1-883e-eb3595f56838
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/cc7ef3ff-60b4-44b2-6596-c8465b45c316>
+  PrefabRemaps:
+    []
+  Name: PhoneBody
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 73666b4e-c565-43a8-4b41-95acfad242e6
+- !<RenderMeshVisual/cdaee579-707b-4e59-45f4-2afcd71ce045>
+  PrefabRemaps:
+    []
+  Name: NazarWhite
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e84e8f8c-f45a-41d8-ae63-3c941abd5135
+  Mesh: !<reference> 111c8b5b-f2d9-4898-a072-c3940388abdb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d0d4fa3a-e70c-48d2-4b8d-3e3ca72d498d>
+  PrefabRemaps:
+    []
+  Name: NavRoad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> f435b336-9bbf-486e-53b2-388c1851e61b
+- !<RenderMeshVisual/d4da3e02-7aeb-4b0d-79e1-c61c945db59e>
+  PrefabRemaps:
+    []
+  Name: CardHolder
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d4cef759-31d1-4a0d-9129-388d65a7d7e8
+  Mesh: !<reference> d626c04c-109b-4702-b680-00ac5d8b1272
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/ef38cbb3-dea4-4de9-6760-d20e82cbba16>
+  PrefabRemaps:
+    []
+  Name: CardHolder
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d4da3e02-7aeb-4b0d-79e1-c61c945db59e
+- !<SceneObject/ef661b1e-361d-4653-577b-8cf631979a3c>
+  PrefabRemaps:
+    []
+  Name: MirrorBody
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0ad1815e-e5dd-4cf1-6fb0-048242235b98
+- !<RenderMeshVisual/f435b336-9bbf-486e-53b2-388c1851e61b>
+  PrefabRemaps:
+    []
+  Name: NavRoad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 794207d2-7b65-4796-b755-b6baf0df5687
+  Mesh: !<reference> 81ddf979-8690-4cc8-bcf4-4003dbcd9ceb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/fd929d13-6987-4796-658f-680b2c90f12a>
+  PrefabRemaps:
+    []
+  Name: NazarBlue
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 86eb58b9-5eec-4e43-56f9-53ef292eac16

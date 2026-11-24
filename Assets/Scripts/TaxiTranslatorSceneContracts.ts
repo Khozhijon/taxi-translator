@@ -27,8 +27,25 @@ export const PHASES = [
     "chooseReply3",
     "reply3Reading",
     "reply3Playing",
+    "driverRespects",
     "driverExplains",
     "arrived",
+    // Arrival ending (user-requested, 22 Nov 2026): he asks €300 again, I quote his own words.
+    "arrivalDemand",
+    "awaitSpeak4",
+    "chooseReply4",
+    "reply4Reading",
+    "reply4Playing",
+    "quoteReplay",
+    "driverLaughs",
+    "paid",
+    // Meter-off scene (user-requested): early in the ride the glasses notice the dark meter.
+    "meterTip",
+    "awaitSpeak5",
+    "chooseReply5",
+    "reply5Reading",
+    "reply5Playing",
+    "driverMeterOn",
 ] as const;
 
 export type Phase = typeof PHASES[number];
@@ -54,6 +71,11 @@ export const OBJ = {
     scamExplanationCard: "ScamExplanationCard",
     clockHud: "ClockHud",
     arrivalReminderCard: "ArrivalReminderCard",
+    quoteCard: "QuoteCard",
+    paidCard: "PaidCard",
+    fareCard: "FareCard",
+    rideLogCard: "RideLogCard",
+    learnCard: "LearnCard",
     speakButton: "SpeakButton",
     readItMyselfButton: "ReadItMyselfButton",
     playItAloudButton: "PlayItAloudButton",
@@ -75,6 +97,17 @@ export const VOICE = {
     meWhyTurnTr: "VO_Me_WhyTurn_TR",
     explainTr: "VO_Driver_Explain_TR",
     explainEn: "VO_Driver_Explain_EN",
+    respectTr: "VO_Driver_Respect_TR",
+    respectEn: "VO_Driver_Respect_EN",
+    arriveTr: "VO_Driver_Arrive_TR",
+    arriveEn: "VO_Driver_Arrive_EN",
+    meQuoteTr: "VO_Me_Quote_TR",
+    laughTr: "VO_Driver_Laugh_TR",
+    laughEn: "VO_Driver_Laugh_EN",
+    meterOffEn: "VO_InEar_MeterOff_EN",
+    meMeterTr: "VO_Me_Meter_TR",
+    meterTr: "VO_Driver_Meter_TR",
+    meterEn: "VO_Driver_Meter_EN",
 } as const;
 
 export const SFX = {
@@ -83,20 +116,31 @@ export const SFX = {
     uiAppear: "UIAppear",
 } as const;
 
-/** Measured clip lengths in seconds (from the sfx step's afinfo pass). */
+/** Clip lengths in seconds, measured from the WAVs (re-measured 22 Nov 2026 after the ElevenLabs voices; re-run when the voices change). */
 export const TRACK_DURATIONS: { [name: string]: number } = {
-    VO_Driver_WhereTo_TR: 1.32,
-    VO_Driver_WhereTo_EN: 1.14,
-    VO_Me_Hotel_TR: 2.557,
-    VO_Driver_Price_TR: 1.741,
-    VO_Driver_Price_EN: 2.35,
-    VO_Me_Polite_TR: 6.697,
-    VO_Driver_Agree_TR: 1.683,
-    VO_Driver_Agree_EN: 1.828,
-    VO_InEar_SuspiciousTurn_EN: 1.234,
-    VO_Me_WhyTurn_TR: 1.855,
-    VO_Driver_Explain_TR: 7.089,
-    VO_Driver_Explain_EN: 5.088,
+    VO_Driver_WhereTo_TR: 1.12,
+    VO_Driver_WhereTo_EN: 1.237,
+    VO_Me_Hotel_TR: 2.037,
+    VO_Driver_Price_TR: 1.68,
+    VO_Driver_Price_EN: 2.517,
+    VO_Me_Polite_TR: 4.377,
+    VO_Driver_Agree_TR: 1.84,
+    VO_Driver_Agree_EN: 2.997,
+    VO_InEar_SuspiciousTurn_EN: 1.317,
+    VO_Me_WhyTurn_TR: 1.557,
+    VO_Driver_Explain_TR: 6,
+    VO_Driver_Explain_EN: 5.077,
+    VO_Driver_Respect_TR: 4.0,
+    VO_Driver_Respect_EN: 4.597,
+    VO_Driver_Arrive_TR: 3.04,
+    VO_Driver_Arrive_EN: 3.877,
+    VO_Me_Quote_TR: 4.117,
+    VO_Driver_Laugh_TR: 3.28,
+    VO_Driver_Laugh_EN: 3.957,
+    VO_InEar_MeterOff_EN: 3.147,
+    VO_Me_Meter_TR: 2.357,
+    VO_Driver_Meter_TR: 2.0,
+    VO_Driver_Meter_EN: 2.517,
     AlertChime: 0.95,
     ButtonClick: 0.08,
     UIAppear: 0.897,
@@ -106,8 +150,17 @@ export const TRACK_DURATIONS: { [name: string]: number } = {
 export const VOICE_FALLBACK_SLACK_SECONDS = 0.4;
 /** Voice wait used when fastVoice is on (tests / debug). */
 export const FAST_VOICE_SECONDS = 0.2;
-/** Small gap between a driver's TR line and its EN in-ear translation. */
+/** Small gap between the driver's Turkish line and the glasses' English in-ear translation. */
 export const LINE_GAP_SECONDS = 0.25;
+/** How long the "You've arrived" card shows after the taxi stops, before the driver turns. */
+export const ARRIVAL_CARD_HOLD_SECONDS = 1.5;
+/** Ride seconds after the start before the glasses notice the dark meter. */
+export const METER_TIP_DELAY_SECONDS = 1.5;
+/** After the green "Paid" card: the ride log grows under it, then the phrase recap appears. */
+export const RIDE_LOG_DELAY_SECONDS = 1.0;
+export const LEARN_DELAY_SECONDS = 1.2;
+/** Minimum silence between any two voice lines; a line asked for earlier waits for it. */
+export const VOICE_GAP_SECONDS = 0.3;
 
 export const ASSET_PATHS = {
     sfxDir: "Assets/GeneratedSFX/",

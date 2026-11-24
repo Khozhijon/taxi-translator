@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/779e589c-e349-4822-be9b-4105ee4de921>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 86acf041-5810-4042-aae1-f733cc5fce54
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 86acf041-5810-4042-aae1-f733cc5fce54
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 48538c84-c223-4aeb-863a-55edd08479d6
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/48538c84-c223-4aeb-863a-55edd08479d6>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: efb804ee-8175-4a03-afb7-d8d04a52468d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    elbowDrop: false
+    elbowOut: false
+    leftGrip: false
+    rightGrip: false
+    wheel: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - leftGrip: !<Vec3> {x: 15.000000, y: 60.000000, z: 27.000000}
+      rightGrip: !<Vec3> {x: -15.000000, y: 60.000000, z: 27.000000}
+      wheel: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      elbowDrop: !<float> 7.000000
+      elbowOut: !<float> 5.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input vec3 leftGrip = {15,60,27} {"hint":"Left-hand grip on the wheel rim, in LizardDriver local cm (+Z = toward the road)"}'
+    - '// @input vec3 rightGrip = {-15,60,27} {"hint":"Right-hand grip on the wheel rim, in LizardDriver local cm"}'
+    - '// @input SceneObject wheel {"hint":"Steering wheel mesh (turns with the ride); the grips follow it once captured"}'
+    - '// @input float elbowDrop = 7 {"hint":"Elbow drop below the shoulder-grip midpoint (cm)"}'
+    - '// @input float elbowOut = 5 {"hint":"Elbow push outward from the body (cm)"}'

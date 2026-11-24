@@ -1,0 +1,92 @@
+- !<AssetImportMetadata/94fe9e1c-b93c-4d59-9b90-56c92b61e2c5>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> bffd31e2-6114-4af0-a909-fc70a184f811
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> bffd31e2-6114-4af0-a909-fc70a184f811
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> cd8d9561-e1a9-4a37-93c5-5b16362ad402
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/cd8d9561-e1a9-4a37-93c5-5b16362ad402>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 512d7d6e-22cf-410c-a9e6-3aaf4acc860f
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    armSegmentCm: false
+    eye: false
+    foreArm: false
+    hand: false
+    handScale: false
+    handTilt: false
+    holdSec: false
+    lowerSec: false
+    openPose: false
+    pinchPose: false
+    pinchSec: false
+    pinchSpot: false
+    raiseSec: false
+    restArm: false
+    shoulder: false
+    upperArm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - hand: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      openPose: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      pinchPose: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      eye: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      pinchSpot: !<Vec3> {x: 9.000000, y: -11.000000, z: 40.000000}
+      handScale: 0.670000
+      handTilt: 0.600000
+      restArm: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      upperArm: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      foreArm: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      shoulder: !<Vec3> {x: 52.000000, y: -4.000000, z: 149.000000}
+      armSegmentCm: !<float> 27.000000
+      raiseSec: 0.200000
+      holdSec: 0.100000
+      pinchSec: 0.160000
+      lowerSec: 0.300000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject hand {"hint":"The hand root that moves (holds the two poses)"}'
+    - '// @input SceneObject openPose {"hint":"Relaxed pose (child of hand)"}'
+    - '// @input SceneObject pinchPose {"hint":"Pinch pose: thumb tip on the index tip (child of hand)"}'
+    - "// @input SceneObject eye {\"hint\":\"The passenger's eye (Camera Object)\"}"
+    - '// @input vec3 pinchSpot = {6,-11.5,44} {"hint":"Where the hand pinches, relative to the eye: right, up, forward (cm)"}'
+    - '// @input float handScale = 0.67 {"hint":"Hand size (1 = modelled size). 0.67: smaller, so it never covers the seat buttons", "widget":"slider", "min":0.3, "max":1.2, "step":0.01}'
+    - '// @input float handTilt {"hint":"Tips the back of the hand toward (+) or away from (-) the eye so the pinch reads", "widget":"slider", "min":-1.5, "max":1.5, "step":0.05}'
+    - '// @input SceneObject restArm {"hint":"Right arm resting on the thigh, shown while the hand is down (optional)"}'
+    - '// @input SceneObject upperArm {"hint":"Sleeve segment shoulder -> elbow while the hand is up (30 cm along Z, optional)"}'
+    - '// @input SceneObject foreArm {"hint":"Sleeve segment elbow -> hand sleeve while the hand is up (30 cm along Z, optional)"}'
+    - "// @input vec3 shoulder = {52,-4,154} {\"hint\":\"World position of the seated passenger's right shoulder joint (cm)\"}"
+    - '// @input float armSegmentCm = 27 {"hint":"Upper arm / forearm length (cm)"}'
+    - '// @input float raiseSec = 0.2 {"hint":"Seconds to raise the hand into view", "widget":"slider", "min":0.05, "max":0.6, "step":0.01}'
+    - '// @input float holdSec = 0.1 {"hint":"Seconds the relaxed hand waits before pinching", "widget":"slider", "min":0, "max":0.5, "step":0.01}'
+    - '// @input float pinchSec = 0.16 {"hint":"Seconds the fingers stay pinched", "widget":"slider", "min":0.05, "max":0.5, "step":0.01}'
+    - '// @input float lowerSec = 0.3 {"hint":"Seconds to lower the hand out of view", "widget":"slider", "min":0.1, "max":1, "step":0.01}'

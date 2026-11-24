@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/d3a052d2-3a81-40a2-af09-98f12be57bb2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 92907d34-0f41-498b-a557-ba3f3cedeead
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 92907d34-0f41-498b-a557-ba3f3cedeead
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e3327ccc-61e1-4d4d-b08d-def0d0ec414c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e3327ccc-61e1-4d4d-b08d-def0d0ec414c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fe362854-117a-4875-acaf-b7052e0944aa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    car: false
+    lampMaterial: false
+    main: false
+    street: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - main: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      street: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      car: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lampMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 main
+    - '// @input SceneObject street {"hint":"The scrolling street geometry (StreetGeometry): street things live in its frame"}'
+    - "// @input SceneObject car {\"hint\":\"The car's frame (StandIn_CarInterior): the gulls glide above the taxi\"}"
+    - '// @input Asset.Material lampMaterial {"hint":"Street-lamp glow material (Unlit_LampGlow): dim at golden hour, lit near the end of the ride"}'

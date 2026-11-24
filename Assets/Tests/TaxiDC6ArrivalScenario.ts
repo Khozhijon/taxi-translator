@@ -1,6 +1,7 @@
 /**
  * DC6 — End to end by pinching: conversation -> ride -> wrong turn (It's fine) -> the dot
- * reaches the hotel -> the windshield shows the agreed price (€30) and the driver's words.
+ * reaches the hotel -> the windshield shows the agreed price (€30) and the driver's words,
+ * then (arrival ending) the card gives way to the driver's €300 demand and the WARNING returns.
  */
 import {Scenario} from "Leaf.lspkg/Scenarios/scenario/Scenario"
 import {expect} from "Leaf.lspkg/Utils/common/Expect"
@@ -20,6 +21,7 @@ export class TaxiDC6ArrivalScenario extends Scenario {
     await k.pinchAndAdvance("SpeakButton", "awaitSpeak2")
     await k.pinchAndAdvance("PlayItAloudButton", "chooseReply2")
     await k.waitEntered("riding", 15000)
+    await k.passMeter()
     await k.waitPhase("wrongTurnAlert", 15000)
     await k.pinchAndAdvance("ItsFineButton", "wrongTurnAlert")
     const arrIdx = await k.waitEntered("arrived", 20000)
@@ -41,18 +43,21 @@ export class TaxiDC6ArrivalScenario extends Scenario {
     expect(k.visible("ArrivalReminderCard"), "ArrivalReminderCard visible").toBe(true)
     expect(k.text("ArrivalPriceText")).toBe("Agreed price: €30")
     const driver = k.text("ArrivalDriverText")
-    expect(driver.indexOf("Tamam, otuz avro.") >= 0, "driver's Turkish words: " + driver).toBe(true)
-    expect(driver.indexOf("OK, €30.") >= 0, "driver's words in English: " + driver).toBe(true)
+    expect(driver.indexOf("Tamam, tamam. Otuz avro.") >= 0, "driver's Turkish words: " + driver).toBe(true)
+    expect(driver.indexOf("OK, OK. €30.") >= 0, "driver's words in English: " + driver).toBe(true)
     expect(k.text("ArrivalTitleText").indexOf("Çırağan Palace") >= 0, "arrival title names the hotel").toBe(true)
     const glass = k.worldPos("WindshieldGlass")
     expect(Math.abs(k.worldPos("ArrivalReminderCard").z - glass.z), "card on the windshield plane").toBeLessThan(10)
     expect(k.visible("ClockHud"), "clock hidden at arrival").toBe(false)
     expect(k.visible("RedEdgeFrame"), "no red frame at arrival").toBe(false)
 
-    // The map fades away; the reminder stays.
+    // The map fades away; the reminder gives way to the arrival ending (he turns, asks €300).
+    await k.waitEntered("arrivalDemand", 5000, arrIdx)
     await sleep(2000)
     expect(k.visible("RouteMap"), "map faded out").toBe(false)
-    expect(k.visible("ArrivalReminderCard"), "reminder stays").toBe(true)
+    expect(k.visible("ArrivalReminderCard"), "reminder hidden once the driver speaks").toBe(false)
+    expect(k.visible("WarningBanner"), "WARNING back at arrival").toBe(true)
+    expect(k.text("WarningBodyText")).toBe("Agreed: €30 / Asked now: €300")
     expect(k.events.length > arrIdx).toBe(true)
   }
 }

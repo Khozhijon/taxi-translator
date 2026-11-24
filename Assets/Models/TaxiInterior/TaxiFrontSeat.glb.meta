@@ -1,0 +1,657 @@
+- !<AssetImportMetadata/382c9111-7605-497d-b187-37b383b88269>
+  ImportedAssetIds:
+    .hidden/Chrome: !<reference> 8b07a5b1-ceb6-4693-bf22-87a1462b8826
+    0e662f61804d27c5: !<reference> f6f1e6af-269d-42e5-9113-64a92cde3560
+    165808b671fecc80: !<reference> 482e3e6b-beb9-4c07-878e-776288673315
+    26ba073d67b9d0dd: !<reference> 8a72db4f-8089-47a2-9194-8003355ddb4c
+    49f911b24fc3216d: !<reference> c22b6a9b-6fe5-4d92-aa9a-c5b490967162
+    548112954c5198c9: !<reference> 5ab49798-8ed5-4b89-94d0-c59e6d646018
+    71724c612f6bd4a5: !<reference> aa65c15d-d016-4e1f-9d36-2a203a109d87
+    81e23e27fc850ff6: !<reference> 08f3c9bc-5fef-4ee4-8f01-de433b882e54
+    88ab437fd121cc69: !<reference> f39b2d1e-3a66-4c8c-8bd2-8107035fc7c3
+    8c2c6f3cf8d060fd: !<reference> 3458b702-881a-4dfe-969c-7389ebbf7687
+    Materials/Chrome: !<reference> aaba7b81-debf-4bf8-b6dc-905cc6a16fbc
+    Materials/Chrome|Chrome|GraphPassInfo: !<reference> 841d1d61-7110-4867-a819-9aee50c2f825
+    Materials/SeatBackShell: !<reference> a7c05613-99cd-4b82-8574-a4d52043df8c
+    Materials/SeatBackShell|SeatBackShell|GraphPassInfo: !<reference> 5e2e1e28-6358-438e-8062-5e0745e064c2
+    Materials/SeatBase: !<reference> 21e31a64-1d49-4dab-9d3e-b8cf6b87ac1d
+    Materials/SeatBase|SeatBase|GraphPassInfo: !<reference> 73a007b8-bb11-47c6-a5de-0c0cccc19093
+    Materials/SeatBolster: !<reference> a354a83e-8789-457c-8759-f90d53836cd1
+    Materials/SeatBolster|SeatBolster|GraphPassInfo: !<reference> 25971582-7bb9-4436-93b9-673506d6ff0f
+    Materials/SeatInsert: !<reference> 386cd72b-8fae-47ee-a55a-4ddb2998cef6
+    Materials/SeatInsert|SeatInsert|GraphPassInfo: !<reference> 30eb7ac4-e16f-45e2-b486-3353d7d56684
+    Materials/SeatTan: !<reference> fbc9fb88-c896-4eb4-aa0d-286484b2b829
+    Materials/SeatTan|SeatTan|GraphPassInfo: !<reference> a27469a3-6093-4cf0-801d-514222130bbc
+    Meshes/Chrome: !<reference> c5e649a3-de00-4ed4-bcd6-ad4301d7da7d
+    Meshes/SeatBackShell: !<reference> 919edc96-99fd-464b-b2a1-1affed1900c6
+    Meshes/SeatBase: !<reference> d971ff75-1683-4f5f-ab21-bd2ef73d593a
+    Meshes/SeatBolster: !<reference> 9b325187-5fd7-49c8-92ce-cd30610844a2
+    Meshes/SeatInsert: !<reference> 0fd5c99c-2947-4c2a-890a-26c7d86b76b0
+    Meshes/SeatTan: !<reference> af9ab24a-9385-4a00-8a0c-10f1fb44949d
+    Scene: !<reference> 42d88dc0-a8d5-4ed0-88c1-d98afce2c172
+    a59650f2cbeabc02: !<reference> 7a17355b-0e3c-43b9-a81e-85af7be67956
+    d491454f653c058a: !<reference> 0da3faf0-b651-4b83-953d-a2ed352b3d6e
+    e0fc237256494cf1: !<reference> 9f4282ed-3608-462a-acfd-a302bbbfb168
+    e83a3b68b1d93f0f: !<reference> 1fb22926-52e6-4934-ae4f-5d27032be5ca
+    f75c289801280d58: !<reference> 95fbf4fc-d9e5-4ebc-a813-cf4b1d129800
+    fcb26fd2c40dc8d7: !<reference> 8cb03251-44fd-4aff-9b22-c4703bfe457c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 42d88dc0-a8d5-4ed0-88c1-d98afce2c172
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 9bb17437-e662-47dd-a1a3-0e40a7a0187b
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/006d0bdd-2640-43e3-7f6f-94feac6dd93c>
+  PrefabRemaps:
+    []
+  Name: PostL
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aaba7b81-debf-4bf8-b6dc-905cc6a16fbc
+  Mesh: !<reference> 4c51c24f-d1a3-4c56-b38f-5136910a3138
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/0cc39bac-6e43-459f-768d-249b67090a61>
+  PrefabRemaps:
+    []
+  Name: CushionBolsterR
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a354a83e-8789-457c-8759-f90d53836cd1
+  Mesh: !<reference> ef437a43-16fd-4ffb-8a37-b7e7688cf0c9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1894d274-9f45-4273-79e8-2385a43d8362>
+  PrefabRemaps:
+    []
+  Name: RailL
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 817db9d3-21ce-42f7-56d1-43cdc2024eeb
+- !<RenderMeshVisual/21d7641e-0943-4803-6c7a-dbeb2f97141e>
+  PrefabRemaps:
+    []
+  Name: BackBolsterL
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a354a83e-8789-457c-8759-f90d53836cd1
+  Mesh: !<reference> 49502aa6-1559-406e-9fdd-72e24ca83868
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2c1a1d2a-bed8-48bc-6014-8accf5fde68f>
+  PrefabRemaps:
+    []
+  Name: RailR
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b73b420c-7c56-4db7-77d1-ba10729d86de
+- !<SceneObject/3458b702-881a-4dfe-6963-8c7614408978>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7ee9ed96-d2bd-46ba-6859-123adf73cdd4
+    - !<own> 1894d274-9f45-4273-79e8-2385a43d8362
+    - !<own> 2c1a1d2a-bed8-48bc-6014-8accf5fde68f
+    - !<own> 7fea465f-feb8-4ee6-540d-6c92ec47532c
+    - !<own> 74ebd1c3-fd86-491b-5e94-6f634e8dab29
+    - !<own> ce608d01-6029-4248-4d18-1cb83251461b
+    - !<own> 46e7789e-0dce-4aad-4245-9309a514e31c
+    - !<own> 939c54b1-cf2a-4363-5106-389aaaef0584
+    - !<own> b07833ad-87cf-4afc-666c-280c011b4382
+    - !<own> 6d33cd38-e7b1-4b11-44b0-df91b6b0034a
+    - !<own> d862b963-5fc1-4475-5495-ac69a888319e
+    - !<own> c1ab6400-de57-4756-6b28-8bfad323a3ca
+    - !<own> 552cc4e8-7427-483f-52f9-0f2cb910426a
+    - !<own> 6315839b-fbd1-4a07-7394-5239aa7ddd32
+    - !<own> e244df92-ca25-4907-566d-d2e86129fb63
+  Components:
+    []
+- !<SceneObject/46e7789e-0dce-4aad-4245-9309a514e31c>
+  PrefabRemaps:
+    []
+  Name: CushionBolsterR
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0cc39bac-6e43-459f-768d-249b67090a61
+- !<RenderMeshVisual/4a6f8f4b-f470-46ad-50fc-8732641b7c1a>
+  PrefabRemaps:
+    []
+  Name: Base
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 21e31a64-1d49-4dab-9d3e-b8cf6b87ac1d
+  Mesh: !<reference> 21d7f5ea-26e4-4b45-9082-d9c78f391dee
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/552cc4e8-7427-483f-52f9-0f2cb910426a>
+  PrefabRemaps:
+    []
+  Name: PostL
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 006d0bdd-2640-43e3-7f6f-94feac6dd93c
+- !<SceneObject/6315839b-fbd1-4a07-7394-5239aa7ddd32>
+  PrefabRemaps:
+    []
+  Name: PostR
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> fbff56ff-30d0-4d4c-7ade-a386072e5fa8
+- !<SceneObject/6d33cd38-e7b1-4b11-44b0-df91b6b0034a>
+  PrefabRemaps:
+    []
+  Name: BackBolsterL
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 21d7641e-0943-4803-6c7a-dbeb2f97141e
+- !<RenderMeshVisual/74d85c55-7132-4738-4be1-9a5be2e5e6df>
+  PrefabRemaps:
+    []
+  Name: CushionInsert
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 386cd72b-8fae-47ee-a55a-4ddb2998cef6
+  Mesh: !<reference> e672608a-e7c0-4ce4-9e79-8e056367d9b3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/74ebd1c3-fd86-491b-5e94-6f634e8dab29>
+  PrefabRemaps:
+    []
+  Name: CushionInsert
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 74d85c55-7132-4738-4be1-9a5be2e5e6df
+- !<RenderMeshVisual/7b7d171b-887c-4151-597c-93720fdbae4b>
+  PrefabRemaps:
+    []
+  Name: BackInsert
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 386cd72b-8fae-47ee-a55a-4ddb2998cef6
+  Mesh: !<reference> 86118549-9cf9-457e-b44b-00910b76fdf3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7ee9ed96-d2bd-46ba-6859-123adf73cdd4>
+  PrefabRemaps:
+    []
+  Name: Base
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4a6f8f4b-f470-46ad-50fc-8732641b7c1a
+- !<SceneObject/7fea465f-feb8-4ee6-540d-6c92ec47532c>
+  PrefabRemaps:
+    []
+  Name: Cushion
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a9e06a49-7e7b-47fb-6288-728e9860a1f5
+- !<RenderMeshVisual/817db9d3-21ce-42f7-56d1-43cdc2024eeb>
+  PrefabRemaps:
+    []
+  Name: RailL
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aaba7b81-debf-4bf8-b6dc-905cc6a16fbc
+  Mesh: !<reference> 884539b2-220b-4447-8e64-4737910ba150
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8a72db4f-8089-47a2-6e6b-7ffccaa224b3>
+  PrefabRemaps:
+    []
+  Name: TaxiFrontSeat
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f39b2d1e-3a66-4c8c-742d-7ef8fca0383c
+  Components:
+    []
+- !<SceneObject/939c54b1-cf2a-4363-5106-389aaaef0584>
+  PrefabRemaps:
+    []
+  Name: Backrest
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e14f6ed2-2741-48b1-5187-b47c1c47d4a7
+- !<RenderMeshVisual/95f7e1b2-6fe0-4b7a-5d59-892b6c55e5a8>
+  PrefabRemaps:
+    []
+  Name: BackBolsterR
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a354a83e-8789-457c-8759-f90d53836cd1
+  Mesh: !<reference> a64cde16-f6b3-45c9-bac7-ef59b611ebb5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/9bb17437-e662-47dd-a1a3-0e40a7a0187b>
+  Prototype: !<ObjectOwner/35d3e8cf-b16b-4614-bee8-6acb165c2bf8>
+    PackagePath: ""
+    objects:
+      - !<own> 8a72db4f-8089-47a2-6e6b-7ffccaa224b3
+- !<RenderMeshVisual/9d670534-9336-43b6-6e0b-58c17d1d8c70>
+  PrefabRemaps:
+    []
+  Name: BackShell
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a7c05613-99cd-4b82-8574-a4d52043df8c
+  Mesh: !<reference> 470d0d72-4b0d-448d-b4a4-b1d6346e9108
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a083a686-9cea-4685-63e3-a46602716efe>
+  PrefabRemaps:
+    []
+  Name: CushionBolsterL
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a354a83e-8789-457c-8759-f90d53836cd1
+  Mesh: !<reference> 268adffa-81c6-48a1-b404-a9915a9554f9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a9e06a49-7e7b-47fb-6288-728e9860a1f5>
+  PrefabRemaps:
+    []
+  Name: Cushion
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fbc9fb88-c896-4eb4-aa0d-286484b2b829
+  Mesh: !<reference> e444e718-9a99-4aac-aa01-1bdd2dc9eada
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b07833ad-87cf-4afc-666c-280c011b4382>
+  PrefabRemaps:
+    []
+  Name: BackInsert
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7b7d171b-887c-4151-597c-93720fdbae4b
+- !<RenderMeshVisual/b73b420c-7c56-4db7-77d1-ba10729d86de>
+  PrefabRemaps:
+    []
+  Name: RailR
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aaba7b81-debf-4bf8-b6dc-905cc6a16fbc
+  Mesh: !<reference> 6f750480-67d4-4989-ae93-694d374dbeca
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c1ab6400-de57-4756-6b28-8bfad323a3ca>
+  PrefabRemaps:
+    []
+  Name: BackShell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9d670534-9336-43b6-6e0b-58c17d1d8c70
+- !<SceneObject/ce608d01-6029-4248-4d18-1cb83251461b>
+  PrefabRemaps:
+    []
+  Name: CushionBolsterL
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a083a686-9cea-4685-63e3-a46602716efe
+- !<SceneObject/d862b963-5fc1-4475-5495-ac69a888319e>
+  PrefabRemaps:
+    []
+  Name: BackBolsterR
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 95f7e1b2-6fe0-4b7a-5d59-892b6c55e5a8
+- !<RenderMeshVisual/dbc23e32-6728-45d0-45c7-3e316d666760>
+  PrefabRemaps:
+    []
+  Name: Headrest
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fbc9fb88-c896-4eb4-aa0d-286484b2b829
+  Mesh: !<reference> cf9c6fb7-c380-4245-84b2-11c5e4d57399
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/e14f6ed2-2741-48b1-5187-b47c1c47d4a7>
+  PrefabRemaps:
+    []
+  Name: Backrest
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fbc9fb88-c896-4eb4-aa0d-286484b2b829
+  Mesh: !<reference> c28c7b6e-4874-4a58-ac15-7fbea66a8270
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e244df92-ca25-4907-566d-d2e86129fb63>
+  PrefabRemaps:
+    []
+  Name: Headrest
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dbc23e32-6728-45d0-45c7-3e316d666760
+- !<SceneObject/f39b2d1e-3a66-4c8c-742d-7ef8fca0383c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3458b702-881a-4dfe-6963-8c7614408978
+  Components:
+    []
+- !<RenderMeshVisual/fbff56ff-30d0-4d4c-7ade-a386072e5fa8>
+  PrefabRemaps:
+    []
+  Name: PostR
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aaba7b81-debf-4bf8-b6dc-905cc6a16fbc
+  Mesh: !<reference> b0cda1a6-6647-4afb-b548-68b138876a30
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/0ed8fc18-7fdb-4e02-8353-6fa14a5f18e7>
+  ImportedAssetIds:
+    .hidden/Hair: !<reference> ef8c79eb-24b8-4f92-8d9c-82b0045c8741
+    26ba073d67b9d0dd: !<reference> 9f6d10d2-5d51-4bf3-9b48-cddbba3105da
+    7bde0014bae7e0a2: !<reference> 100916ae-931a-4f76-94d3-5aa556836bda
+    88a26e8a0577ddf2: !<reference> 4add89e4-79d0-45a4-82da-e071887e8d94
+    88ab437fd121cc69: !<reference> fb4435a4-477b-4d7a-91b7-6197c4a616b8
+    8c2c6f3cf8d060fd: !<reference> 026b9d5c-b1b5-4de3-86f2-651038512259
+    Materials/Hair: !<reference> a16db040-ab9f-47e0-af32-112f5cc0f50d
+    Materials/Hair|Hair|GraphPassInfo: !<reference> c070e0c3-9aa4-4cd8-89a0-cc8846fa1efc
+    Materials/HandSkin: !<reference> 06b28ee1-af01-4bcf-b150-326a69ac11ad
+    Materials/HandSkin|HandSkin|GraphPassInfo: !<reference> 020e3c96-6d98-46ce-9e56-26a3a43e9bd8
+    Meshes/Hair: !<reference> f236c5b5-a8cd-4248-8ce0-f6895fe51cea
+    Meshes/HandSkin: !<reference> 5752bcf4-4993-490d-8e65-41778d42f6f6
+    Scene: !<reference> f1545baf-93c6-40fd-a2d8-d1043080de1e
+    bca3734de8c00bd8: !<reference> a051f0ca-4e45-4048-9380-16a3a4279cd7
+    d025af5959791b79: !<reference> 995afb99-f81a-4344-97f4-97bf1044283d
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> f1545baf-93c6-40fd-a2d8-d1043080de1e
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> f023a863-c4fe-4454-b6ee-b7ffca08475b
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/026b9d5c-b1b5-4de3-790d-9aefc7aedda6>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a051f0ca-4e45-4048-6c7f-e95c5bd86328
+    - !<own> 995afb99-f81a-4344-680b-6840efbbd7c2
+  Components:
+    []
+- !<RenderMeshVisual/100916ae-931a-4f76-6b2c-a55aa97c9425>
+  PrefabRemaps:
+    []
+  Name: Hair
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a16db040-ab9f-47e0-af32-112f5cc0f50d
+  Mesh: !<reference> f236c5b5-a8cd-4248-8ce0-f6895fe51cea
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/4add89e4-79d0-45a4-7d25-1f8e7781726b>
+  PrefabRemaps:
+    []
+  Name: HandSkin
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 06b28ee1-af01-4bcf-b150-326a69ac11ad
+  Mesh: !<reference> 5752bcf4-4993-490d-8e65-41778d42f6f6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/995afb99-f81a-4344-680b-6840efbbd7c2>
+  PrefabRemaps:
+    []
+  Name: Hair
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 100916ae-931a-4f76-6b2c-a55aa97c9425
+- !<SceneObject/9f6d10d2-5d51-4bf3-64b7-322445cefa25>
+  PrefabRemaps:
+    []
+  Name: PassengerHead
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fb4435a4-477b-4d7a-6e48-9e683b59e947
+  Components:
+    []
+- !<SceneObject/a051f0ca-4e45-4048-6c7f-e95c5bd86328>
+  PrefabRemaps:
+    []
+  Name: HandSkin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4add89e4-79d0-45a4-7d25-1f8e7781726b
+- !<ObjectPrefabAssetData/f023a863-c4fe-4454-b6ee-b7ffca08475b>
+  Prototype: !<ObjectOwner/a297ce4e-9849-4f6b-939a-6d11c79afc78>
+    PackagePath: ""
+    objects:
+      - !<own> 9f6d10d2-5d51-4bf3-64b7-322445cefa25
+- !<SceneObject/fb4435a4-477b-4d7a-6e48-9e683b59e947>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 026b9d5c-b1b5-4de3-790d-9aefc7aedda6
+  Components:
+    []

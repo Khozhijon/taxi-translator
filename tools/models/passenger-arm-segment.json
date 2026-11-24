@@ -1,0 +1,56 @@
+{
+ "merge": true,
+ "unitCm": true,
+ "materials": {
+  "HandSkin": {
+   "color": [
+    0.96,
+    0.74,
+    0.56
+   ],
+   "rough": 0.6
+  },
+  "HandNail": {
+   "color": [
+    0.99,
+    0.86,
+    0.78
+   ],
+   "rough": 0.35
+  },
+  "Sleeve": {
+   "color": [
+    0.16,
+    0.2,
+    0.32
+   ],
+   "rough": 0.85
+  },
+  "Cuff": {
+   "color": [
+    0.92,
+    0.92,
+    0.94
+   ],
+   "rough": 0.7
+  }
+ },
+ "parts": [
+  {
+   "name": "Segment",
+   "mat": "Sleeve",
+   "c": [
+    0,
+    0,
+    0
+   ],
+   "s": [
+    9.6,
+    8.6,
+    30
+   ],
+   "r": 4.2,
+   "seg": 6
+  }
+ ]
+}

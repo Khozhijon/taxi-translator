@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/9793bc7d-76ed-487f-b9fc-8fa7fe91c1b2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 85b4075a-1f54-4df8-a55d-4de3b8ade16e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 85b4075a-1f54-4df8-a55d-4de3b8ade16e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5e037f72-5517-456e-b3f8-5d587ce62528
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5e037f72-5517-456e-b3f8-5d587ce62528>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 1a84f6d1-6b37-41f3-905f-8a8c340632e3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    edgeAlpha: false
+    reflectionAlpha: false
+    tintAlpha: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - tintAlpha: 0.070000
+      reflectionAlpha: 0.200000
+      edgeAlpha: 0.400000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float tintAlpha = 0.07 {"hint":"Glass tint alpha (0 = invisible). Keep it low so nothing behind is hidden.", "widget":"slider", "min":0, "max":0.3, "step":0.01}'
+    - '// @input float reflectionAlpha = 0.2 {"hint":"Reflection band alpha", "widget":"slider", "min":0, "max":0.5, "step":0.01}'
+    - '// @input float edgeAlpha = 0.4 {"hint":"Edge highlight alpha", "widget":"slider", "min":0, "max":1, "step":0.01}'

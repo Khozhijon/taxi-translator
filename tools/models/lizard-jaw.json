@@ -1,0 +1,17 @@
+{
+ "merge": true,
+ "unitCm": true,
+ "materials": {
+  "JawSkin": {"color": [0.35, 0.68, 0.27], "rough": 0.55},
+  "JawChin": {"color": [1.0, 0.86, 0.3], "rough": 0.6},
+  "MouthInside": {"color": [0.42, 0.06, 0.08], "rough": 0.7},
+  "JawTeeth": {"color": [0.97, 0.96, 0.92], "rough": 0.3}
+ },
+ "parts": [
+  {"name": "Jaw", "mat": "JawSkin", "c": [0, -1.7, 5.6], "s": [11.5, 3.4, 11.5], "r": 1.6, "seg": 7},
+  {"name": "Chin", "mat": "JawChin", "c": [0, -3.1, 5.4], "s": [9.6, 1.2, 10], "r": 0.6, "seg": 5},
+  {"name": "Inside", "mat": "MouthInside", "c": [0, 0.05, 5.0], "s": [9.2, 0.5, 9.4], "r": 0.25, "seg": 4},
+  {"name": "ToothL", "mat": "JawTeeth", "c": [-3.4, 0.9, 9.6], "s": [1.3, 1.9, 1.3], "r": 0.5, "seg": 3},
+  {"name": "ToothR", "mat": "JawTeeth", "c": [3.4, 0.9, 9.6], "s": [1.3, 1.9, 1.3], "r": 0.5, "seg": 3}
+ ]
+}

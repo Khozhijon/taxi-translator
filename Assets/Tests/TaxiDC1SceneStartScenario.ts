@@ -23,14 +23,23 @@ export class TaxiDC1SceneStartScenario extends Scenario {
     await waitUntil(() => k.main.voiceLog.indexOf(VO.whereToTr) >= 0, 8000, () => "no Turkish where-to line: " + k.describe())
     const voiceAudio = k.obj("VoiceAudio").getComponent("Component.AudioComponent") as AudioComponent
     expect(voiceAudio !== null && voiceAudio !== undefined, "VoiceAudio has an AudioComponent").toBe(true)
+    // The driver's Turkish comes from his seat (Spatial Audio channel at the LizardDriver).
+    const driverAudio = k.obj("DriverVoiceAudio_Runtime").getComponent("Component.AudioComponent") as AudioComponent
+    expect(!!driverAudio, "driver voice channel exists").toBe(true)
     await nextFrame()
-    const trTrack = voiceAudio.audioTrack ? voiceAudio.audioTrack.name : "<none>"
-    expect(trTrack.indexOf(VO.whereToTr) >= 0, `VoiceAudio track during TR line was '${trTrack}'`).toBe(true)
-    expect(voiceAudio.isPlaying(), "VoiceAudio is playing the Turkish line").toBe(true)
+    const trTrack = driverAudio.audioTrack ? driverAudio.audioTrack.name : "<none>"
+    expect(trTrack.indexOf(VO.whereToTr) >= 0, `driver channel track during TR line was '${trTrack}'`).toBe(true)
+    expect(driverAudio.isPlaying(), "the driver's channel is playing the Turkish line").toBe(true)
+    expect(driverAudio.spatialAudio.enabled, "the driver's voice is spatial (placed at the driver seat)").toBe(true)
 
-    // English translation follows in the ear.
+    // The glasses' English translation follows in the ear (the driver speaks only Turkish).
     await waitUntil(() => k.main.voiceLog.indexOf(VO.whereToEn) >= 0, 8000, () => "no English translation: " + k.describe())
-    await nextFrame()
+    // Voices never overlap: the EN line starts only after the TR line has finished (+ a short gap).
+    await waitUntil(
+      () => !!voiceAudio.audioTrack && voiceAudio.audioTrack.name.indexOf(VO.whereToEn) >= 0 && voiceAudio.isPlaying(),
+      6000,
+      () => "English clip never started: " + k.describe()
+    )
     const enTrack = voiceAudio.audioTrack ? voiceAudio.audioTrack.name : "<none>"
     expect(enTrack.indexOf(VO.whereToEn) >= 0, `VoiceAudio track during EN line was '${enTrack}'`).toBe(true)
     expect(voiceAudio.isPlaying(), "VoiceAudio is playing the English translation").toBe(true)
@@ -60,7 +69,7 @@ export class TaxiDC1SceneStartScenario extends Scenario {
     expect(Math.abs(sub.x - glass.x), "subtitle inside windshield width").toBeLessThan(glassScale.x / 2)
     expect(Math.abs(sub.z - glass.z), "subtitle on the windshield plane (z)").toBeLessThan(10)
 
-    // Speak button: visible, interactable, on the back of the driver seat, within reach.
+    // Speak button: visible, interactable, over the front seat backs, within reach.
     expect(k.visible("SpeakButton"), "SpeakButton visible").toBe(true)
     expect(k.visible("ReadItMyselfButton"), "ReadItMyselfButton hidden").toBe(false)
     expect(k.visible("PlayItAloudButton"), "PlayItAloudButton hidden").toBe(false)
@@ -70,12 +79,19 @@ export class TaxiDC1SceneStartScenario extends Scenario {
     const back = k.worldPos("DriverSeatPart_Backrest")
     const head = k.worldPos("DriverSeatPart_Headrest")
     k.log(`speak=${speak} backrest=${back} headrest=${head}`)
-    // In front of the driver seat back: within the seat's width, between the seat back and the
-    // rear passenger, and no more than 25 cm off the seat back.
-    expect(Math.abs(speak.x - back.x), "Speak button horizontally in front of the driver seat back").toBeLessThan(27)
-    const gap = speak.z - Math.max(back.z, head.z)
-    expect(gap, `Speak button ${gap.toFixed(1)} cm in front of the seat back`).toBeWithinRange(0, 25)
+    // First-person back-seat framing (Nov 2026): the eye sits on the back-right seat, well
+    // behind the front seats, so the button floats within arm's reach and, seen from the eye,
+    // lies over the front seat backs (the line of sight through the button meets the seat-back
+    // plane between the outer edges of the two front seats, below the headrests).
+    const pback = k.worldPos("PassengerSeatPart_Backrest")
     const eye = k.worldPos("Camera Object")
+    const seatZ = Math.max(back.z, head.z)
+    const ray = speak.sub(eye)
+    const t = (seatZ - eye.z) / ray.z
+    const hit = eye.add(ray.uniformScale(t))
+    k.log(`line of sight through Speak meets the seat-back plane at ${hit}`)
+    expect(hit.x > back.x - 27 && hit.x < pback.x + 27, `Speak button seen over the front seat backs (x=${hit.x.toFixed(1)})`).toBe(true)
+    expect(hit.y, "Speak button seen below the driver's headrest").toBeLessThan(head.y)
     expect(speak.y, `Speak button y=${speak.y.toFixed(1)} below eye y=${eye.y.toFixed(1)}`).toBeLessThan(eye.y)
     expect(speak.x, `Speak button x=${speak.x.toFixed(1)} left of eye x=${eye.x.toFixed(1)}`).toBeLessThan(eye.x)
     expect(speak.z, `Speak button z=${speak.z.toFixed(1)} in front of eye z=${eye.z.toFixed(1)}`).toBeLessThan(eye.z)

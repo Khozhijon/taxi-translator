@@ -34,16 +34,30 @@
     UIAppear: false
     VO_Driver_Agree_EN: false
     VO_Driver_Agree_TR: false
+    VO_Driver_Arrive_EN: false
+    VO_Driver_Arrive_TR: false
     VO_Driver_Explain_EN: false
     VO_Driver_Explain_TR: false
+    VO_Driver_Laugh_EN: false
+    VO_Driver_Laugh_TR: false
+    VO_Driver_Meter_EN: false
+    VO_Driver_Meter_TR: false
     VO_Driver_Price_EN: false
     VO_Driver_Price_TR: false
+    VO_Driver_Respect_EN: false
+    VO_Driver_Respect_TR: false
     VO_Driver_WhereTo_EN: false
     VO_Driver_WhereTo_TR: false
+    VO_InEar_MeterOff_EN: false
     VO_InEar_SuspiciousTurn_EN: false
     VO_Me_Hotel_TR: false
+    VO_Me_Meter_TR: false
     VO_Me_Polite_TR: false
+    VO_Me_Quote_TR: false
     VO_Me_WhyTurn_TR: false
+    driverVoiceAnchor: false
+    glassesVolume: false
+    listenerObject: false
     sfxAudio: false
     sfxVolume: false
     voiceAudio: false
@@ -71,9 +85,23 @@
       VO_Me_WhyTurn_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       VO_Driver_Explain_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       VO_Driver_Explain_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Respect_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Respect_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Arrive_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Arrive_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Me_Quote_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Laugh_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Laugh_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_InEar_MeterOff_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Me_Meter_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Meter_TR: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      VO_Driver_Meter_EN: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       AlertChime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       ButtonClick: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
       UIAppear: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      driverVoiceAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      listenerObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      glassesVolume: 0.800000
       voiceVolume: !<float> 1.000000
       sfxVolume: 0.600000
   ScriptTypes:
@@ -86,22 +114,38 @@
     - '// @ui {"widget":"group_end"}'
     - '// @ui {"widget":"group_start", "label":"Voice Tracks"}'
     - '// @input Asset.AudioTrackAsset VO_Driver_WhereTo_TR {"hint":"Driver asks where to (Turkish)"}'
-    - '// @input Asset.AudioTrackAsset VO_Driver_WhereTo_EN {"hint":"Driver asks where to (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_WhereTo_EN {"hint":"Glasses: English translation of \"where to\" (in-ear AI voice)"}'
     - '// @input Asset.AudioTrackAsset VO_Me_Hotel_TR {"hint":"Me: hotel destination (Turkish)"}'
     - '// @input Asset.AudioTrackAsset VO_Driver_Price_TR {"hint":"Driver quotes price (Turkish)"}'
-    - '// @input Asset.AudioTrackAsset VO_Driver_Price_EN {"hint":"Driver quotes price (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Price_EN {"hint":"Glasses: English translation of the price quote (in-ear AI voice)"}'
     - '// @input Asset.AudioTrackAsset VO_Me_Polite_TR {"hint":"Me: polite meter request (Turkish)"}'
     - '// @input Asset.AudioTrackAsset VO_Driver_Agree_TR {"hint":"Driver agrees (Turkish)"}'
-    - '// @input Asset.AudioTrackAsset VO_Driver_Agree_EN {"hint":"Driver agrees (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Agree_EN {"hint":"Glasses: English translation of the agreement (in-ear AI voice)"}'
     - '// @input Asset.AudioTrackAsset VO_InEar_SuspiciousTurn_EN {"hint":"In-ear warning about a suspicious turn (English)"}'
     - '// @input Asset.AudioTrackAsset VO_Me_WhyTurn_TR {"hint":"Me: why this turn? (Turkish)"}'
     - '// @input Asset.AudioTrackAsset VO_Driver_Explain_TR {"hint":"Driver explains route (Turkish)"}'
-    - '// @input Asset.AudioTrackAsset VO_Driver_Explain_EN {"hint":"Driver explains route (English in-ear)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Explain_EN {"hint":"Glasses: English translation of the route explanation (in-ear AI voice)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Respect_TR {"hint":"Driver is impressed you read Turkish yourself (Turkish, once per ride)"}'
+    - "// @input Asset.AudioTrackAsset VO_Driver_Respect_EN {\"hint\":\"Glasses: English translation of the driver's respect line (in-ear AI voice)\"}"
+    - '// @input Asset.AudioTrackAsset VO_Driver_Arrive_TR {"hint":"Arrival: driver asks €300 again (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Arrive_EN {"hint":"Glasses: English translation of the arrival demand (in-ear AI voice)"}'
+    - '// @input Asset.AudioTrackAsset VO_Me_Quote_TR {"hint":"Me: we agreed on €30, here are your own words (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Laugh_TR {"hint":"Driver laughs and accepts €30 (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Laugh_EN {"hint":"Glasses: English translation of the laugh line (in-ear AI voice)"}'
+    - '// @input Asset.AudioTrackAsset VO_InEar_MeterOff_EN {"hint":"Glasses: the meter is off, check it (in-ear tip)"}'
+    - '// @input Asset.AudioTrackAsset VO_Me_Meter_TR {"hint":"Me: could you turn on the meter? (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Meter_TR {"hint":"Driver switches the meter on (Turkish)"}'
+    - '// @input Asset.AudioTrackAsset VO_Driver_Meter_EN {"hint":"Glasses: English translation of the meter line"}'
     - '// @ui {"widget":"group_end"}'
     - '// @ui {"widget":"group_start", "label":"SFX Tracks"}'
     - '// @input Asset.AudioTrackAsset AlertChime {"hint":"Wrong-turn alert chime"}'
     - '// @input Asset.AudioTrackAsset ButtonClick {"hint":"UI button click"}'
     - '// @input Asset.AudioTrackAsset UIAppear {"hint":"UI panel appear"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Spatial voices"}'
+    - "// @input SceneObject driverVoiceAnchor {\"hint\":\"The driver's voice comes from here (Spatial Audio): e.g. the LizardDriver. Unwired = no spatial driver voice\"}"
+    - '// @input SceneObject listenerObject {"hint":"The listener (Camera Object): an AudioListener is added here if missing"}'
+    - "// @input float glassesVolume = 0.8 {\"hint\":\"The glasses' own voice (translations, my phrases, replays): close and a little quieter, like an earpiece\", \"widget\":\"slider\", \"min\":0.3, \"max\":1, \"step\":0.05}"
     - '// @ui {"widget":"group_end"}'
     - '// @input float voiceVolume = 1 {"hint":"Voice playback volume", "widget":"slider", "min":0, "max":1, "step":0.05}'
     - '// @input float sfxVolume = 0.6 {"hint":"SFX playback volume", "widget":"slider", "min":0, "max":1, "step":0.05}'

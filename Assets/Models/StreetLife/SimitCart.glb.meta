@@ -1,0 +1,251 @@
+- !<AssetImportMetadata/6dc0f5f5-35fa-4cdb-906a-8d45e24a58f2>
+  ImportedAssetIds:
+    .hidden/Glass: !<reference> 8a7b11bb-1869-407c-8a77-697a1dc3f836
+    26ba073d67b9d0dd: !<reference> 71b1bace-18e2-4967-bd85-56dd71c149e6
+    64867fb347af1b0f: !<reference> 40178f9e-9d0d-4fe4-af6f-4ff478838d59
+    731ae826c81ed5df: !<reference> 3e50a713-09f9-40f6-aa19-437c5cd6cd99
+    88ab437fd121cc69: !<reference> 80cf1dbe-ea00-4780-b437-7701a6cd7c39
+    8c2c6f3cf8d060fd: !<reference> 455b880f-2560-4c7a-8273-0995e79a8a9f
+    9529ba09281d482a: !<reference> 32dc95f7-3839-4466-ab04-d979603ae7e3
+    98c5a8dae06f6c02: !<reference> 8e4f2c96-8703-41a7-b268-173603283bde
+    Materials/Glass: !<reference> 1f872e50-b4ba-47a2-b7af-3e4875ca0679
+    Materials/Glass|Glass|GraphPassInfo: !<reference> 3f94d229-ce25-426a-85e6-7b7be6db3ca3
+    Materials/Red: !<reference> 6c2ab4c4-1510-4b6d-9dc7-4757c11081f5
+    Materials/Red|Red|GraphPassInfo: !<reference> 4c4192b6-27a2-4974-a283-b83cab7118eb
+    Materials/Simit: !<reference> 75701fdb-d9ea-4b30-9f83-2bd0790421bb
+    Materials/Simit|Simit|GraphPassInfo: !<reference> f345523f-0c24-432b-b941-2c1196a4bb88
+    Materials/Tyre: !<reference> 298d8634-95b1-4633-bd29-f673e844bc97
+    Materials/Tyre|Tyre|GraphPassInfo: !<reference> 78f1a9a2-5ca5-4c99-bfd8-694a9ded0c82
+    Meshes/Glass: !<reference> 0e855981-8a87-47b1-bb2b-c575db5d0a5d
+    Meshes/Red: !<reference> 7ef47638-cb4f-4831-9234-a09bdb4e6076
+    Meshes/Simit: !<reference> 24ac01cf-466a-4a72-944f-217eebccedbc
+    Meshes/Tyre: !<reference> ab9647d0-66bf-4fea-82c2-fb787f685715
+    Scene: !<reference> 75aa2b9a-5c43-457b-bc58-665341346d38
+    b3798d0ac60d2ef8: !<reference> 2a56da17-f9cf-4004-905b-e16e60984f5e
+    d6d0af622b596ab7: !<reference> 6f76c3e2-9846-44f1-8f2f-b895148d0b04
+    da12c0ab7acc913b: !<reference> a4582e85-d951-40bc-9c1a-6d786220383d
+    f14a52b550a47e48: !<reference> 46b460a2-d08f-480c-9d14-1a428101c662
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 75aa2b9a-5c43-457b-bc58-665341346d38
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 6dd6cba6-b190-4488-b523-47996a35e735
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/2a56da17-f9cf-4004-6fa4-1e919f67b0a1>
+  PrefabRemaps:
+    []
+  Name: Simit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6f76c3e2-9846-44f1-70d0-476aeb72f4fb
+- !<SceneObject/32dc95f7-3839-4466-54fb-26869fc5181c>
+  PrefabRemaps:
+    []
+  Name: Glass
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 40178f9e-9d0d-4fe4-5090-b00b877c72a6
+- !<SceneObject/3e50a713-09f9-40f6-55e6-bc83a3293266>
+  PrefabRemaps:
+    []
+  Name: Tyre
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8e4f2c96-8703-41a7-4d97-e8c9fcd7c421
+- !<RenderMeshVisual/40178f9e-9d0d-4fe4-5090-b00b877c72a6>
+  PrefabRemaps:
+    []
+  Name: Glass
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1f872e50-b4ba-47a2-b7af-3e4875ca0679
+  Mesh: !<reference> 0e855981-8a87-47b1-bb2b-c575db5d0a5d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/455b880f-2560-4c7a-7d8c-f66a18657560>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a4582e85-d951-40bc-63e5-92879ddfc7c2
+    - !<own> 32dc95f7-3839-4466-54fb-26869fc5181c
+    - !<own> 2a56da17-f9cf-4004-6fa4-1e919f67b0a1
+    - !<own> 3e50a713-09f9-40f6-55e6-bc83a3293266
+  Components:
+    []
+- !<RenderMeshVisual/46b460a2-d08f-480c-62eb-e5bd7efe399d>
+  PrefabRemaps:
+    []
+  Name: Red
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6c2ab4c4-1510-4b6d-9dc7-4757c11081f5
+  Mesh: !<reference> 7ef47638-cb4f-4831-9234-a09bdb4e6076
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/6dd6cba6-b190-4488-b523-47996a35e735>
+  Prototype: !<ObjectOwner/787c63fd-bf78-4511-82b4-b5aeffd5d5eb>
+    PackagePath: ""
+    objects:
+      - !<own> 71b1bace-18e2-4967-427a-a9228e3eb619
+- !<RenderMeshVisual/6f76c3e2-9846-44f1-70d0-476aeb72f4fb>
+  PrefabRemaps:
+    []
+  Name: Simit
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 75701fdb-d9ea-4b30-9f83-2bd0790421bb
+  Mesh: !<reference> 24ac01cf-466a-4a72-944f-217eebccedbc
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/71b1bace-18e2-4967-427a-a9228e3eb619>
+  PrefabRemaps:
+    []
+  Name: SimitCart
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 80cf1dbe-ea00-4780-4bc8-88fe593283c6
+  Components:
+    []
+- !<SceneObject/80cf1dbe-ea00-4780-4bc8-88fe593283c6>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 455b880f-2560-4c7a-7d8c-f66a18657560
+  Components:
+    []
+- !<RenderMeshVisual/8e4f2c96-8703-41a7-4d97-e8c9fcd7c421>
+  PrefabRemaps:
+    []
+  Name: Tyre
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 298d8634-95b1-4633-bd29-f673e844bc97
+  Mesh: !<reference> ab9647d0-66bf-4fea-82c2-fb787f685715
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a4582e85-d951-40bc-63e5-92879ddfc7c2>
+  PrefabRemaps:
+    []
+  Name: Red
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 46b460a2-d08f-480c-62eb-e5bd7efe399d

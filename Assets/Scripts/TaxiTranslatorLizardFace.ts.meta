@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/2a45a41d-79d6-4686-89dc-24aee5ab92ca>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d8f41d31-5b90-42bc-a7ee-befae4e6b405
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d8f41d31-5b90-42bc-a7ee-befae4e6b405
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 46cd5d9e-1a95-4f20-84e4-da2cbeca49c4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/46cd5d9e-1a95-4f20-84e4-da2cbeca49c4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 0a8e84aa-9ac7-4953-a555-f12d6d1d733a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    dinoMesh: false
+    headBone: false
+    jaw: false
+    maxJawDeg: false
+    nodDeg: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - audio: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      jaw: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      headBone: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dinoMesh: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      maxJawDeg: !<float> 24.000000
+      nodDeg: !<float> 4.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 audio {"hint":"TaxiTranslatorAudioController (which voice line is playing)"}'
+    - '// @input SceneObject jaw {"hint":"The lower jaw object (child of the Head bone)"}'
+    - "// @input SceneObject headBone {\"hint\":\"The Dino's Head bone\"}"
+    - '// @input SceneObject dinoMesh {"hint":"The Dino mesh object (RenderMeshVisual with the Eye_White / Eye_Black materials)"}'
+    - '// @input float maxJawDeg = 24 {"hint":"Jaw opening at full loudness (degrees)", "widget":"slider", "min":0, "max":40, "step":1}'
+    - '// @input float nodDeg = 4 {"hint":"Head nod at full loudness (degrees)", "widget":"slider", "min":0, "max":12, "step":0.5}'

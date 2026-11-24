@@ -44,6 +44,10 @@ export class TaxiDC5WrongTurnScenario extends Scenario {
     expect(k.visible("WrongTurnSpeakButton"), "wrong-turn Speak visible").toBe(true)
     // Red frame is attached to the view.
     expect(k.obj("RedEdgeFrame").getParent().name).toBe("Camera Object")
+    // User bug (v17): no red tram wall in the lane at the wrong turn; it only crosses ahead earlier.
+    expect(k.obj("Tram").enabled, "tram hidden at the wrong turn").toBe(false)
+    // The map stays a contained panel (dark-glass backing, no grid over the scenery).
+    expect(k.visible("MapBacking"), "map backing panel").toBe(true)
 
     // ---- It's fine
     await k.pinchAndAdvance("ItsFineButton", "wrongTurnAlert")
@@ -77,7 +81,7 @@ export class TaxiDC5WrongTurnScenario extends Scenario {
     const subs = k.subtitlesByPhase["driverExplains"] || []
     const explained = subs.filter((s) => s.indexOf("Sorry, there's a small event") === 0)
     expect(explained.length, "explanation subtitle seen: " + subs.join("|")).toBe(1)
-    expect(explained[0]).toBe("Sorry, there's a small event on the other street, it's closed, so I turned here.")
+    expect(explained[0]).toBe("Sorry, there's a small event on the other street. It's closed, so I turned here.")
     expect(k.visible("RedEdgeFrame"), "red frame removed after the explanation").toBe(false)
     expect(k.main.isAlertActive()).toBe(false)
     expect(k.visible("RouteMap"), "map still shown").toBe(true)

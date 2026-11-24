@@ -97,3 +97,12 @@ export function ridePointAt(progress: number): vec2 {
     if (p < RIDE_PROGRESS_AT_R) return LEG_DETOUR.pointAt((p - RIDE_PROGRESS_AT_W) / LEG_DETOUR_FRACTION);
     return LEG_C.pointAt((p - RIDE_PROGRESS_AT_R) / LEG_C_FRACTION);
 }
+
+/** Map scale for the fare estimate: 1 map-cm = 0.1 km (the 140 cm map spans 14 km). */
+export const MAP_KM_PER_CM = 0.1;
+
+/** Length of the planned main route (start -> hotel) in km, computed from the map geometry. */
+export function mainRouteKm(): number {
+    return new Polyline(MAIN_ROUTE).length * MAP_KM_PER_CM;
+}
+

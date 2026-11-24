@@ -1,0 +1,251 @@
+- !<AssetImportMetadata/a8184f24-2d3a-46d7-9b19-25c4a6908f4f>
+  ImportedAssetIds:
+    .hidden/JawChin: !<reference> 778fdd54-69da-44a0-8968-04e351439d6a
+    26ba073d67b9d0dd: !<reference> bbd2d030-4d3e-4e7b-b7ba-0420de7259da
+    2dc75668d865e761: !<reference> 6d033c5d-05d4-4dd8-b2fb-335693376d42
+    2f07c4b8f405bab0: !<reference> b102ea5a-0721-4703-99bd-c2f386f7e30d
+    3a8d35137f55878d: !<reference> 2ae045eb-a287-4776-ae20-bc4d56760a5b
+    6dc5f073233ddf7e: !<reference> c0e0f072-9d84-4219-959b-06c18f3ecc65
+    8544710f25e9d80d: !<reference> 0253c92a-6246-4dd7-956a-b936638951ae
+    88ab437fd121cc69: !<reference> 91aee949-606a-4faa-9299-ee7b23334997
+    8c2c6f3cf8d060fd: !<reference> 93779c09-b823-4e2e-ad0f-b0cc86ce9d62
+    941955ade1614faf: !<reference> f74bca3b-feb5-4c24-867f-45d74b155a9a
+    Materials/JawChin: !<reference> 62162d6c-784e-429f-9b0b-31eb061c4120
+    Materials/JawChin|JawChin|GraphPassInfo: !<reference> 9866d107-387f-40af-8311-814c5a824041
+    Materials/JawSkin: !<reference> 4d11cfd8-4933-45f9-93c0-b51fdec07973
+    Materials/JawSkin|JawSkin|GraphPassInfo: !<reference> a79c80b8-74a0-4429-8804-0bb76f82348d
+    Materials/JawTeeth: !<reference> 047fdf15-d1dc-4808-812d-beb50f4075de
+    Materials/JawTeeth|JawTeeth|GraphPassInfo: !<reference> 7aaac371-03e5-41a0-979e-90d608eb6a92
+    Materials/MouthInside: !<reference> d26092fd-e562-4a4c-86c8-f78732ffe22a
+    Materials/MouthInside|MouthInside|GraphPassInfo: !<reference> 3b3b0129-b92a-43de-b04d-c4ded6d8bc47
+    Meshes/JawChin: !<reference> 5dee6568-5475-43e2-a71a-395648d20f38
+    Meshes/JawSkin: !<reference> 6d4e2d5a-2224-451c-b75b-e62a310dd19b
+    Meshes/JawTeeth: !<reference> 72530a61-e0fc-4101-8515-d3c4a99ba57c
+    Meshes/MouthInside: !<reference> 013c86ca-25de-4bdc-9edf-92c21874f571
+    Scene: !<reference> 5f0e39e9-00a1-41e2-ba2f-182576857ba5
+    de94cd13c52ba7b1: !<reference> 9f6c8d96-a37e-48ac-8e26-066be1b4832d
+    e986aa88fd42e64b: !<reference> 871dc693-27ac-4897-9773-0c52672225bd
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 5f0e39e9-00a1-41e2-ba2f-182576857ba5
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> a896dbf2-42ab-4371-9b6c-542c9820bc8a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0253c92a-6246-4dd7-6a95-46c99c76ae51>
+  PrefabRemaps:
+    []
+  Name: JawTeeth
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2ae045eb-a287-4776-51df-43b2a989f5a4
+- !<RenderMeshVisual/2ae045eb-a287-4776-51df-43b2a989f5a4>
+  PrefabRemaps:
+    []
+  Name: JawTeeth
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 047fdf15-d1dc-4808-812d-beb50f4075de
+  Mesh: !<reference> 72530a61-e0fc-4101-8515-d3c4a99ba57c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6d033c5d-05d4-4dd8-4d04-cca96cc892bd>
+  PrefabRemaps:
+    []
+  Name: JawSkin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b102ea5a-0721-4703-6642-3d0c79081cf2
+- !<SceneObject/871dc693-27ac-4897-688c-f3ad98ddda42>
+  PrefabRemaps:
+    []
+  Name: MouthInside
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9f6c8d96-a37e-48ac-71d9-f9941e4b7cd2
+- !<SceneObject/91aee949-606a-4faa-6d66-1184dcccb668>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 93779c09-b823-4e2e-52f0-4f337931629d
+  Components:
+    []
+- !<SceneObject/93779c09-b823-4e2e-52f0-4f337931629d>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6d033c5d-05d4-4dd8-4d04-cca96cc892bd
+    - !<own> f74bca3b-feb5-4c24-7980-ba28b4eaa565
+    - !<own> 871dc693-27ac-4897-688c-f3ad98ddda42
+    - !<own> 0253c92a-6246-4dd7-6a95-46c99c76ae51
+  Components:
+    []
+- !<RenderMeshVisual/9f6c8d96-a37e-48ac-71d9-f9941e4b7cd2>
+  PrefabRemaps:
+    []
+  Name: MouthInside
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d26092fd-e562-4a4c-86c8-f78732ffe22a
+  Mesh: !<reference> 013c86ca-25de-4bdc-9edf-92c21874f571
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/a896dbf2-42ab-4371-9b6c-542c9820bc8a>
+  Prototype: !<ObjectOwner/13e78336-3481-49c2-9bf8-d99bde107fb7>
+    PackagePath: ""
+    objects:
+      - !<own> bbd2d030-4d3e-4e7b-4845-fbdf218da625
+- !<RenderMeshVisual/b102ea5a-0721-4703-6642-3d0c79081cf2>
+  PrefabRemaps:
+    []
+  Name: JawSkin
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4d11cfd8-4933-45f9-93c0-b51fdec07973
+  Mesh: !<reference> 6d4e2d5a-2224-451c-b75b-e62a310dd19b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bbd2d030-4d3e-4e7b-4845-fbdf218da625>
+  PrefabRemaps:
+    []
+  Name: LizardJaw
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 91aee949-606a-4faa-6d66-1184dcccb668
+  Components:
+    []
+- !<RenderMeshVisual/c0e0f072-9d84-4219-6a64-f93e70c1339a>
+  PrefabRemaps:
+    []
+  Name: JawChin
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 62162d6c-784e-429f-9b0b-31eb061c4120
+  Mesh: !<reference> 5dee6568-5475-43e2-a71a-395648d20f38
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f74bca3b-feb5-4c24-7980-ba28b4eaa565>
+  PrefabRemaps:
+    []
+  Name: JawChin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c0e0f072-9d84-4219-6a64-f93e70c1339a

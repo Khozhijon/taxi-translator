@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/d0b51c7b-49be-4dde-8ca3-44ab023189e4>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> a7cc3816-719b-4e88-a0b5-18a980871862
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> a7cc3816-719b-4e88-a0b5-18a980871862
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> fb2a564b-9ae4-403b-ab9b-18bb436f9bad
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/fb2a564b-9ae4-403b-ab9b-18bb436f9bad>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 690d34c6-1a66-4287-ae59-ed65710ba566
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    cityVolume: false
+    duckLevel: false
+    engineVolume: false
+    main: false
+    radioVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - audio: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      main: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      cityVolume: 0.100000
+      engineVolume: 0.220000
+      radioVolume: 0.070000
+      duckLevel: 0.200000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 audio {"hint":"Voice playback (the ambience ducks while a voice line is active)"}'
+    - '// @input AssignableType_2 main {"hint":"TaxiTranslatorMain (fast test mode = silent)"}'
+    - '// @input float cityVolume = 0.45 {"hint":"Street loop (traffic, cars): clearly audible between lines", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float engineVolume = 0.25 {"hint":"Engine rumble (low-pass of the street)", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float radioVolume = 0.1 {"hint":"Car radio: quiet", "widget":"slider", "min":0, "max":1, "step":0.01}'
+    - '// @input float duckLevel = 0.3 {"hint":"Ambience level while a voice line plays (fraction of normal)", "widget":"slider", "min":0, "max":1, "step":0.01}'

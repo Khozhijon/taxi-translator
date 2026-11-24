@@ -15,6 +15,15 @@ export interface AgreedRecord {
   driverWordsEn: string;
 }
 
+/** A phrase of mine this ride (for the end-of-ride "Learn" recap). */
+export interface PhraseRecord {
+  tr: string;
+  phonetic: string;
+  meaning: string;
+  /** Voice line id of my Turkish (for the slow word clips). */
+  track?: string;
+}
+
 export type PhaseListener = (phase: Phase, previous: Phase) => void;
 
 const INITIAL_PHASE: Phase = "intro";
@@ -25,6 +34,18 @@ export class TaxiTranslatorState {
   agreed: AgreedRecord | null = null;
   alertResolved: boolean = false;
   routeRedrawn: boolean = false;
+  /** The driver's one-time "you speak Turkish? respect!" reaction has played this ride. */
+  respectShown: boolean = false;
+  /** My lines I read aloud myself ("Read it myself"), in order, no repeats. */
+  readonly readPhrases: PhraseRecord[] = [];
+  /** My lines the glasses said for me ("Play it aloud"), in order, no repeats. */
+  readonly playedPhrases: PhraseRecord[] = [];
+  /** The meter-off scene has run this ride (it runs once). */
+  meterSceneDone: boolean = false;
+  /** The driver switched the meter on. */
+  meterOn: boolean = false;
+  /** Tap-to-learn words collected this ride (nazar, cay, tespih, taksimetre). */
+  readonly collectedWords: string[] = [];
 
   private current: Phase = INITIAL_PHASE;
   private readonly listeners: PhaseListener[] = [];
@@ -64,6 +85,13 @@ export class TaxiTranslatorState {
     };
   }
 
+  /** Remember a phrase of mine (read myself, or said by the glasses). */
+  notePhrase(rec: PhraseRecord, readMyself: boolean): void {
+    const list = readMyself ? this.readPhrases : this.playedPhrases;
+    for (const r of list) if (r.tr === rec.tr) return;
+    list.push({ tr: rec.tr, phonetic: rec.phonetic, meaning: rec.meaning, track: rec.track });
+  }
+
   reset(): void {
     const prev = this.current;
     this.current = INITIAL_PHASE;
@@ -72,6 +100,12 @@ export class TaxiTranslatorState {
     this.agreed = null;
     this.alertResolved = false;
     this.routeRedrawn = false;
+    this.respectShown = false;
+    this.meterSceneDone = false;
+    this.meterOn = false;
+    this.collectedWords.length = 0;
+    this.readPhrases.length = 0;
+    this.playedPhrases.length = 0;
     if (prev !== INITIAL_PHASE) {
       this.notify(INITIAL_PHASE, prev);
     }

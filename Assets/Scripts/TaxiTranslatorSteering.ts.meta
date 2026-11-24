@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/b295e6c0-6855-49e1-bc48-da25eb3a4edc>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f42e59a4-6a50-4ad8-a370-95e6aa98b9bc
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f42e59a4-6a50-4ad8-a370-95e6aa98b9bc
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b833a3ee-2bb4-4658-92ce-88c21a0634c4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b833a3ee-2bb4-4658-92ce-88c21a0634c4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3d25c8fd-30bf-42f0-960c-91fb5b3dd216
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    street: false
+    wheelMesh: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - street: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      wheelMesh: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 street {"hint":"TaxiTranslatorStreetWorld (steering angle source)"}'
+    - '// @input SceneObject wheelMesh {"hint":"The wheel mesh to turn (child of SteeringWheel, its local Z is the wheel axis)"}'

@@ -32,7 +32,7 @@ export class TaxiDC4AgreeMapScenario extends Scenario {
 
     // The lizard agrees to €30 (subtitle while he speaks).
     const agreeSubs = k.subtitlesByPhase["driverAgrees"] || []
-    expect(agreeSubs.indexOf("OK, €30.") >= 0, "subtitle 'OK, €30.' during driverAgrees: " + agreeSubs.join("|")).toBe(true)
+    expect(agreeSubs.indexOf("OK, OK. €30.") >= 0, "subtitle 'OK, OK. €30.' during driverAgrees: " + agreeSubs.join("|")).toBe(true)
     const agreeSeen = k.panelsSeenByPhase["driverAgrees"] || {}
     expect(!!agreeSeen["WarningBanner"], "WARNING hidden as soon as the driver agrees").toBe(false)
     expect(!!agreeSeen["ScamExplanationCard"], "explanation hidden as soon as the driver agrees").toBe(false)
@@ -60,7 +60,9 @@ export class TaxiDC4AgreeMapScenario extends Scenario {
     expect(!!core, "PositionDotCore RoundedRectangle").toBe(true)
     const c = core.backgroundColor
     k.log(`dot color=${c} opacity=${core.opacity}`)
-    expect(c.r > 0.85 && c.g > 0.8 && c.b < 0.35, `dot is neon yellow (rgb=${c.r.toFixed(2)},${c.g.toFixed(2)},${c.b.toFixed(2)})`).toBe(true)
+    expect(c.b > 0.85 && c.r < 0.3, `dot is navigation blue (rgb=${c.r.toFixed(2)},${c.g.toFixed(2)},${c.b.toFixed(2)})`).toBe(true)
+    const ring = k.obj("PositionDotRing").getComponent(RoundedRectangle.getTypeName()) as RoundedRectangle
+    expect(!!ring && ring.backgroundColor.r > 0.9 && ring.backgroundColor.g > 0.9 && ring.backgroundColor.b > 0.9, "white ring around the dot").toBe(true)
     expect(core.opacity, "map semi-transparent (dot opacity)").toBeWithinRange(0.05, 0.95)
     // A route segment is semi-transparent too.
     let segOpacity = -1
@@ -70,11 +72,22 @@ export class TaxiDC4AgreeMapScenario extends Scenario {
     }
     expect(segOpacity, "route segment semi-transparent").toBeWithinRange(0.05, 0.95)
 
-    // Map covers the windshield.
+    // Map: a contained panel on the windshield (v17: no longer the full glass), with a dark-glass
+    // backing behind its street grid and route.
     const glass = k.worldPos("WindshieldGlass")
     const map = k.worldPos("RouteMap")
-    expect(Math.abs(map.x - glass.x) + Math.abs(map.y - glass.y), "map centered on the windshield").toBeLessThan(15)
     expect(Math.abs(map.z - glass.z), "map on the windshield plane").toBeLessThan(10)
+    const mapScale = k.obj("RouteMap").getTransform().getWorldScale().x
+    expect(mapScale, "map is a panel, smaller than the 140 x 70 cm windshield").toBeWithinRange(0.3, 0.6)
+    // The panel (146 x 76 map-cm with its backing) lies on the glass (140 x 70 cm) ...
+    const halfW = 73 * mapScale
+    const halfH = 38 * mapScale
+    expect(Math.abs(map.x - glass.x) + halfW, "map panel within the glass width").toBeLessThan(70)
+    expect(Math.abs(map.y - glass.y) + halfH, "map panel within the glass height").toBeLessThan(35)
+    // ... and its bottom edge stays above the subtitle / phonetic panels (no overlap during the ride).
+    const phr = k.worldPos("PhrasePanel")
+    expect(map.y - halfH, "map bottom above the phonetic panel's top (y " + (phr.y + 7).toFixed(1) + ")").toBeGreaterThan(phr.y + 7)
+    expect(k.visible("MapBacking"), "dark-glass backing behind the map").toBe(true)
 
     expect(k.visible("ClockHud"), "ClockHud visible").toBe(true)
     const clock = k.text("ClockText")

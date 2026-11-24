@@ -31,8 +31,10 @@
   ScriptInputsHidden:
     alertDelaySeconds: false
     alertFrameUI: false
+    askModeAtStart: false
     audio: false
     debugColliders: false
+    defaultRealRide: false
     fastVoice: false
     lizard: false
     pauseRideOnAlert: false
@@ -66,6 +68,8 @@
       rideSpeed: !<float> 1.000000
       fastVoice: false
       debugColliders: false
+      askModeAtStart: true
+      defaultRealRide: false
   ScriptTypes:
     -
       {}
@@ -89,4 +93,8 @@
     - '// @input float rideSpeed = 1 {"hint":"Ride speed multiplier (test hook, settable at runtime)", "widget":"slider", "min":0.25, "max":10, "step":0.25}'
     - '// @input bool fastVoice {"hint":"Skip voice waits: 0.2 s instead of clip end (test hook)"}'
     - '// @input bool debugColliders {"hint":"Wireframe every collider in the scene (takes effect on preview restart)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Mode"}'
+    - '// @input bool askModeAtStart = true {"hint":"Show the start screen: Rehearse (virtual taxi) or Real ride (HUD only, over the real world)"}'
+    - '// @input bool defaultRealRide {"hint":"Mode used when the start screen is off: true = Real ride"}'
     - '// @ui {"widget":"group_end"}'

@@ -13,7 +13,7 @@
 //
 // Depth separation by construction: one Canvas on RouteMap (Hierarchy sorting) + one LAYER_Z
 // multiple per layer host, hosts created in paint order:
-//   SideStreets 0 | ClosedSegment 0.1 | DetourStreet 0.2 | RouteLine 0.3 |
+//   SideStreets 0 | ClosedSegment 0.1 | DetourCasing 0.15 | DetourStreet 0.2 | RouteCasing 0.25 | RouteLine 0.3 |
 //   HotelMarker / HotelLabel 0.4 | PositionDot 0.5 (halo, then core +LAYER_Z)
 //
 // Lifecycle: the root may be authored disabled, so every public method calls ensureBuilt() first
@@ -33,11 +33,17 @@ import {
   makeText,
   rgba
 } from "./UIKitHelpers"
+import {RoundedRectBlendMode} from "UIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangleTypes"
 
 const MAP_W = 140
 const MAP_H = 70
 
-const ROUTE_THICKNESS_CM = 1.6
+// Navigation-app look (generic, no branding): a thick blue route over a lighter blue casing.
+const ROUTE_THICKNESS_CM = 2.4
+const CASING_EXTRA_CM = 1.3
+const CASING_COLOR = new vec3(0.62, 0.8, 1.0)
+const DOT_RING_COLOR = new vec3(1, 1, 1)
+const DOT_RING_EXTRA_CM = 1.2
 const STREET_THICKNESS_CM = 0.5
 
 const DOT_CORE_CM = 2.6
@@ -48,13 +54,18 @@ const PULSE_SCALE_AMPLITUDE = 0.15
 const PULSE_ALPHA_AMPLITUDE = 0.35
 
 const HOTEL_ICON_CM = 5.0
-const HOTEL_LABEL_EM_CM = 1.8
-const HOTEL_LABEL_W_CM = 44
-const HOTEL_LABEL_H_CM = 3.2
+const HOTEL_LABEL_EM_CM = 3.6 // the map is shown at ~0.42 scale: about 1.5 cm on the glass
+const HOTEL_LABEL_W_CM = 62
+const HOTEL_LABEL_H_CM = 5.6
 const HOTEL_LABEL_GAP_CM = 0.6
 
 /** UV tolerance for deciding a route segment lies on the closed street. */
 const UV_EPS = 0.01
+/** Dark-glass backing panel (map-local cm, scaled with the RouteMap object). */
+const BACKING_MARGIN_CM = 3
+const BACKING_CORNER_CM = 9
+const BACKING_FILL = new vec4(0.05, 0.08, 0.15, 0.62)
+const BACKING_RIM = new vec4(1, 1, 1, 0.28)
 const DEFAULT_MAP_OPACITY = 0.55
 
 // Layer indices (z = index * LAYER_Z on the layer host).
@@ -88,7 +99,7 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
   @input("vec3", "{1,1,1}")
   @widget(new ColorWidget())
   @hint("Color of the bold route line (and the detour once it becomes the route)")
-  routeColor: vec3 = new vec3(1, 1, 1)
+  routeColor: vec3 = new vec3(0.1, 0.45, 1.0)
 
   @input("vec3", "{1,1,1}")
   @widget(new ColorWidget())
@@ -103,7 +114,7 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
   @input("vec3", "{1,0.95,0.1}")
   @widget(new ColorWidget())
   @hint("Neon color of the position dot (core and halo)")
-  dotColor: vec3 = new vec3(1, 0.95, 0.1)
+  dotColor: vec3 = new vec3(0.1, 0.45, 1.0)
 
   @input("number", "0.55")
   @widget(new SliderWidget(0, 1, 0.01))
@@ -123,10 +134,16 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
   private closedHost: SceneObject
   private detourHost: SceneObject
   private routeHost: SceneObject
+  private detourCasingHost: SceneObject
+  private routeCasingHost: SceneObject
+  private detourCasingSegs: Seg[] = []
+  private routeCasingSegs: Seg[] = []
+  private ringRR: RoundedRectangle
   private dotHost: SceneObject
   private haloSO: SceneObject
   private haloRR: RoundedRectangle
   private coreRR: RoundedRectangle
+  private backingRR: RoundedRectangle | null = null
   private hotelSO: SceneObject
   private hotelImg: Image | null = null
   private hotelText: Text
@@ -149,6 +166,8 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
   private fadeCallbacks: Array<() => void> = []
   private pulseT = 0
   private pulseAlpha = 1
+  /** Route "draws itself" when the map appears: seconds since show() (-1 = done). */
+  private drawT = -1
   private warnedOpacity = false
 
   onAwake(): void {
@@ -181,7 +200,9 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
     const street = this.streetStyle()
     this.syncSegments(this.sideHost, this.sideSegs, sideSpecs, street)
     this.syncSegments(this.closedHost, this.closedSegs, closedSpecs, street)
+    this.syncSegments(this.detourCasingHost, this.detourCasingSegs, detourSpecs, this.casingStyle())
     this.syncSegments(this.detourHost, this.detourSegs, detourSpecs, this.detourAsRoute ? this.routeStyle() : street)
+    this.syncSegments(this.routeCasingHost, this.routeCasingSegs, routeSpecs, this.casingStyle())
     this.syncSegments(this.routeHost, this.routeSegs, routeSpecs, this.routeStyle())
 
     this.routeOnClosed = routeSpecs.map((s) => this.liesOnPolyline(s, closedPts))
@@ -214,6 +235,7 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
     this.visibleRequested = true
     this.applyOpacity()
     this.sceneObject.enabled = true
+    this.drawT = 0
   }
 
   public hide(): void {
@@ -261,6 +283,19 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
     this.applyOpacity()
   }
 
+  /** Real ride (v19, additive display): near-full opacity lines and a thick-outlined label. */
+  public setRealRide(real: boolean): void {
+    this.ensureBuilt()
+    if (!real) return
+    this.mapOpacity = 0.95
+    if (this.hotelText) {
+      this.hotelText.outlineSettings.enabled = true
+      this.hotelText.outlineSettings.size = 0.24
+      this.hotelText.outlineSettings.fill.color = new vec4(0, 0, 0, 0.95)
+    }
+    this.applyOpacity()
+  }
+
   public isVisible(): boolean {
     this.ensureBuilt()
     return this.sceneObject.enabled
@@ -275,10 +310,27 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
 
     this.canvas = ensureCanvas(root, new vec2(MAP_W, MAP_H))
 
+    // Dark-glass panel behind everything: contains the street grid and the route (rounded edges,
+    // a faint light rim), so no map line ever crosses the open scenery.
+    const backSO = findChild(root, "MapBacking") ?? child(root, "MapBacking")
+    this.setLocalXYZ(backSO, 0, 0, -0.5 * LAYER_Z)
+    this.backingRR = makeRect(backSO, MAP_W + 2 * BACKING_MARGIN_CM, MAP_H + 2 * BACKING_MARGIN_CM, {
+      fill: BACKING_FILL,
+      cornerRadius: BACKING_CORNER_CM,
+      border: true,
+      borderSize: 0.9,
+      borderColor: BACKING_RIM
+    })
+    this.backingRR.blendMode = RoundedRectBlendMode.Normal
+    this.backingRR.initialize()
+    this.backingRR.blendMode = RoundedRectBlendMode.Normal // re-assert after the variant bind
+
     // Layer hosts in paint order (Canvas Hierarchy sorting) with one LAYER_Z multiple each.
     this.sideHost = this.layerHost("SideStreets", Z_SIDE)
     this.closedHost = this.layerHost("ClosedSegment", Z_CLOSED)
+    this.detourCasingHost = this.layerHost("DetourCasing", Z_DETOUR - 0.5)
     this.detourHost = this.layerHost("DetourStreet", Z_DETOUR)
+    this.routeCasingHost = this.layerHost("RouteCasing", Z_ROUTE - 0.5)
     this.routeHost = this.layerHost("RouteLine", Z_ROUTE)
 
     // Hotel marker (icon) — text-only fallback if the icon is missing.
@@ -313,6 +365,10 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
     this.haloSO = findChild(this.dotHost, "PositionDotHalo") ?? child(this.dotHost, "PositionDotHalo")
     this.setLocalXYZ(this.haloSO, 0, 0, 0)
     this.haloRR = this.circle(this.haloSO, DOT_HALO_CM)
+    // White ring under the blue core (location-dot look).
+    const ringSO = findChild(this.dotHost, "PositionDotRing") ?? child(this.dotHost, "PositionDotRing")
+    this.setLocalXYZ(ringSO, 0, 0, LAYER_Z * 0.5)
+    this.ringRR = this.circle(ringSO, DOT_CORE_CM + DOT_RING_EXTRA_CM, DOT_RING_COLOR)
     const coreSO = findChild(this.dotHost, "PositionDotCore") ?? child(this.dotHost, "PositionDotCore")
     this.setLocalXYZ(coreSO, 0, 0, LAYER_Z)
     this.coreRR = this.circle(coreSO, DOT_CORE_CM)
@@ -334,14 +390,15 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
     return so
   }
 
-  private circle(so: SceneObject, diameter: number): RoundedRectangle {
+  private circle(so: SceneObject, diameter: number, color?: vec3): RoundedRectangle {
+    const c = color ?? this.dotColor
     let rr = so.getComponent(RoundedRectangle.getTypeName()) as RoundedRectangle | null
     if (!rr) {
-      rr = makeRect(so, diameter, diameter, {fill: rgba(this.dotColor, 1), cornerRadius: diameter / 2})
+      rr = makeRect(so, diameter, diameter, {fill: rgba(c, 1), cornerRadius: diameter / 2})
     } else {
       rr.size = new vec2(diameter, diameter)
       rr.cornerRadius = diameter / 2
-      rr.backgroundColor = rgba(this.dotColor, 1)
+      rr.backgroundColor = rgba(c, 1)
     }
     rr.initialize()
     return rr
@@ -371,6 +428,10 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
 
   private routeStyle(): LineStyle {
     return {color: this.routeColor, alpha: 1, thickness: ROUTE_THICKNESS_CM}
+  }
+
+  private casingStyle(): LineStyle {
+    return {color: CASING_COLOR, alpha: 1, thickness: ROUTE_THICKNESS_CM + CASING_EXTRA_CM}
   }
 
   private streetStyle(): LineStyle {
@@ -451,9 +512,11 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
   private applyDetourState(): void {
     const style = this.detourAsRoute ? this.routeStyle() : this.streetStyle()
     for (const seg of this.detourSegs) this.styleSegment(seg, style)
+    for (const seg of this.detourCasingSegs) seg.so.enabled = this.detourAsRoute
     for (let i = 0; i < this.routeSegs.length; i++) {
       const hideOnClosed = this.detourAsRoute && this.routeOnClosed[i] === true
       this.routeSegs[i].so.enabled = !hideOnClosed
+      if (this.routeCasingSegs[i]) this.routeCasingSegs[i].so.enabled = !hideOnClosed
     }
   }
 
@@ -498,11 +561,13 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
   private applyOpacity(): void {
     if (!this.built) return
     const op = this.baseOpacity() * this.fadeFactor
-    const pools = [this.sideSegs, this.closedSegs, this.detourSegs, this.routeSegs]
+    const pools = [this.sideSegs, this.closedSegs, this.detourCasingSegs, this.detourSegs, this.routeCasingSegs, this.routeSegs]
     for (const pool of pools) {
       for (const seg of pool) seg.rr.opacity = seg.baseAlpha * op
     }
+    if (this.backingRR) this.backingRR.opacity = this.fadeFactor
     if (this.coreRR) this.coreRR.opacity = op
+    if (this.ringRR) this.ringRR.opacity = op
     if (this.haloRR) this.haloRR.opacity = DOT_HALO_ALPHA * this.pulseAlpha * op
     if (this.hotelImg) this.hotelImg.mainPass.baseColor = new vec4(1, 1, 1, op)
     if (this.hotelText) this.hotelText.textFill.color = new vec4(LIGHT_TEXT.r, LIGHT_TEXT.g, LIGHT_TEXT.b, op)
@@ -510,6 +575,19 @@ export class TaxiTranslatorRouteMapUI extends BaseScriptComponent {
 
   private onUpdate(): void {
     const dt = getDeltaTime()
+    // Route draws itself segment by segment (about 1 s), casing with it.
+    if (this.drawT >= 0) {
+      this.drawT += dt
+      const n = this.routeSegs.length
+      for (let i = 0; i < n; i++) {
+        const k = Math.max(0.001, Math.min(1, (this.drawT / 1.0) * n - i))
+        for (const pool of [this.routeSegs, this.routeCasingSegs]) {
+          const seg = pool[i]
+          if (seg && !isNull(seg.so)) seg.so.getTransform().setLocalScale(new vec3(k, 1, 1))
+        }
+      }
+      if (this.drawT >= 1.0) this.drawT = -1
+    }
 
     // Gentle halo pulse (scale + alpha).
     this.pulseT = (this.pulseT + dt) % PULSE_PERIOD_S

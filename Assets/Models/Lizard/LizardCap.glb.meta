@@ -1,0 +1,215 @@
+- !<AssetImportMetadata/63dc2440-7089-4cee-89e8-a6d405168dea>
+  ImportedAssetIds:
+    .hidden/CapBand: !<reference> ccaa3769-7c9e-4d84-ada0-4d553e2612c3
+    26ba073d67b9d0dd: !<reference> 6ce22cf9-d210-4ac0-89cb-e36c2ecd109c
+    29952e344b88c17e: !<reference> 0e43f47d-c9dc-4cfc-827f-56ee66ff043f
+    2c5e2563b27bb7c3: !<reference> 135cda4c-13e1-45e7-8ccc-55bdd2bd7310
+    2e5cd410fc6949e6: !<reference> ef36537f-766b-4a8d-b1b6-56005dda9e85
+    5163476d7997d566: !<reference> b20b3ced-f939-4844-bf6a-7c2fda73d779
+    86cbca6e4117e354: !<reference> 2cf19481-8b11-481c-b459-f9b1c53038b9
+    88ab437fd121cc69: !<reference> af35c81b-7985-4192-ab79-94e160f3863f
+    8c2c6f3cf8d060fd: !<reference> f0557e1e-89d1-4ed2-9c69-137e918617d9
+    Materials/CapBand: !<reference> 0e62049d-1ba7-456c-a2fc-644bd25a5cf0
+    Materials/CapBand|CapBand|GraphPassInfo: !<reference> 68b0536d-787d-4a1e-bf54-43fae941df76
+    Materials/CapGold: !<reference> 09b7f514-2705-4f7d-86d9-b7e3e268766f
+    Materials/CapGold|CapGold|GraphPassInfo: !<reference> df60c58e-fb75-43db-af7f-33c104115356
+    Materials/CapNavy: !<reference> 03d07ce6-5023-4b34-82de-fd945676f378
+    Materials/CapNavy|CapNavy|GraphPassInfo: !<reference> 9a20037c-949a-4760-b14c-f5e3d96bbec1
+    Materials/CapPeak: !<reference> c52c5a9e-a770-4133-a9c6-8d89e712a90f
+    Materials/CapPeak|CapPeak|GraphPassInfo: !<reference> a1725bb7-73cd-47b5-b108-cd8121169239
+    Meshes/CapBand: !<reference> 231aeb0f-a24b-486f-8cc7-f26878bcc792
+    Meshes/CapGold: !<reference> 5ddac513-7d25-47c7-9232-4168de7798df
+    Meshes/CapNavy: !<reference> db653e25-bb6c-4350-a968-ba7a1503f253
+    Meshes/CapPeak: !<reference> ddc0a199-4c42-4428-ade1-db95c548e90b
+    Scene: !<reference> a53ea8f2-258e-4fee-94df-6cf4bcb0773c
+    d646fa30dbad4332: !<reference> 1f4d95de-5058-4101-971b-b461fc6eb465
+    e4fa07d6963e257b: !<reference> e66a2b75-c756-43a9-abf6-979b25893019
+    ef629c0c487d2574: !<reference> 2f1a5f96-156b-49c3-a9bf-7c506572d5db
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> a53ea8f2-258e-4fee-94df-6cf4bcb0773c
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 7b4da879-d3c5-4f5c-9482-690fb7d9c2e7
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/5dd9b23a-e64b-4b9a-7b8e-aab23ce52a80>
+  PrefabRemaps:
+    []
+  Name: CapCheck
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bba3895f-32ab-4b14-a579-760a67368661
+  Mesh: !<reference> 4dc21fc1-e7f7-4a2b-a46b-35ceed690dfe
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6ce22cf9-d210-4ac0-7634-1c93d132ef63>
+  PrefabRemaps:
+    []
+  Name: LizardCap
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> af35c81b-7985-4192-5486-6b1e9f0c79c0
+  Components:
+    []
+- !<ObjectPrefabAssetData/7b4da879-d3c5-4f5c-9482-690fb7d9c2e7>
+  Prototype: !<ObjectOwner/38fd3894-c16e-4608-adb8-e3d2aa30c162>
+    PackagePath: ""
+    objects:
+      - !<own> 6ce22cf9-d210-4ac0-7634-1c93d132ef63
+- !<SceneObject/914309e3-1844-4662-4ad3-75d7823329db>
+  PrefabRemaps:
+    []
+  Name: CapNavy
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e66a2b75-c756-43a9-5409-6864da76cfe6
+- !<SceneObject/af35c81b-7985-4192-5486-6b1e9f0c79c0>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f0557e1e-89d1-4ed2-6396-ec816e79e826
+  Components:
+    []
+- !<RenderMeshVisual/b20b3ced-f939-4844-4095-83d0258c2886>
+  PrefabRemaps:
+    []
+  Name: CapBand
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0e62049d-1ba7-456c-a2fc-644bd25a5cf0
+  Mesh: !<reference> 231aeb0f-a24b-486f-8cc7-f26878bcc792
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c13d3839-7220-4d48-57d3-edc560aedff6>
+  PrefabRemaps:
+    []
+  Name: CapBand
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b20b3ced-f939-4844-4095-83d0258c2886
+- !<RenderMeshVisual/e66a2b75-c756-43a9-5409-6864da76cfe6>
+  PrefabRemaps:
+    []
+  Name: CapNavy
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 03d07ce6-5023-4b34-82de-fd945676f378
+  Mesh: !<reference> db653e25-bb6c-4350-a968-ba7a1503f253
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f0557e1e-89d1-4ed2-6396-ec816e79e826>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 914309e3-1844-4662-4ad3-75d7823329db
+    - !<own> c13d3839-7220-4d48-57d3-edc560aedff6
+    - !<own> fc1f494f-9a1f-4072-6453-eba94d41e2ad
+  Components:
+    []
+- !<SceneObject/fc1f494f-9a1f-4072-6453-eba94d41e2ad>
+  PrefabRemaps:
+    []
+  Name: CapCheck
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5dd9b23a-e64b-4b9a-7b8e-aab23ce52a80

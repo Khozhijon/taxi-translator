@@ -26,6 +26,26 @@ export const PANELS = [
   "ArrivalReminderCard",
   "RouteMap",
   "RedEdgeFrame",
+  "QuoteCard",
+  "PaidCard",
+  "FareCard",
+  "RideLogCard",
+  "LearnCard",
+  "TipCard",
+  "ScoreCard",
+  "ObjectCard",
+  "ModeCard",
+  "MeterHudCard",
+  "DemoScriptTag",
+]
+
+/**
+ * Cards for the "at most two cards at once" rule (v18 declutter). The map panel, subtitles,
+ * phonetic text and clock are not cards; the ride log hangs under the Paid card as one unit.
+ */
+export const CARDS = [
+  "WarningBanner", "ScamExplanationCard", "FareCard", "TipCard", "QuoteCard", "PaidCard",
+  "LearnCard", "ScoreCard", "ObjectCard", "MeterHudCard", "ArrivalReminderCard", "ModeCard",
 ]
 
 export const BUTTONS = [
@@ -49,6 +69,17 @@ export const VO = {
   meWhyTurnTr: "VO_Me_WhyTurn_TR",
   explainTr: "VO_Driver_Explain_TR",
   explainEn: "VO_Driver_Explain_EN",
+  respectTr: "VO_Driver_Respect_TR",
+  respectEn: "VO_Driver_Respect_EN",
+  meterOffEn: "VO_InEar_MeterOff_EN",
+  meMeterTr: "VO_Me_Meter_TR",
+  meterTr: "VO_Driver_Meter_TR",
+  meterEn: "VO_Driver_Meter_EN",
+  arriveTr: "VO_Driver_Arrive_TR",
+  arriveEn: "VO_Driver_Arrive_EN",
+  meQuoteTr: "VO_Me_Quote_TR",
+  laughTr: "VO_Driver_Laugh_TR",
+  laughEn: "VO_Driver_Laugh_EN",
 }
 
 export interface PhaseEvent {
@@ -66,6 +97,11 @@ export class TaxiKit {
   readonly subtitlesByPhase: {[phase: string]: string[]} = {}
   /** Panels seen visible at least one frame, per phase. */
   readonly panelsSeenByPhase: {[phase: string]: {[panel: string]: boolean}} = {}
+  /** Largest set of cards visible in one frame, per phase (names joined by "+"). */
+  readonly maxCardsByPhase: {[phase: string]: string} = {}
+
+  /** Mode picked on the start screen (set right after construction; default Rehearsal). */
+  realRide = false
 
   private seenLogLen = 0
   private cache: {[name: string]: SceneObject} = {}
@@ -79,13 +115,15 @@ export class TaxiKit {
     if (!main) throw new Error("TaxiTranslatorMain ScriptComponent not found on 'TaxiTranslatorMain'")
     this.main = main
     owner.createEvent("UpdateEvent").bind(() => this.sample())
-    this.sample()
+    this.sample(false) // the test may still set realRide right after construction
   }
 
   // ------------------------------------------------------------------ sampling
 
-  private sample(): void {
+  private sample(pickMode: boolean = true): void {
     const now = getTime()
+    // Start screen: pick the mode this test runs in (Rehearsal unless realRide is set).
+    if (pickMode && this.main.awaitingMode) this.main.selectMode(this.realRide)
     const log = this.main.phaseLog
     if (log.length < this.seenLogLen) {
       // restart(): phaseLog was cleared in place.
@@ -104,6 +142,11 @@ export class TaxiKit {
     for (const p of PANELS) {
       if (this.visible(p)) seen[p] = true
     }
+    const cards = CARDS.filter((c) => this.visible(c))
+    const prevMax = this.maxCardsByPhase[phase]
+    if (prevMax === undefined || cards.length > prevMax.split("+").filter((x) => x).length) {
+      this.maxCardsByPhase[phase] = cards.join("+")
+    }
     if (this.visible("SubtitlePanel")) {
       const s = this.text("SubtitleText")
       const list = this.subtitlesByPhase[phase]
@@ -116,6 +159,16 @@ export class TaxiKit {
         delete this.buttonShownAt[b]
       }
     }
+  }
+
+  /** Phases where more than two cards were visible at once ("phase: A+B+C"). */
+  cardOverloads(): string[] {
+    const out: string[] = []
+    for (const ph in this.maxCardsByPhase) {
+      const list = this.maxCardsByPhase[ph].split("+").filter((x) => x)
+      if (list.length > 2) out.push(ph + ": " + list.join("+"))
+    }
+    return out
   }
 
   // ------------------------------------------------------------------ scene access
@@ -141,6 +194,8 @@ export class TaxiKit {
   }
 
   text(name: string): string {
+    // Subtitles reveal word by word (~0.5 s); the subtitle's content is the full line.
+    if (name === "SubtitleText" && this.main.windshieldUI) return this.main.windshieldUI.getSubtitleText()
     return this.textComp(name).text
   }
 
@@ -217,6 +272,15 @@ export class TaxiKit {
       timeoutMs,
       () => `pinching '${buttonName}' did not advance from '${fromPhase}': ${this.describe()}`,
     )
+  }
+
+  /** Meter-off scene early in the ride: Speak, then `choice`, until the ride goes on. */
+  async passMeter(choice: string = "PlayItAloudButton"): Promise<void> {
+    await this.waitPhase("awaitSpeak5", 15000)
+    await this.pinchAndAdvance("SpeakButton", "awaitSpeak5")
+    await this.pinchAndAdvance(choice, "chooseReply5")
+    const from = this.eventIndex("driverMeterOn")
+    await this.waitEntered("riding", 15000, from >= 0 ? from : this.events.length)
   }
 
   log(msg: string): void {

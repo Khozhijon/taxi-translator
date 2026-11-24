@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/ebe13166-f732-4030-93ef-a55cf2e67eb9>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 7abac0c3-44a6-4e3e-aa72-5a13aa1e52dc
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 7abac0c3-44a6-4e3e-aa72-5a13aa1e52dc
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 431080b6-33d4-4c11-a91b-406df23af951
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/431080b6-33d4-4c11-a91b-406df23af951>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 7e259dbc-7320-475a-81d2-f39efa6ecb6d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anchor: false
+    cornerRadius: false
+    laneOffset: false
+    main: false
+    street: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - main: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      street: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      anchor: !<Vec3> {x: 10.000000, y: -150.000000, z: -60.000000}
+      laneOffset: !<float> 210.000000
+      cornerRadius: !<float> 500.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 main {"hint":"TaxiTranslatorMain (ride progress source)"}'
+    - '// @input SceneObject street {"hint":"The street geometry (instance of TaxiStreet.glb), child of this object"}'
+    - '// @input vec3 anchor = {10,-150,-60} {"hint":"Point under the taxi that rides on the path (world cm): car centre at road height"}'
+    - '// @input float laneOffset = 210 {"hint":"How far right of the road centre line the taxi drives (cm)"}'
+    - '// @input float cornerRadius = 500 {"hint":"Corner radius of the turns (cm)"}'

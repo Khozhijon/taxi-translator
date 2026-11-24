@@ -1,0 +1,210 @@
+- !<AssetImportMetadata/af52e8f2-5987-4360-9890-f633ad7e7c3b>
+  ImportedAssetIds:
+    .hidden/Beak: !<reference> ac67ed99-e4bd-4522-b0e3-6cd29ec5acf7
+    047c2e857d079239: !<reference> ce9bc8dd-c1f9-4890-80fc-77fe20b15cd2
+    26ba073d67b9d0dd: !<reference> 2290d213-f88c-4dfd-8eca-4b8aea7e02ce
+    41974b0125d33511: !<reference> f8bf17a8-22d4-4dba-8751-856d365aef8c
+    4b182f038d43c7f7: !<reference> 526228c5-af7c-47fa-9b78-957ec11792b4
+    5255afa1f669afd1: !<reference> 297306b9-33b7-4e20-9544-807951cdcbba
+    8177412f1a8bd6e3: !<reference> 6db2f687-ea9d-4092-b299-42c47fd64d32
+    88ab437fd121cc69: !<reference> d7948182-215e-45c8-b938-f778beaa114d
+    8c2c6f3cf8d060fd: !<reference> 35f36c91-c279-416e-9f2f-9987668ac2c1
+    Materials/Beak: !<reference> 77d4d863-3224-4462-a5f5-125d3a506182
+    Materials/Beak|Beak|GraphPassInfo: !<reference> 8ad3d707-2c7f-4a01-a6dd-942aaa3f5a7a
+    Materials/Grey: !<reference> 2b64379e-a462-46e4-8b88-df43302ee02b
+    Materials/Grey|Grey|GraphPassInfo: !<reference> e1ceedfe-c776-42e3-8636-79cf26070bcc
+    Materials/White: !<reference> 79857a19-dfde-4c52-ae30-56e7dda68ad1
+    Materials/White|White|GraphPassInfo: !<reference> 6408ce43-e06b-4d64-b56f-d9f256e043ef
+    Meshes/Beak: !<reference> c5d1aebb-fcbb-4f21-87ed-78c158efffea
+    Meshes/Grey: !<reference> 434029ce-d89c-4e7b-b12f-eb2ef47712d9
+    Meshes/White: !<reference> 06d8b23f-a81e-4a07-94dd-3f7c7c75539e
+    Scene: !<reference> 6d47059d-9c35-45ba-8904-466fb3e24600
+    eb5d62fdede67fbc: !<reference> 9143a16d-5ee6-4440-b323-44ba3975bfcd
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 6d47059d-9c35-45ba-8904-466fb3e24600
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> bca38b66-a67f-4698-939f-78707fdff8af
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/2290d213-f88c-4dfd-7135-b4751581fd31>
+  PrefabRemaps:
+    []
+  Name: Gull
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d7948182-215e-45c8-46c7-08874155eeb2
+  Components:
+    []
+- !<SceneObject/297306b9-33b7-4e20-6abb-7f86ae323445>
+  PrefabRemaps:
+    []
+  Name: Grey
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6db2f687-ea9d-4092-4d66-bd3b8029b2cd
+- !<SceneObject/35f36c91-c279-416e-60d0-667899753d3e>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 526228c5-af7c-47fa-6487-6a813ee86d4b
+    - !<own> f8bf17a8-22d4-4dba-78ae-7a92c9a51073
+    - !<own> 297306b9-33b7-4e20-6abb-7f86ae323445
+  Components:
+    []
+- !<SceneObject/526228c5-af7c-47fa-6487-6a813ee86d4b>
+  PrefabRemaps:
+    []
+  Name: White
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ce9bc8dd-c1f9-4890-7f03-8801df4ea32d
+- !<RenderMeshVisual/6db2f687-ea9d-4092-4d66-bd3b8029b2cd>
+  PrefabRemaps:
+    []
+  Name: Grey
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2b64379e-a462-46e4-8b88-df43302ee02b
+  Mesh: !<reference> 434029ce-d89c-4e7b-b12f-eb2ef47712d9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/9143a16d-5ee6-4440-4cdc-bb45c68a4032>
+  PrefabRemaps:
+    []
+  Name: Beak
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 77d4d863-3224-4462-a5f5-125d3a506182
+  Mesh: !<reference> c5d1aebb-fcbb-4f21-87ed-78c158efffea
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/bca38b66-a67f-4698-939f-78707fdff8af>
+  Prototype: !<ObjectOwner/cbf46d37-184c-4edb-abeb-c547ad2621c5>
+    PackagePath: ""
+    objects:
+      - !<own> 2290d213-f88c-4dfd-7135-b4751581fd31
+- !<RenderMeshVisual/ce9bc8dd-c1f9-4890-7f03-8801df4ea32d>
+  PrefabRemaps:
+    []
+  Name: White
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 79857a19-dfde-4c52-ae30-56e7dda68ad1
+  Mesh: !<reference> 06d8b23f-a81e-4a07-94dd-3f7c7c75539e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d7948182-215e-45c8-46c7-08874155eeb2>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 35f36c91-c279-416e-60d0-667899753d3e
+  Components:
+    []
+- !<SceneObject/f8bf17a8-22d4-4dba-78ae-7a92c9a51073>
+  PrefabRemaps:
+    []
+  Name: Beak
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9143a16d-5ee6-4440-4cdc-bb45c68a4032

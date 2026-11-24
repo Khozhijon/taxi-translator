@@ -1,0 +1,620 @@
+- !<AssetImportMetadata/11b8e18c-76bc-41db-b2a4-f365839099fe>
+  ImportedAssetIds:
+    .hidden/Frame: !<reference> 7a75ace8-21f0-448a-be5b-de66911e3c83
+    05583b425567bfc4: !<reference> 9a781d63-3da3-4e11-87e6-066194970712
+    0edfc6fe721538cc: !<reference> d04b23eb-564e-42d9-b44e-c4f0ba4ef3e1
+    24a11292c55929c2: !<reference> 184dfcff-4b5e-468b-857e-ac82cd0ab4e9
+    26ba073d67b9d0dd: !<reference> 1f4738d8-7cbd-4fc4-8519-5a2b05f9dd74
+    2bd59fa48966d24b: !<reference> 08528812-577b-4dc4-ae19-da08bbac0b86
+    2d6e0ecc54788b01: !<reference> 3302b6e5-ec57-4a43-8abf-8931cc7b3448
+    3b76c1e863eb4e81: !<reference> 41d347a6-43c7-4902-acfc-46d0c8771314
+    4272070cb64a33fa: !<reference> 5258b700-1d4e-4ecc-8b77-6210a67e9bab
+    4a385cfddef594a7: !<reference> 782fb0ab-36e4-4f60-9d9f-7b0b22053a27
+    59a010b44fecdee7: !<reference> 6880f764-54be-4328-a375-2bc1152ff635
+    5b894b57db65b2da: !<reference> 8f77ea79-6004-406e-ba12-5581383d65c4
+    652ae6af02420cec: !<reference> d7df9c99-8a4b-48d8-b1aa-a43fad1684c5
+    71a8484f2d3a1256: !<reference> 6f131bb2-0252-480f-826b-25f94e104da8
+    75786581195f72bb: !<reference> 38e4d596-d57f-4893-9c80-b2b1ada44d4d
+    8392d75785a92e9b: !<reference> c61d8d1a-14c8-4f17-9bd8-7733da0c734e
+    88ab437fd121cc69: !<reference> 19ef8cf2-a443-4d04-aaf1-fcbbcfd3e5e3
+    8c2c6f3cf8d060fd: !<reference> 18723586-e647-4b5b-86f3-ba573e3124c7
+    8da30db84626bee9: !<reference> cb2bd3ed-613f-4667-9576-48c6279160f7
+    Materials/Frame: !<reference> c9aeb408-8a76-4638-9955-df4c83067827
+    Materials/Frame|Frame|GraphPassInfo: !<reference> 3b0a2840-3af5-4ecb-9a60-a20e02ba06a1
+    Materials/GlassRim: !<reference> 0195d42a-5511-4471-b6f5-4cd0cc459971
+    Materials/GlassRim|GlassRim|GraphPassInfo: !<reference> 1290969c-dc4b-4259-a753-8a600a35d94c
+    Materials/PennantRed: !<reference> f1c61655-1428-4fb2-abe9-54586847f6b3
+    Materials/PennantRed|PennantRed|GraphPassInfo: !<reference> 662ff65b-bf96-4440-83d4-f283dc6b257a
+    Materials/PennantYellow: !<reference> 66f16df6-83ce-48d5-af5c-c0f1aa90411a
+    Materials/PennantYellow|PennantYellow|GraphPassInfo: !<reference> 72073a10-9aa5-49c6-9e8e-0397627fb65a
+    Materials/PhotoPeople: !<reference> c9570a12-97b1-4ad0-ab55-6715bef2f706
+    Materials/PhotoPeople|PhotoPeople|GraphPassInfo: !<reference> 6a5cb4be-645f-441f-8b96-785ad8e3ddb7
+    Materials/PhotoShirt: !<reference> 381bce9f-4131-4c54-bb61-940015923fce
+    Materials/PhotoShirt|PhotoShirt|GraphPassInfo: !<reference> 335c7c94-5d57-4055-bb19-30bcc9e5edd0
+    Materials/PhotoSky: !<reference> e633db3b-c520-402e-8f4f-ecbad32dbf37
+    Materials/PhotoSky|PhotoSky|GraphPassInfo: !<reference> e624afe3-b779-4362-9d32-bc7d79cd04e6
+    Materials/Saucer: !<reference> f1e37f45-4b67-4695-b7d8-8ce6d101403f
+    Materials/SaucerTrim: !<reference> f237bedd-0c7e-4794-8c9d-3f0fbb8d7fa4
+    Materials/SaucerTrim|SaucerTrim|GraphPassInfo: !<reference> 873720d6-0acf-45a2-be38-2b5ab711838d
+    Materials/Saucer|Saucer|GraphPassInfo: !<reference> 0c3355a2-866e-4a22-8357-a5575d9e0985
+    Materials/Stick: !<reference> 301e5aca-bdb8-4e30-9ee8-d1633ba3178d
+    Materials/Stick|Stick|GraphPassInfo: !<reference> 7596b254-6950-4401-8ac8-fcd7a33d164b
+    Materials/TasselGold: !<reference> 4b22e5a9-bca7-42fa-8a04-8d3d381ec802
+    Materials/TasselGold|TasselGold|GraphPassInfo: !<reference> 434ef07d-14fb-4c09-8875-10ab866ec6d7
+    Materials/TasselRed: !<reference> c9a60b0c-d733-489a-8a30-dabb88fe1e29
+    Materials/TasselRed|TasselRed|GraphPassInfo: !<reference> 12387736-3ff8-4c12-a43d-6de3c4e051f5
+    Materials/Tea: !<reference> 4454fcc7-6c32-4601-88d7-5df53f128103
+    Materials/Tea|Tea|GraphPassInfo: !<reference> 62f8495b-94db-4921-8355-0ff1dda43f6e
+    Meshes/Frame: !<reference> 9e2e8cad-fb91-4433-8d3e-bba07bd377cd
+    Meshes/GlassRim: !<reference> 700c49e0-7635-436a-8398-f233cf22aec2
+    Meshes/PennantRed: !<reference> f4f45861-accf-42a3-a371-880e6668a497
+    Meshes/PennantYellow: !<reference> c243298b-1082-4c04-8752-9829f6c09e2b
+    Meshes/PhotoPeople: !<reference> 9bae3c61-f2d9-4bdb-ab8c-05281f686413
+    Meshes/PhotoShirt: !<reference> 433c05f7-efa3-4329-9eb5-840e3d173e2f
+    Meshes/PhotoSky: !<reference> f8c1b816-a4d1-485a-810f-b0c9fdfa5b28
+    Meshes/Saucer: !<reference> 16659522-1752-48f5-9300-0594004d5d5f
+    Meshes/SaucerTrim: !<reference> 7182c9f3-507d-4dc5-96b9-f6395595bc48
+    Meshes/Stick: !<reference> e2216fba-dafa-4752-9071-54a62f860eb0
+    Meshes/TasselGold: !<reference> 5582ebcc-c06f-4294-b54f-fa8fc59a486b
+    Meshes/TasselRed: !<reference> be110f95-6b7c-434e-8809-41a18787d39e
+    Meshes/Tea: !<reference> 1567ee87-6f4b-4844-85b8-dfd79575f2b8
+    Scene: !<reference> f5ce697f-c74f-4f5a-85d4-76aba3c193fe
+    ba48a1e34e5eb8d0: !<reference> dc0fd34d-c1b1-46dc-8492-229935366a8d
+    c4b2898790d7e39e: !<reference> 4f16b131-6b83-461f-99b2-9d1829ed6aff
+    ccb5b39c1aa45e20: !<reference> 0242ff35-bce3-4d8f-9acf-37394ec56677
+    cf5885f2fe08a30e: !<reference> b141d550-017c-4f24-8c21-baf1e64403e0
+    d391f8dcbd7224f0: !<reference> 43e24f34-9c88-4e2f-821a-3206793025d8
+    ddb1a9bf2e1a58fc: !<reference> 93648e8e-f4d9-461e-8fc5-585848cfab1f
+    e050527a97a29305: !<reference> c7dbe37f-bb1a-49a0-87ae-7fc568802fd8
+    e142e88221ffc14c: !<reference> 57bb957d-330e-4b80-8022-41ed582830c8
+    e3fc5ca1ff579368: !<reference> 7bde1298-f175-4dd3-bc3b-8c6e484b93e6
+    eabc6f240472a373: !<reference> fe2881ea-9065-427f-b65f-ce007d2f6715
+    f56e918c5fbb3428: !<reference> eb721150-074e-4155-ae0c-1ed8693b5696
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> f5ce697f-c74f-4f5a-85d4-76aba3c193fe
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> a1198534-aabb-498a-8535-142480fdddce
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0242ff35-bce3-4d8f-6530-c8c6b13a9988>
+  PrefabRemaps:
+    []
+  Name: Frame
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6f131bb2-0252-480f-7d94-da06b1efb257
+- !<SceneObject/08528812-577b-4dc4-51e6-25f74453f479>
+  PrefabRemaps:
+    []
+  Name: Tea
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 184dfcff-4b5e-468b-7a81-537d32f54b16
+- !<RenderMeshVisual/184dfcff-4b5e-468b-7a81-537d32f54b16>
+  PrefabRemaps:
+    []
+  Name: Tea
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4454fcc7-6c32-4601-88d7-5df53f128103
+  Mesh: !<reference> 1567ee87-6f4b-4844-85b8-dfd79575f2b8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/18723586-e647-4b5b-790c-45a8c1cedb38>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 38e4d596-d57f-4893-637f-4d4e525bb2b2
+    - !<own> 8f77ea79-6004-406e-45ed-aa7ec7c29a3b
+    - !<own> 08528812-577b-4dc4-51e6-25f74453f479
+    - !<own> 43e24f34-9c88-4e2f-7de5-cdf986cfda27
+    - !<own> 0242ff35-bce3-4d8f-6530-c8c6b13a9988
+    - !<own> d7df9c99-8a4b-48d8-4e55-5bc052e97b3a
+    - !<own> d04b23eb-564e-42d9-4bb1-3b0f45b10c1e
+    - !<own> 6880f764-54be-4328-5c8a-d43eead009ca
+    - !<own> 782fb0ab-36e4-4f60-6260-84f4ddfac5d8
+    - !<own> 93648e8e-f4d9-461e-703a-a7a7b73054e0
+    - !<own> 7bde1298-f175-4dd3-43c4-7391b7b46c19
+    - !<own> eb721150-074e-4155-51f3-e12796c4a969
+    - !<own> 9a781d63-3da3-4e11-7819-f99e6b68f8ed
+  Components:
+    []
+- !<SceneObject/19ef8cf2-a443-4d04-550e-0344302c1a1c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 18723586-e647-4b5b-790c-45a8c1cedb38
+  Components:
+    []
+- !<SceneObject/1f4738d8-7cbd-4fc4-7ae6-a5d4fa06228b>
+  PrefabRemaps:
+    []
+  Name: TaxiProps
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 19ef8cf2-a443-4d04-550e-0344302c1a1c
+  Components:
+    []
+- !<RenderMeshVisual/3302b6e5-ec57-4a43-7540-76ce3384cbb7>
+  PrefabRemaps:
+    []
+  Name: TasselRed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c9a60b0c-d733-489a-8a30-dabb88fe1e29
+  Mesh: !<reference> be110f95-6b7c-434e-8809-41a18787d39e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/38e4d596-d57f-4893-637f-4d4e525bb2b2>
+  PrefabRemaps:
+    []
+  Name: Saucer
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> fe2881ea-9065-427f-49a0-31ff82d098ea
+- !<RenderMeshVisual/41d347a6-43c7-4902-5303-b92f3788eceb>
+  PrefabRemaps:
+    []
+  Name: Stick
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 301e5aca-bdb8-4e30-9ee8-d1633ba3178d
+  Mesh: !<reference> e2216fba-dafa-4752-9071-54a62f860eb0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/43e24f34-9c88-4e2f-7de5-cdf986cfda27>
+  PrefabRemaps:
+    []
+  Name: GlassRim
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4f16b131-6b83-461f-664d-62e7d6129500
+- !<RenderMeshVisual/4f16b131-6b83-461f-664d-62e7d6129500>
+  PrefabRemaps:
+    []
+  Name: GlassRim
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0195d42a-5511-4471-b6f5-4cd0cc459971
+  Mesh: !<reference> 700c49e0-7635-436a-8398-f233cf22aec2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/5258b700-1d4e-4ecc-7488-9def59816454>
+  PrefabRemaps:
+    []
+  Name: SaucerTrim
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f237bedd-0c7e-4794-8c9d-3f0fbb8d7fa4
+  Mesh: !<reference> 7182c9f3-507d-4dc5-96b9-f6395595bc48
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/57bb957d-330e-4b80-7fdd-be12a7d7cf37>
+  PrefabRemaps:
+    []
+  Name: PhotoSky
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e633db3b-c520-402e-8f4f-ecbad32dbf37
+  Mesh: !<reference> f8c1b816-a4d1-485a-810f-b0c9fdfa5b28
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6880f764-54be-4328-5c8a-d43eead009ca>
+  PrefabRemaps:
+    []
+  Name: PhotoShirt
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c61d8d1a-14c8-4f17-6427-88cc25f38cb1
+- !<RenderMeshVisual/6f131bb2-0252-480f-7d94-da06b1efb257>
+  PrefabRemaps:
+    []
+  Name: Frame
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c9aeb408-8a76-4638-9955-df4c83067827
+  Mesh: !<reference> 9e2e8cad-fb91-4433-8d3e-bba07bd377cd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/782fb0ab-36e4-4f60-6260-84f4ddfac5d8>
+  PrefabRemaps:
+    []
+  Name: TasselGold
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> cb2bd3ed-613f-4667-6a89-b739d86e9f08
+- !<SceneObject/7bde1298-f175-4dd3-43c4-7391b7b46c19>
+  PrefabRemaps:
+    []
+  Name: Stick
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 41d347a6-43c7-4902-5303-b92f3788eceb
+- !<SceneObject/8f77ea79-6004-406e-45ed-aa7ec7c29a3b>
+  PrefabRemaps:
+    []
+  Name: SaucerTrim
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5258b700-1d4e-4ecc-7488-9def59816454
+- !<SceneObject/93648e8e-f4d9-461e-703a-a7a7b73054e0>
+  PrefabRemaps:
+    []
+  Name: TasselRed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3302b6e5-ec57-4a43-7540-76ce3384cbb7
+- !<SceneObject/9a781d63-3da3-4e11-7819-f99e6b68f8ed>
+  PrefabRemaps:
+    []
+  Name: PennantRed
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> dc0fd34d-c1b1-46dc-7b6d-dd66cac99572
+- !<ObjectPrefabAssetData/a1198534-aabb-498a-8535-142480fdddce>
+  Prototype: !<ObjectOwner/8548c3dd-e700-4e9e-9e30-8d61fbe8a5c7>
+    PackagePath: ""
+    objects:
+      - !<own> 1f4738d8-7cbd-4fc4-7ae6-a5d4fa06228b
+- !<RenderMeshVisual/b141d550-017c-4f24-73de-450e19bbfc1f>
+  PrefabRemaps:
+    []
+  Name: PennantYellow
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 66f16df6-83ce-48d5-af5c-c0f1aa90411a
+  Mesh: !<reference> c243298b-1082-4c04-8752-9829f6c09e2b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/c61d8d1a-14c8-4f17-6427-88cc25f38cb1>
+  PrefabRemaps:
+    []
+  Name: PhotoShirt
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 381bce9f-4131-4c54-bb61-940015923fce
+  Mesh: !<reference> 433c05f7-efa3-4329-9eb5-840e3d173e2f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/c7dbe37f-bb1a-49a0-7851-803a977fd027>
+  PrefabRemaps:
+    []
+  Name: PhotoPeople
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c9570a12-97b1-4ad0-ab55-6715bef2f706
+  Mesh: !<reference> 9bae3c61-f2d9-4bdb-ab8c-05281f686413
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/cb2bd3ed-613f-4667-6a89-b739d86e9f08>
+  PrefabRemaps:
+    []
+  Name: TasselGold
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4b22e5a9-bca7-42fa-8a04-8d3d381ec802
+  Mesh: !<reference> 5582ebcc-c06f-4294-b54f-fa8fc59a486b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d04b23eb-564e-42d9-4bb1-3b0f45b10c1e>
+  PrefabRemaps:
+    []
+  Name: PhotoPeople
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c7dbe37f-bb1a-49a0-7851-803a977fd027
+- !<SceneObject/d7df9c99-8a4b-48d8-4e55-5bc052e97b3a>
+  PrefabRemaps:
+    []
+  Name: PhotoSky
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 57bb957d-330e-4b80-7fdd-be12a7d7cf37
+- !<RenderMeshVisual/dc0fd34d-c1b1-46dc-7b6d-dd66cac99572>
+  PrefabRemaps:
+    []
+  Name: PennantRed
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f1c61655-1428-4fb2-abe9-54586847f6b3
+  Mesh: !<reference> f4f45861-accf-42a3-a371-880e6668a497
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/eb721150-074e-4155-51f3-e12796c4a969>
+  PrefabRemaps:
+    []
+  Name: PennantYellow
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b141d550-017c-4f24-73de-450e19bbfc1f
+- !<RenderMeshVisual/fe2881ea-9065-427f-49a0-31ff82d098ea>
+  PrefabRemaps:
+    []
+  Name: Saucer
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f1e37f45-4b67-4695-b7d8-8ce6d101403f
+  Mesh: !<reference> 16659522-1752-48f5-9300-0594004d5d5f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

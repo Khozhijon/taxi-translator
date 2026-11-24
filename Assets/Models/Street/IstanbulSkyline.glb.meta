@@ -1,0 +1,379 @@
+- !<AssetImportMetadata/149399db-73cf-4362-ba1a-b14b3cf772e5>
+  ImportedAssetIds:
+    .hidden/Bridge: !<reference> 27fcf4bb-7dae-49dc-83da-0c53ebe54261
+    0827750bc0bdab56: !<reference> 791b5b44-6c4a-429c-8807-6857853c0847
+    226ee1395d38d53b: !<reference> 813e3c27-2bfb-45ae-af01-e42ec6dd52c5
+    232b9adc3faec32c: !<reference> 7c422250-ae6a-46d2-8b5c-8e7a2503d284
+    26ba073d67b9d0dd: !<reference> b42029f6-cffe-4889-82a6-3b229d4f5323
+    2d6ebf5199c075bc: !<reference> f2a2eddf-9b60-44e8-b466-0e94e73b8573
+    384349cbbee3d3e2: !<reference> 64180b90-5642-411c-a238-c73a9d9153c3
+    3d4005bbf516fca8: !<reference> e88b1e0f-54fb-4e3b-ab70-5672cabf732d
+    462527d3397b1e11: !<reference> 77130c34-8416-4637-8a9a-300338bdf758
+    4750314c00dea3e8: !<reference> e9fa0b50-0a5c-4923-9fd2-6b32b5a806ea
+    478e166504f86ad9: !<reference> 9ed6a918-d79d-4131-8fc4-4dd039431923
+    87517f3ab17da020: !<reference> 90773cf1-0e95-4e00-8c63-956781c66b5a
+    88ab437fd121cc69: !<reference> 39aae55d-9b60-4f12-9314-7e8203021ab8
+    8c2c6f3cf8d060fd: !<reference> 95a38a2a-3697-4175-8e1b-928e34cdd088
+    Materials/Bridge: !<reference> 79f06a70-7eea-48ba-9af1-5424e1cc1768
+    Materials/Bridge|Bridge|GraphPassInfo: !<reference> a9378f8b-6fc8-494c-8c67-18a14f8686b1
+    Materials/Dome: !<reference> 5f144f63-9bd7-4fea-9686-391af130d4df
+    Materials/Dome|Dome|GraphPassInfo: !<reference> ea093ad0-4751-4aa8-ac70-12da6b184ec8
+    Materials/Gold: !<reference> e11630d8-2b25-4bd2-8cca-bcc6e23d8c60
+    Materials/Gold|Gold|GraphPassInfo: !<reference> 4bd5bf47-ba84-4a9a-a132-3dd099589326
+    Materials/Ground: !<reference> f5e38e6a-b40b-474f-9ec9-3fdf74570e79
+    Materials/Ground|Ground|GraphPassInfo: !<reference> 412351f4-2214-41e5-bde1-98cab7406568
+    Materials/Mosque: !<reference> 42133a28-46bf-439e-93f2-b5bf2eb1168b
+    Materials/Mosque|Mosque|GraphPassInfo: !<reference> c718234e-663b-4638-b7bc-b31b491154eb
+    Materials/Skyline: !<reference> c226d4ee-189c-438a-bad2-a5f80a0e3986
+    Materials/Skyline|Skyline|GraphPassInfo: !<reference> 78d6f212-9488-4053-b28e-b32f4e496734
+    Materials/Water: !<reference> 56320650-8afa-4cd0-ba62-f253af8472f7
+    Materials/Water|Water|GraphPassInfo: !<reference> e61daff7-e4d9-4799-beed-f9c33afe352c
+    Materials/WindowLit: !<reference> 38b06ebb-6dbe-4cc1-8291-3cc79a4db9c1
+    Materials/WindowLit|WindowLit|GraphPassInfo: !<reference> f8b97d5b-d36e-46fe-a7d5-05f62d11b517
+    Meshes/Bridge: !<reference> 01aeae5a-d6db-4d5d-b466-c4d2b1c2d2dd
+    Meshes/Dome: !<reference> 3eaee029-589b-4a90-b6db-369f400a662f
+    Meshes/Gold: !<reference> 686bb1df-de70-4153-92af-996806974783
+    Meshes/Ground: !<reference> 8fa09251-bd24-4f05-98ae-395c18b863b9
+    Meshes/Mosque: !<reference> dc2619a8-c0f1-40cd-87f1-a3af40bed054
+    Meshes/Skyline: !<reference> 7446b0fe-3072-40bb-8422-c8010b9918ae
+    Meshes/Water: !<reference> de3c0afb-93da-40d0-a37d-c8f5f4c21c63
+    Meshes/WindowLit: !<reference> af0b63c5-b2f1-417b-ab9c-c5aaae03d777
+    Scene: !<reference> e5811736-6da1-4817-83c4-17431eae0e74
+    a7d6c6e101b4c6f9: !<reference> ceb2ced4-efd0-48a9-8a4e-e566649cee2f
+    a95b23cc12cc7451: !<reference> b61dcf7f-7b9c-4ca9-a969-08a0fd215125
+    c68c4911ac6a4a73: !<reference> ae4fe084-43cc-439d-a6fc-c9d73f99fd45
+    da6aa3ddd53d6c9b: !<reference> 96db8b15-135d-416f-bee8-f7e2e9def7e6
+    e0a419fe2671e50a: !<reference> 331d8a32-2dd4-4808-8a96-5ff4fd4e2688
+    f95d7daf23d82bdb: !<reference> 49a2855e-12cc-44a9-80de-d2d7b9ab6d8c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> e5811736-6da1-4817-83c4-17431eae0e74
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 6382e694-e74d-4b0b-a70e-8914c166646d
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0842c5bd-8df6-48a1-5ab8-29277421d580>
+  PrefabRemaps:
+    []
+  Name: Mosque
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 4045.762695, y: 2956.052490, z: -6341.959473}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7c422250-ae6a-46d2-74a3-7185dafc2d7b
+- !<SceneObject/1b5e39af-8563-4a72-51bc-dbad2ca1b4dd>
+  PrefabRemaps:
+    []
+  Name: Bridge
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -15740.000000, y: 3300.000000, z: -5877.649902}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ae4fe084-43cc-439d-5903-3628c06602ba
+- !<SceneObject/2edc2d90-abd3-407d-642b-9eb714fd9161>
+  PrefabRemaps:
+    []
+  Name: Skyline
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 27164.699219, y: 4050.000000, z: -20355.300781}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 813e3c27-2bfb-45ae-50fe-1bd13922ad3a
+- !<RenderMeshVisual/331d8a32-2dd4-4808-7569-a00b02b1d977>
+  PrefabRemaps:
+    []
+  Name: Water
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 56320650-8afa-4cd0-ba62-f253af8472f7
+  Mesh: !<reference> de3c0afb-93da-40d0-a37d-c8f5f4c21c63
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/39aae55d-9b60-4f12-6ceb-817dfcfde547>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 95a38a2a-3697-4175-71e4-6d71cb322f77
+  Components:
+    []
+- !<ObjectPrefabAssetData/6382e694-e74d-4b0b-a70e-8914c166646d>
+  Prototype: !<ObjectOwner/19577f9f-9c3e-428a-bda5-dd54443b74dc>
+    PackagePath: ""
+    objects:
+      - !<own> b42029f6-cffe-4889-7d59-c4dd62b0acdc
+- !<SceneObject/670b62ad-385e-4e07-55fe-d3f38a3b3ab6>
+  PrefabRemaps:
+    []
+  Name: Dome
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 3993.524902, y: 3505.331055, z: -6335.149902}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b61dcf7f-7b9c-4ca9-5696-f75f02deaeda
+- !<RenderMeshVisual/77130c34-8416-4637-7565-cffcc74208a7>
+  PrefabRemaps:
+    []
+  Name: WindowLit
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 38b06ebb-6dbe-4cc1-8291-3cc79a4db9c1
+  Mesh: !<reference> af0b63c5-b2f1-417b-ab9c-c5aaae03d777
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/7c422250-ae6a-46d2-74a3-7185dafc2d7b>
+  PrefabRemaps:
+    []
+  Name: Mosque
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 42133a28-46bf-439e-93f2-b5bf2eb1168b
+  Mesh: !<reference> dc2619a8-c0f1-40cd-87f1-a3af40bed054
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/813e3c27-2bfb-45ae-50fe-1bd13922ad3a>
+  PrefabRemaps:
+    []
+  Name: Skyline
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c226d4ee-189c-438a-bad2-a5f80a0e3986
+  Mesh: !<reference> 7446b0fe-3072-40bb-8422-c8010b9918ae
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/852a2865-965a-42ea-5af3-abb2b990e69b>
+  PrefabRemaps:
+    []
+  Name: WindowLit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 27164.699219, y: 4725.000000, z: -20355.300781}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 77130c34-8416-4637-7565-cffcc74208a7
+- !<SceneObject/95a38a2a-3697-4175-71e4-6d71cb322f77>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0842c5bd-8df6-48a1-5ab8-29277421d580
+    - !<own> 670b62ad-385e-4e07-55fe-d3f38a3b3ab6
+    - !<own> add4bdf3-eb92-4122-53b5-4724b8528db5
+    - !<own> 98db37a8-21af-46c4-49da-b75a94874070
+    - !<own> 1b5e39af-8563-4a72-51bc-dbad2ca1b4dd
+    - !<own> 2edc2d90-abd3-407d-642b-9eb714fd9161
+    - !<own> 852a2865-965a-42ea-5af3-abb2b990e69b
+  Components:
+    []
+- !<RenderMeshVisual/96db8b15-135d-416f-4117-081d16210819>
+  PrefabRemaps:
+    []
+  Name: Gold
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e11630d8-2b25-4bd2-8cca-bcc6e23d8c60
+  Mesh: !<reference> 686bb1df-de70-4153-92af-996806974783
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/98db37a8-21af-46c4-49da-b75a94874070>
+  PrefabRemaps:
+    []
+  Name: Water
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -15740.000000, y: 3.000000, z: -5877.649902}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 331d8a32-2dd4-4808-7569-a00b02b1d977
+- !<SceneObject/add4bdf3-eb92-4122-53b5-4724b8528db5>
+  PrefabRemaps:
+    []
+  Name: Gold
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 5762.409180, y: 2154.464111, z: -6129.881836}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 96db8b15-135d-416f-4117-081d16210819
+- !<RenderMeshVisual/ae4fe084-43cc-439d-5903-3628c06602ba>
+  PrefabRemaps:
+    []
+  Name: Bridge
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 79f06a70-7eea-48ba-9af1-5424e1cc1768
+  Mesh: !<reference> 01aeae5a-d6db-4d5d-b466-c4d2b1c2d2dd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b42029f6-cffe-4889-7d59-c4dd62b0acdc>
+  PrefabRemaps:
+    []
+  Name: IstanbulSkyline
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 39aae55d-9b60-4f12-6ceb-817dfcfde547
+  Components:
+    []
+- !<RenderMeshVisual/b61dcf7f-7b9c-4ca9-5696-f75f02deaeda>
+  PrefabRemaps:
+    []
+  Name: Dome
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5f144f63-9bd7-4fea-9686-391af130d4df
+  Mesh: !<reference> 3eaee029-589b-4a90-b6db-369f400a662f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

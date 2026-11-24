@@ -1,7 +1,8 @@
 /**
  * TaxiTranslatorLizardController
- * Owns: the local yaw of its own SceneObject ("LizardDriver") — tweening between
- *       "road" and "talk" facings — plus a subtle vertical talking bob.
+ * Owns: the local pose of its own SceneObject ("LizardDriver") — tweening between
+ *       "road" and "talk" facings; when talking he also slides and leans right, peeking
+ *       around his headrest at the back-right passenger — plus a subtle talking bob.
  * @inputs: roadYawDeg, talkYawDeg, turnSeconds (numbers, Inspector sliders).
  * Must not: touch UI, audio or game state; use AnimationPlayer/AnimationMixer or any
  *           clip calls (animation_available=false — static placeholder GLB).
@@ -24,6 +25,16 @@ export class TaxiTranslatorLizardController extends BaseScriptComponent {
   @hint("Seconds for a road/talk turn tween")
   @widget(new SliderWidget(0.1, 2, 0.05))
   turnSeconds: number = 0.6;
+
+  @input
+  @hint("While turned to talk: slide toward the back-right passenger (cm, +X)")
+  @widget(new SliderWidget(0, 20, 0.5))
+  leanCm: number = 7;
+
+  @input
+  @hint("While turned to talk: lean the upper body to the right from the hips (deg), as if peeking around the headrest")
+  @widget(new SliderWidget(0, 25, 0.5))
+  leanDeg: number = 9;
 
   private static readonly BOB_AMPLITUDE_CM = 0.8;
   private static readonly BOB_HZ = 2.2;
@@ -111,12 +122,24 @@ export class TaxiTranslatorLizardController extends BaseScriptComponent {
     }
   }
 
+  /** 0 in the driving pose, 1 when fully turned toward the passenger. */
+  private talkBlend(): number {
+    const span = this.talkYawDeg - this.roadYawDeg;
+    if (Math.abs(span) < 1e-3) return 0;
+    return Math.max(0, Math.min(1, (this.currentYaw - this.roadYawDeg) / span));
+  }
+
   private applyYaw(yawDeg: number): void {
-    this.getTransform().setLocalRotation(quat.fromEulerAngles(0, yawDeg * MathUtils.DegToRad, 0));
+    const k = this.talkBlend();
+    // Lean right (toward +X, the back-right passenger) from the hips, then the turn.
+    const lean = quat.angleAxis(-this.leanDeg * k * MathUtils.DegToRad, vec3.forward());
+    this.getTransform().setLocalRotation(lean.multiply(quat.fromEulerAngles(0, yawDeg * MathUtils.DegToRad, 0)));
+    this.applyBob();
   }
 
   private applyBob(): void {
     const b = this.basePos;
-    this.getTransform().setLocalPosition(new vec3(b.x, b.y + this.bobOffset, b.z));
+    const k = this.initialized ? this.talkBlend() : 0;
+    this.getTransform().setLocalPosition(new vec3(b.x + this.leanCm * k, b.y + this.bobOffset, b.z));
   }
 }

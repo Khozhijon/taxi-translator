@@ -29,6 +29,8 @@
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
+    leanCm: false
+    leanDeg: false
     roadYawDeg: false
     talkYawDeg: false
     turnSeconds: false
@@ -44,6 +46,8 @@
     - roadYawDeg: !<float> 180.000000
       talkYawDeg: !<float> 70.000000
       turnSeconds: 0.600000
+      leanCm: !<float> 8.000000
+      leanDeg: !<float> 11.000000
   ScriptTypes:
     -
       {}
@@ -51,3 +55,5 @@
     - '// @input float roadYawDeg = 180 {"hint":"Local yaw (deg) when facing the road (-Z)", "widget":"slider", "min":0, "max":360, "step":1}'
     - '// @input float talkYawDeg = 70 {"hint":"Local yaw (deg) when turned toward the rear passenger", "widget":"slider", "min":0, "max":180, "step":1}'
     - '// @input float turnSeconds = 0.6 {"hint":"Seconds for a road/talk turn tween", "widget":"slider", "min":0.1, "max":2, "step":0.05}'
+    - '// @input float leanCm = 7 {"hint":"While turned to talk: slide toward the back-right passenger (cm, +X)", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @input float leanDeg = 9 {"hint":"While turned to talk: lean the upper body to the right from the hips (deg), as if peeking around the headrest", "widget":"slider", "min":0, "max":25, "step":0.5}'

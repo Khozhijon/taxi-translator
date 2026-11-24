@@ -1,13 +1,14 @@
 // TaxiTranslatorAlertFrameUI.ts — view-locked red edge "alert" frame (passive view).
 //
 // Sits ON the scene-authored SceneObject "RedEdgeFrame" (Camera child at local
-// (0,0,-100), 44 x 62 cm). Draws a pulsing red glow along all four edges with a fully
-// clear centre, built from two border-only UIKit RoundedRectangles on child objects:
-//   EdgeGlowOuter — 44 x 62, 4 cm inset border, soft inner fade, frameColor @ ~0.35
-//   EdgeCore      — 42 x 60, 1.5 cm inset border, frameColor @ ~0.9 (lifted LAYER_Z)
+// (0,0,-100), 58 x 69 cm: sized to the SPECS 27 view edges in the Preview). Draws a
+// pulsing red glow along all four edges with a fully clear centre, built from two border-only UIKit RoundedRectangles on child objects:
+//   EdgeGlowOuter — 58 x 69, 4 cm inset border, soft inner fade, frameColor @ ~0.35
+//   EdgeCore      — 56 x 67, 1.5 cm inset border, frameColor @ ~0.9 (lifted LAYER_Z)
 // Both fills are fully transparent (the RoundedRectangle shader draws the inset border
 // independently of backgroundColor; the "full" material variant is bound whenever
-// border && borderSize > 0).
+// border && borderSize > 0). Each ring uses RoundedRectBlendMode.Normal: the UIKit
+// default (Disabled) is opaque and drew the clear centre as a black rectangle.
 //
 // Visibility contract: root.enabled == visibility. Starts hidden. show() may be called
 // before this component's own onAwake (the root may be authored disabled), so every
@@ -29,20 +30,23 @@ import {
   liftZ,
   rgba
 } from "./UIKitHelpers"
+import {RoundedRectBlendMode} from "UIKit.lspkg/Scripts/Visuals/RoundedRectangle/RoundedRectangleTypes"
 
-const FRAME_W = 44
-const FRAME_H = 62
+const FRAME_W = 58
+const FRAME_H = 69
 
-const GLOW_BORDER_CM = 4
-const GLOW_SOFTNESS_CM = 2.5
-const GLOW_ALPHA = 0.35
-const GLOW_CORNER = 3
+// A soft glow on every edge (no hard stripe): a wide, very soft outer band and a softer,
+// lighter inner band; the centre stays fully clear, so the scene keeps its colours.
+const GLOW_BORDER_CM = 6
+const GLOW_SOFTNESS_CM = 5.5
+const GLOW_ALPHA = 0.32
+const GLOW_CORNER = 4
 
-const CORE_INSET_CM = 1 // per side -> 42 x 60
-const CORE_BORDER_CM = 1.5
-const CORE_SOFTNESS_CM = 0.3
-const CORE_ALPHA = 0.9
-const CORE_CORNER = 2.2
+const CORE_INSET_CM = 0.5 // per side -> 57 x 68
+const CORE_BORDER_CM = 2.5
+const CORE_SOFTNESS_CM = 2.4
+const CORE_ALPHA = 0.45
+const CORE_CORNER = 3.5
 
 const PULSE_MIN = 0.35 // opacity factor range [PULSE_MIN, 1] of the base alphas
 const RENDER_ORDER_GLOW = 1000
@@ -152,6 +156,10 @@ export class TaxiTranslatorAlertFrameUI extends BaseScriptComponent {
     rr.size = new vec2(Math.max(1, w), Math.max(1, h))
     rr.cornerRadius = corner
     rr.gradient = false
+    // UIKit's RoundedRectangle defaults to RoundedRectBlendMode.Disabled (opaque): the
+    // "clear" centre then renders as a solid black rectangle that hides the whole view.
+    // Normal = premultiplied alpha blending, so only the red edge band is drawn.
+    rr.blendMode = RoundedRectBlendMode.Normal
     rr.backgroundColor = new vec4(0, 0, 0, 0) // centre fully clear
     rr.border = true
     rr.borderSize = borderCm
@@ -162,6 +170,7 @@ export class TaxiTranslatorAlertFrameUI extends BaseScriptComponent {
     // Build now (same frame) so the RenderMeshVisual exists for depth settings.
     rr.initialize()
     const rmv = rr.renderMeshVisual
+    rr.blendMode = RoundedRectBlendMode.Normal // re-assert after the variant bind
     if (rmv) {
       rmv.mainPass.depthTest = false
       rmv.mainPass.depthWrite = false

@@ -30,6 +30,7 @@
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
     autoClock: false
+    street: false
     subtitleMaxCm: false
     subtitleMinCm: false
     textColor: false
@@ -48,6 +49,7 @@
       subtitleMaxCm: !<float> 5.000000
       subtitleMinCm: 3.500000
       autoClock: true
+      street: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
     -
       {}
@@ -57,3 +59,4 @@
     - '// @input float subtitleMaxCm = 5 {"hint":"Subtitle text size upper bound (em, cm) - long lines auto-fit down toward subtitleMinCm", "widget":"slider", "min":2, "max":8, "step":0.1}'
     - '// @input float subtitleMinCm = 3.5 {"hint":"Subtitle text size lower bound (em, cm)", "widget":"slider", "min":1.5, "max":6, "step":0.1}'
     - '// @input bool autoClock = true {"hint":"When the clock is visible and setClockText has never been called, show device local time (HH:MM)"}'
+    - '// @input AssignableType_1 street {"hint":"Street world (steering): the cards lag a little through turns"}'

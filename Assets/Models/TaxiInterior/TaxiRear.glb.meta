@@ -1,0 +1,471 @@
+- !<AssetImportMetadata/234655eb-a9b1-4357-9b4f-73cfeee56d90>
+  ImportedAssetIds:
+    .hidden/BenchInsert: !<reference> d8cf5a5c-1854-471b-9812-80a6b622993f
+    0c34927c41d2f69c: !<reference> 2ca942cc-a169-4683-86a6-79ea0f04fa82
+    0cbafa63c75e4c33: !<reference> e63cd375-33d5-41c7-884a-a8aef555c3a8
+    122be63966ce96f0: !<reference> 6ff8c43d-21a3-4a06-b640-259eda051504
+    1242091e62f42b0a: !<reference> 52611a35-9eb7-4c2b-ab54-863c8791a058
+    26ba073d67b9d0dd: !<reference> a5b7456d-b729-44df-a5cc-b9cc0742a13d
+    4c8c6e63eb92ec17: !<reference> c2e23dbc-9f6f-4f45-a95b-7761849ee525
+    60f9f45282c6fe9a: !<reference> 304bcc6a-b7c8-4fa4-bd89-d13b0cf9c028
+    691eb450d976c9bf: !<reference> 6df9d54f-1f47-4b6b-b972-ba6d6c708e60
+    718e830b3ba234a3: !<reference> aeb2a1ea-bf0a-447c-9f69-1aacdd33dc56
+    7285f174ac442ca7: !<reference> 98092f7f-a575-4e29-9075-ae82d4fad41c
+    88ab437fd121cc69: !<reference> 8313d02e-b9c4-452c-9837-e3e2bbd42cd5
+    88da5a1c1457bc1b: !<reference> c6ed69ec-6814-42d5-bd45-047aa93bf65e
+    8b364acd845f4c97: !<reference> d6cefd1a-be25-4a59-b280-3ec75ddb92f5
+    8c2c6f3cf8d060fd: !<reference> c355194f-65ea-417a-9723-fada808062a5
+    95ce6dbfbf9a1b34: !<reference> ca0219a2-61a9-4f63-b5e7-033df19cf6f9
+    95de00177a5ba053: !<reference> bef151da-dacd-4553-94e7-de9402cff3e9
+    Materials/BenchInsert: !<reference> 7ec08620-9fda-4dc2-8c3f-85891da8be64
+    Materials/BenchInsert|BenchInsert|GraphPassInfo: !<reference> 32d1d7bb-1d29-4dcd-ad61-607c623ce9de
+    Materials/BenchLeather: !<reference> 6f6be98b-bfc1-4bde-866a-c7f6290c999c
+    Materials/BenchLeather|BenchLeather|GraphPassInfo: !<reference> 5829d2d9-2df0-467e-a152-cf208ae26461
+    Materials/CabinPanel: !<reference> 666cbfb0-286b-4741-9af6-50f340e3138d
+    Materials/CabinPanel|CabinPanel|GraphPassInfo: !<reference> 1f20b43b-c1b1-4077-bd63-5fed0546a835
+    Materials/Carpet: !<reference> 6b22120a-67cb-4d57-abfe-a48c5cb663ae
+    Materials/Carpet|Carpet|GraphPassInfo: !<reference> 324218d7-070b-4d7c-bbf1-e41d4476d187
+    Materials/Headliner: !<reference> 9e1599e4-31fd-4e22-bdd9-c9c99e541bc2
+    Materials/Headliner|Headliner|GraphPassInfo: !<reference> 5b4743ba-92e5-4d7f-aa26-f3ff0a936d1b
+    Materials/Jacket: !<reference> 15e96e8f-6ae5-4e28-a868-2f8cdcd3220f
+    Materials/Jacket|Jacket|GraphPassInfo: !<reference> b0e59ec5-c026-4008-ab43-cef28dd3895e
+    Materials/Shirt: !<reference> 4dec8c60-4a11-4df7-ac86-a6257b691511
+    Materials/Shirt|Shirt|GraphPassInfo: !<reference> ac19703c-f756-4529-968f-ae5674857764
+    Materials/Shoe: !<reference> 35866fb9-d778-480c-87cc-c8fb8087f975
+    Materials/Shoe|Shoe|GraphPassInfo: !<reference> f4896933-abe9-4e53-9f17-5711ae387480
+    Materials/Skin: !<reference> 669951e7-6785-45ce-96e7-65e99936a2da
+    Materials/Skin|Skin|GraphPassInfo: !<reference> d3414b1b-eb59-4b79-af57-c53c1e203f4d
+    Materials/Sole: !<reference> 5ad65154-c9d7-4c92-9012-4be45fe6af56
+    Materials/Sole|Sole|GraphPassInfo: !<reference> 886a6e83-8f0d-4754-9d9d-954fefc7bc20
+    Materials/TrouserSeam: !<reference> f1c2b177-f2ef-4be9-b280-7da4d3bff87c
+    Materials/TrouserSeam|TrouserSeam|GraphPassInfo: !<reference> a67a9a1b-61e6-46b6-8869-64da0f34fdcd
+    Materials/Trousers: !<reference> c9700db7-e366-4580-a55f-1cca28b49b84
+    Materials/Trousers|Trousers|GraphPassInfo: !<reference> 9713ae45-51ad-486c-b16c-e5e2668e1384
+    Meshes/BenchInsert: !<reference> bff354c8-72f0-4530-8ad6-ff7670f09696
+    Meshes/BenchLeather: !<reference> b73d1bfe-2049-47d4-9151-44e0d99414c1
+    Meshes/CabinPanel: !<reference> 9a00448c-3776-4584-bd37-66d67e0a95e8
+    Meshes/Carpet: !<reference> 3e62d70a-4b1c-4bf7-8ef1-ce6878347ea9
+    Meshes/Headliner: !<reference> e2e2062c-b296-4f79-8b10-605461f18c96
+    Meshes/Jacket: !<reference> 2b3b0510-eea7-4e5b-bfbc-1378c6c8566f
+    Meshes/Shirt: !<reference> 633ad808-6fd9-4180-911a-55c1bff8eebb
+    Meshes/Shoe: !<reference> 79954fcc-7d75-4cd3-957f-e25047908a8e
+    Meshes/Skin: !<reference> aed3bada-916e-4d01-a153-7024d3f13aaf
+    Meshes/Sole: !<reference> f0636a7c-19be-4251-8a4c-111a2a20c5ef
+    Meshes/TrouserSeam: !<reference> 5a4f7295-3802-4627-8771-afefede56ffe
+    Meshes/Trousers: !<reference> dc77e3e4-0d95-4085-90cd-32ad47c3bcbb
+    Scene: !<reference> e8b3825d-269b-4d8c-a23a-af3c9db7e800
+    bf2d6a4260c5aa24: !<reference> eb3726e0-3b1d-4df9-89e1-084e9e820374
+    cfb295e785d8b8ff: !<reference> d18ddb46-f2b1-49af-ac7d-41274da77c7b
+    d0d3014ad7aaca54: !<reference> 8b218591-d8cc-48a0-8cc7-f67815c9e88b
+    d22c325180e9fa2f: !<reference> 0c7a8969-8c9d-4c13-84ba-1a5ef25a2b54
+    d5e0f2de0e24e38c: !<reference> d8966717-5964-4d51-b632-16d690ce04a5
+    dd3c74d86b26628b: !<reference> 50644615-7f4f-45b8-ac18-fb779410e36f
+    e352d8c2562952ba: !<reference> b9f6eaca-aa4b-4695-86d8-d3bf4ffa70f6
+    e3738a9941ec0510: !<reference> 7273ef67-e33a-4c59-94cf-74623fb25207
+    e5836457f0686b7e: !<reference> 52cffe75-d0e8-4930-be24-52357aa678f9
+    ff4fb4f82c3b3f0f: !<reference> 4abf4e87-cedb-4469-aec8-1df90c589541
+    ffd64bf717fed7b4: !<reference> d048ac9b-5eeb-4c49-b691-b9285e5a65ed
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> e8b3825d-269b-4d8c-a23a-af3c9db7e800
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 606eac82-e065-4cbd-9bc4-87031ae239f1
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/1449067c-7bfa-4573-547d-862808759363>
+  PrefabRemaps:
+    []
+  Name: CabinPanel
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d18ddb46-f2b1-49af-5382-bed8b2588384
+- !<SceneObject/2ca942cc-a169-4683-7959-8615f0fb057d>
+  PrefabRemaps:
+    []
+  Name: BenchInsert
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 52cffe75-d0e8-4930-41db-adca85598706
+- !<RenderMeshVisual/4abf4e87-cedb-4469-5137-e206f3a76abe>
+  PrefabRemaps:
+    []
+  Name: Trousers
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> c9700db7-e366-4580-a55f-1cca28b49b84
+  Mesh: !<reference> dc77e3e4-0d95-4085-90cd-32ad47c3bcbb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/4bf938e5-2ccc-409c-6e21-449becea5bb8>
+  PrefabRemaps:
+    []
+  Name: Headliner
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c2e23dbc-9f6f-4f45-56a4-889e7b611ada
+- !<RenderMeshVisual/52cffe75-d0e8-4930-41db-adca85598706>
+  PrefabRemaps:
+    []
+  Name: BenchInsert
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7ec08620-9fda-4dc2-8c3f-85891da8be64
+  Mesh: !<reference> bff354c8-72f0-4530-8ad6-ff7670f09696
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/606eac82-e065-4cbd-9bc4-87031ae239f1>
+  Prototype: !<ObjectOwner/8121850b-68ef-4bc2-9d35-765fe1f37925>
+    PackagePath: ""
+    objects:
+      - !<own> a5b7456d-b729-44df-5a33-4633f8bd5ec2
+- !<SceneObject/6df9d54f-1f47-4b6b-468d-4592938f719f>
+  PrefabRemaps:
+    []
+  Name: TrouserSeam
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6ff8c43d-21a3-4a06-49bf-da6125faeafb
+- !<RenderMeshVisual/6ff8c43d-21a3-4a06-49bf-da6125faeafb>
+  PrefabRemaps:
+    []
+  Name: TrouserSeam
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f1c2b177-f2ef-4be9-b280-7da4d3bff87c
+  Mesh: !<reference> 5a4f7295-3802-4627-8771-afefede56ffe
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/7273ef67-e33a-4c59-6b30-8b9dc04dadf8>
+  PrefabRemaps:
+    []
+  Name: Sole
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> aeb2a1ea-bf0a-447c-6096-e55322cc23a9
+- !<SceneObject/8313d02e-b9c4-452c-67c8-1c1d442bd32a>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c355194f-65ea-417a-68dc-05257f7f9d5a
+  Components:
+    []
+- !<RenderMeshVisual/8b218591-d8cc-48a0-7338-0987ea361774>
+  PrefabRemaps:
+    []
+  Name: Carpet
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6b22120a-67cb-4d57-abfe-a48c5cb663ae
+  Mesh: !<reference> 3e62d70a-4b1c-4bf7-8ef1-ce6878347ea9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/98092f7f-a575-4e29-6f8a-517d2b052be3>
+  PrefabRemaps:
+    []
+  Name: Shoe
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 35866fb9-d778-480c-87cc-c8fb8087f975
+  Mesh: !<reference> 79954fcc-7d75-4cd3-957f-e25047908a8e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a5b7456d-b729-44df-5a33-4633f8bd5ec2>
+  PrefabRemaps:
+    []
+  Name: Taxirear
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8313d02e-b9c4-452c-67c8-1c1d442bd32a
+  Components:
+    []
+- !<RenderMeshVisual/aeb2a1ea-bf0a-447c-6096-e55322cc23a9>
+  PrefabRemaps:
+    []
+  Name: Sole
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5ad65154-c9d7-4c92-9012-4be45fe6af56
+  Mesh: !<reference> f0636a7c-19be-4251-8a4c-111a2a20c5ef
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/bef151da-dacd-4553-6b18-216bfd300c16>
+  PrefabRemaps:
+    []
+  Name: Carpet
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8b218591-d8cc-48a0-7338-0987ea361774
+- !<RenderMeshVisual/c2e23dbc-9f6f-4f45-56a4-889e7b611ada>
+  PrefabRemaps:
+    []
+  Name: Headliner
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9e1599e4-31fd-4e22-bdd9-c9c99e541bc2
+  Mesh: !<reference> e2e2062c-b296-4f79-8b10-605461f18c96
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c355194f-65ea-417a-68dc-05257f7f9d5a>
+  PrefabRemaps:
+    []
+  Name: Scene0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d048ac9b-5eeb-4c49-496e-46d7a1a59a12
+    - !<own> 2ca942cc-a169-4683-7959-8615f0fb057d
+    - !<own> bef151da-dacd-4553-6b18-216bfd300c16
+    - !<own> d6cefd1a-be25-4a59-4d7f-c138a2246d0a
+    - !<own> 6df9d54f-1f47-4b6b-468d-4592938f719f
+    - !<own> e63cd375-33d5-41c7-77b5-57510aaa3c57
+    - !<own> 7273ef67-e33a-4c59-6b30-8b9dc04dadf8
+    - !<own> 1449067c-7bfa-4573-547d-862808759363
+    - !<own> 4bf938e5-2ccc-409c-6e21-449becea5bb8
+  Components:
+    []
+- !<SceneObject/d048ac9b-5eeb-4c49-496e-46d7a1a59a12>
+  PrefabRemaps:
+    []
+  Name: BenchLeather
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d8966717-5964-4d51-49cd-e9296f31fb5a
+- !<RenderMeshVisual/d18ddb46-f2b1-49af-5382-bed8b2588384>
+  PrefabRemaps:
+    []
+  Name: CabinPanel
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 666cbfb0-286b-4741-9af6-50f340e3138d
+  Mesh: !<reference> 9a00448c-3776-4584-bd37-66d67e0a95e8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d6cefd1a-be25-4a59-4d7f-c138a2246d0a>
+  PrefabRemaps:
+    []
+  Name: Trousers
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4abf4e87-cedb-4469-5137-e206f3a76abe
+- !<RenderMeshVisual/d8966717-5964-4d51-49cd-e9296f31fb5a>
+  PrefabRemaps:
+    []
+  Name: BenchLeather
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6f6be98b-bfc1-4bde-866a-c7f6290c999c
+  Mesh: !<reference> b73d1bfe-2049-47d4-9151-44e0d99414c1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e63cd375-33d5-41c7-77b5-57510aaa3c57>
+  PrefabRemaps:
+    []
+  Name: Shoe
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 98092f7f-a575-4e29-6f8a-517d2b052be3

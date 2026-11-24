@@ -1,0 +1,77 @@
+- !<AssetImportMetadata/a8d30728-559e-4e72-8186-50b536868dd4>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 3a6eff4d-f7e7-4ee3-894f-b8e8b895dd31
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 3a6eff4d-f7e7-4ee3-894f-b8e8b895dd31
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f7c214a5-5968-4fb8-8b10-dce508db36f5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f7c214a5-5968-4fb8-8b10-dce508db36f5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 1b155faf-ff99-4adf-9aeb-df1d247a88d8
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    body: false
+    browL: false
+    browR: false
+    browScale: false
+    cap: false
+    eye: false
+    head: false
+    main: false
+    street: false
+    sweatAt: false
+    tespih: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - main: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cap: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      head: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      body: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      tespih: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      street: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      eye: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      browL: !<Vec3> {x: -6.500000, y: -2.500000, z: 11.500000}
+      browR: !<Vec3> {x: 6.500000, y: -2.500000, z: 11.500000}
+      sweatAt: !<Vec3> {x: 12.500000, y: -4.000000, z: 4.000000}
+      browScale: 1.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 main
+    - '// @input SceneObject cap {"hint":"LizardCap (child of the Head bone): brows and the sweat drop hang off its frame"}'
+    - '// @input SceneObject head {"hint":"The Head bone"}'
+    - '// @input SceneObject body {"hint":"LizardDriverMesh (shakes when he laughs)"}'
+    - '// @input SceneObject tespih {"hint":"Tespih on the mirror (swings)"}'
+    - // @input AssignableType_2 street
+    - "// @input SceneObject eye {\"hint\":\"The passenger's eye (Camera Object): the €30 receipt flies toward it\"}"
+    - "// @input vec3 browL = {-6.5,-2.5,11.5}"
+    - "// @input vec3 browR = {6.5,-2.5,11.5}"
+    - "// @input vec3 sweatAt = {12.5,-4,4}"
+    - // @input float browScale = 1.6

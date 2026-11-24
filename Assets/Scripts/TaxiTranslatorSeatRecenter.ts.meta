@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/6bf2acf2-a849-4364-bffd-db55de500b85>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 630639c3-745f-4a43-9620-d6b59053f1e9
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 630639c3-745f-4a43-9620-d6b59053f1e9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0e8196e3-d129-41be-9787-5a390ecf029b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0e8196e3-d129-41be-9787-5a390ecf029b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e4650939-12d7-4084-8510-07006a3188de
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cameraObject: false
+    seatEye: false
+    seatPitchDeg: false
+    seatYawDeg: false
+    tolerance: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      seatEye: !<Vec3> {x: 0.000000, y: 0.000000, z: 0.000000}
+      seatYawDeg: !<float> 0.000000
+      seatPitchDeg: !<float> 0.000000
+      tolerance: !<float> 1.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject cameraObject {"hint":"Tracked camera (child of this rig)"}'
+    - '// @input vec3 seatEye = {30,12,140} {"hint":"Intended seated eye position in world space (cm)"}'
+    - '// @input float seatYawDeg = 4 {"hint":"View yaw at start in degrees (+ turns the view left); applied whatever the start pose"}'
+    - '// @input float seatPitchDeg = -14 {"hint":"View pitch at start in degrees (- tilts the view down); applied whatever the start pose"}'
+    - '// @input float tolerance = 1 {"hint":"Only recentre when the start position is further than this from the seat (cm)"}'
