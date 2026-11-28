@@ -74,7 +74,7 @@ Both modes today (Rehearse and Real ride) follow the same scripted conversation;
 ## How it was built
 
 1. **Plan:** the Devpost Learn skill pack's `plan-lens` skill interviewed me about the idea. The answers became the approved design, `devpost/design-brief.md`.
-2. **Build:** I directed an AI pair-programmer (Claude Code), which read the brief and built the Lens through Snap's CLAD plugin (`ls-clad`) and the Lens Studio MCP, in Lens Studio 5.25. It used Spectacles Interaction Kit and UI Kit for every interaction.
+2. **Build:** I wrote the brief and directed the build through Snap's CLAD plugin (`ls-clad`) and the Lens Studio MCP, in Lens Studio 5.25. An AI assistant wrote much of the code under my direction. It used Spectacles Interaction Kit and UI Kit for every interaction.
 3. **Tests:** LEAF scenarios were written for each done criterion in the brief (see Test results below).
 4. **Records:** each CLAD build step wrote a record to `.clad/steps/` (plan, assets, meshes, icons, sound effects, scripts, UI, static and runtime audits).
 5. **Voice lines:** ElevenLabs voices (Andre as the driver, Imogen as the glasses AI) generated through Higgsfield from a line list (`voice-lines.json`, kept next to the repo), then copied in by `tools/apply-voices.py`, which adds a light reverb/EQ to the glasses voice. Earlier versions used macOS `say` (`tools/render-voice-lines.sh`) and Microsoft Edge voices (`tools/render-voice-lines-edge.py`).
